@@ -24,6 +24,8 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Collect and triage public bounty feed
         run: python harvester.py
+      - name: Rank research and data-service opportunities
+        run: python service_triage.py
       - name: Commit updated resource records
         run: |
           git config user.name "github-actions[bot]"
