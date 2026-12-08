@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-12-08T19:46:57+00:00",
+  "count": 0,
+  "decision_counts": {
+    "PRIORITY": 0,
+    "REVIEW": 0,
+    "VERIFY": 0,
+    "LOW_PRIORITY": 0,
+    "REJECT": 0
+  },
+  "listings": [],
+  "limitations": [
+    "Inbox records must be collected from sources in ways permitted by their terms.",
+    "Advertised prices are not proof of client legitimacy, funded escrow, or payment.",
+    "The system does not apply, contact clients, accept contracts, or submit work."
+  ]
+}
