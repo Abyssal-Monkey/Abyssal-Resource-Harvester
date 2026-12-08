@@ -5,6 +5,7 @@ A small, auditable first step toward a self-sustaining resource-discovery system
 ## What it does now
 
 - Fetches a public JSON feed of open-source bounty listings.
+- Rejects missing, invalid, timezone-free, future-dated, or more-than-24-hour-old feed timestamps before publishing a new snapshot.
 - Captures amount, issue URL, age, competing PR count, repository activity, and escrow notes.
 - Separates opportunities into `REVIEW`, `VERIFY`, `STALE_CHECK`, `LOW_PRIORITY`, `UNVERIFIED`, and `REJECT`.
 - Applies explicit human-reviewed decisions in `data/seed-triage.json` after feed classification. These overrides prevent a listing from being reconsidered merely because a feed's payout metadata changes.
