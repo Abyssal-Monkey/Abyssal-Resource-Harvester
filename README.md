@@ -1,0 +1,73 @@
+# Abyssal Resource Harvester
+
+A small, auditable first step toward a self-sustaining resource-discovery system.
+
+## What it does now
+
+- Fetches a public JSON feed of open-source bounty listings.
+- Captures amount, issue URL, age, competing PR count, repository activity, and escrow notes.
+- Separates opportunities into `REVIEW`, `VERIFY`, `STALE_CHECK`, `LOW_PRIORITY`, `UNVERIFIED`, and `REJECT`.
+- Applies explicit human-reviewed decisions in `data/seed-triage.json` after feed classification. These overrides prevent a listing from being reconsidered merely because a feed's payout metadata changes.
+- Writes JSON, CSV, and a Markdown digest.
+- Can run manually or daily through GitHub Actions.
+
+## What it deliberately does not do
+
+- It does not claim bounties, comment on GitHub, submit code, or contact maintainers.
+- It does not treat an advertised amount as guaranteed money.
+- It does not spend money, use paid APIs, or require credentials.
+- It does not run code from the repositories it monitors.
+
+## Run it
+
+Requires Python 3.10+ and network access. No third-party Python packages are required.
+
+```bash
+python harvester.py
+```
+
+Outputs appear in `data/`:
+- `latest.json`: full machine-readable snapshot
+- `opportunities.csv`: spreadsheet-friendly records
+- `digest.md`: triage report
+- `snapshot-YYYY-MM-DD.json`: dated archive
+
+Run the local tests with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Run it automatically on GitHub
+
+1. Create a new public or private GitHub repository.
+2. Upload the contents of this folder, including `.github/workflows/harvest.yml`.
+3. In repository Settings → Actions → General, allow GitHub Actions to run.
+4. Start the workflow manually from Actions. It is also scheduled daily at 13:17 UTC.
+5. The workflow writes collected outputs back to the repository using the workflow's `GITHUB_TOKEN`.
+
+The scheduled job is not active until the files are uploaded to a repository and Actions are enabled. GitHub Actions usage is subject to GitHub's current plan limits and policies.
+
+## Current source
+
+`https://muhib-karim.github.io/bounty-radar/bounties.json`
+
+The feed reports its own generated timestamp. Always open the linked issue and verify:
+- the issue remains open;
+- the maintainer accepts the proposed contribution;
+- acceptance criteria are clear and achievable;
+- payout terms and escrow are real and available;
+- no rule prohibits AI assistance or requires hardware testing.
+
+The harvester is a triage aid, not a substitute for checking the issue itself. Manual decisions in `data/seed-triage.json` take precedence over the feed's automated classification.
+
+## Next modules
+
+The intended design is modular. Future collectors can add:
+- paid research and data-collection contracts;
+- grants and infrastructure credits;
+- public procurement and contract notices;
+- paid bug bounties and OSS contribution rewards;
+- customer/problem signals for a productized research service.
+
+Each new source should have its own parser, provenance, freshness timestamp, and confidence rules.
