@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-07T04:49:26Z",
+  "source": "https://muhib-karim.github.io/bounty-radar/bounties.json",
+  "opportunities": [
+    {
+      "status": "REJECT",
+      "reason": "The issue explicitly prohibits AI coding agents and requires real-device testing; do not pursue.",
+      "title": "[BOUNTY] WearOS Support [$2340]",
+      "organization": "microg",
+      "repository": "GmsCore",
+      "issue": 2843,
+      "url": "https://github.com/microg/GmsCore/issues/2843",
+      "amount_usd": 2340,
+      "age_days": 1,
+      "open_competing_prs": 15,
+      "escrow_evidence": "Bounty radar warned the platform had been returning 502; verify independently.",
+      "source": "opire",
+      "evidence_note": "GitHub issue #2843 says AI coding agents are forbidden and requires human review plus physical testing on real hardware."
+    }
+  ]
+}
