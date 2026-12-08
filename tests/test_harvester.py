@@ -91,7 +91,7 @@ class HarvesterTests(unittest.TestCase):
                 harvester.DATA = old_data
 
     def test_non_object_feed_items_are_skipped(self):
-        payload = {"generatedAt": "test", "bounties": [None, {
+        payload = {"generatedAt": harvester.datetime.now(harvester.timezone.utc).isoformat(), "bounties": [None, {
             "title": "Valid", "amountUsd": 100, "escrow": "funded"
         }]}
         with tempfile.TemporaryDirectory() as directory:
