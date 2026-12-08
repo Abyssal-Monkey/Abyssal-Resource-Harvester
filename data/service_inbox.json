@@ -1,3 +1,30 @@
 {
-  "listings": []
+  "source": "Public Upwork listing page, reviewed 2026-12-08",
+  "listings": [
+    {
+      "title": "Data Mining expert needed",
+      "platform": "Upwork",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Data-Mining-expert-needed_~022129152585741305910/",
+      "task_type": "data_collection",
+      "fixed_price_usd": 30,
+      "estimated_hours": null,
+      "clear_deliverable": false,
+      "client_payment_verified": false,
+      "proposals_count": 0,
+      "proposal_count_band": "Less than 5",
+      "posted_age": "Posted 8 hours before observation",
+      "client_member_since": "2026-12-02",
+      "client_location": "Pakistan",
+      "requirements_summary": "Collect, extract, organize, and analyze online data; asks for web research, scraping, Excel/Google Sheets and data management. Scope and record count are not stated in the public excerpt.",
+      "observed_at_utc": "2026-12-08",
+      "evidence_note": "Public listing showed $30 fixed price, worldwide remote, intermediate level, less than 5 proposals, no interviews. Client joined Upwork Dec 2, 2026; payment history was not visible in the captured listing.",
+      "requires_calls": false,
+      "onsite": false,
+      "physical_presence": false,
+      "requires_private_account": false,
+      "requires_credentials": false,
+      "ai_prohibited": false,
+      "human_only": false
+    }
+  ]
 }
