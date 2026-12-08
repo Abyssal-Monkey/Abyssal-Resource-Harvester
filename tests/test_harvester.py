@@ -8,6 +8,35 @@ import harvester
 
 
 class HarvesterTests(unittest.TestCase):
+    def test_fresh_feed_timestamp_is_accepted(self):
+        now = harvester.datetime(2026, 12, 8, 12, 0, tzinfo=harvester.timezone.utc)
+        age = harvester.validate_feed_freshness(
+            {"generatedAt": "2026-12-08T00:00:00Z"}, now=now
+        )
+        self.assertEqual(age, 12.0)
+
+    def test_stale_feed_timestamp_is_rejected(self):
+        now = harvester.datetime(2026, 12, 8, 12, 0, tzinfo=harvester.timezone.utc)
+        with self.assertRaisesRegex(ValueError, "stale"):
+            harvester.validate_feed_freshness(
+                {"generatedAt": "2026-12-07T04:49:26.379Z"}, now=now
+            )
+
+    def test_missing_or_invalid_feed_timestamp_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "missing generatedAt"):
+            harvester.validate_feed_freshness({})
+        with self.assertRaisesRegex(ValueError, "valid ISO-8601"):
+            harvester.validate_feed_freshness({"generatedAt": "yesterday"})
+
+    def test_timezone_is_required_and_future_clock_skew_is_bounded(self):
+        with self.assertRaisesRegex(ValueError, "timezone"):
+            harvester.validate_feed_freshness({"generatedAt": "2026-12-08T11:00:00"})
+        now = harvester.datetime(2026, 12, 8, 12, 0, tzinfo=harvester.timezone.utc)
+        with self.assertRaisesRegex(ValueError, "future"):
+            harvester.validate_feed_freshness(
+                {"generatedAt": "2026-12-08T12:30:00Z"}, now=now
+            )
+
     def test_string_amount_is_unverified_not_sort_crash(self):
         row = harvester.normalize({"amountUsd": "250", "escrow": "funded"}, "now")
         self.assertEqual(row["status"], "UNVERIFIED")
