@@ -73,6 +73,15 @@ def score_listing(item: dict[str, Any]) -> tuple[int, str, list[str]]:
     else:
         reasons.append("Client/payment history not independently verified.")
 
+    proposals = item.get("proposals_count")
+    if isinstance(proposals, int) and not isinstance(proposals, bool):
+        if proposals >= 20:
+            score -= 15
+            reasons.append("Crowded proposal pool (20+ proposals).")
+        elif proposals >= 5:
+            score -= 5
+            reasons.append("Some proposal competition is already present.")
+
     if item.get("deadline_days") is not None:
         deadline = item.get("deadline_days")
         if isinstance(deadline, (int, float)) and not isinstance(deadline, bool) and deadline < 1:
