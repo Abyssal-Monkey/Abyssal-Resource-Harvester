@@ -14,7 +14,7 @@ import math
 import os
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -46,6 +46,28 @@ def fetch_feed() -> dict:
     if not isinstance(payload, dict) or not isinstance(payload.get("bounties"), list):
         raise ValueError("Unexpected feed schema: expected object with bounties[]")
     return payload
+
+
+def validate_feed_freshness(feed: dict, now: datetime | None = None, max_age_hours: int = 24) -> float:
+    """Reject feeds without a valid, recent generatedAt timestamp; return age in hours."""
+    raw_timestamp = feed.get("generatedAt")
+    if not isinstance(raw_timestamp, str) or not raw_timestamp.strip():
+        raise ValueError("Feed is missing generatedAt; refusing to treat undated data as current.")
+    try:
+        generated = datetime.fromisoformat(raw_timestamp.strip().replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError(f"Feed generatedAt is not a valid ISO-8601 timestamp: {raw_timestamp!r}") from exc
+    if generated.tzinfo is None:
+        raise ValueError("Feed generatedAt must include a timezone.")
+    current = now or datetime.now(timezone.utc)
+    if current.tzinfo is None:
+        raise ValueError("Validation clock must include a timezone.")
+    age_hours = (current.astimezone(timezone.utc) - generated.astimezone(timezone.utc)).total_seconds() / 3600
+    if age_hours < -0.25:
+        raise ValueError(f"Feed timestamp is more than 15 minutes in the future ({age_hours:.1f} hours).")
+    if age_hours > max_age_hours:
+        raise ValueError(f"Feed is stale ({age_hours:.1f} hours old; maximum is {max_age_hours} hours).")
+    return max(0.0, age_hours)
 
 
 def classify(item: dict) -> tuple[str, str]:
@@ -157,6 +179,12 @@ def main() -> int:
         print(f"Collection failed: {exc}", file=sys.stderr)
         return 2
 
+    try:
+        feed_age_hours = validate_feed_freshness(feed)
+    except ValueError as exc:
+        print(f"Collection rejected: {exc}", file=sys.stderr)
+        return 4
+
     warnings = []
     rows = []
     for index, item in enumerate(feed["bounties"]):
@@ -176,6 +204,7 @@ def main() -> int:
     snapshot = {
         "generated_at_utc": fetched_at,
         "feed_generated_at": feed.get("generatedAt"),
+        "feed_age_hours_at_collection": round(feed_age_hours, 2),
         "feed_url": FEED_URL,
         "count": len(rows),
         "status_counts": counts,
@@ -240,6 +269,7 @@ def main() -> int:
         "result": "success",
         "listings_collected": len(rows),
         "status_counts": counts,
+        "feed_age_hours_at_collection": round(feed_age_hours, 2),
         "warnings": warnings,
         "outputs": ["data/latest.json", "data/opportunities.csv", "data/digest.md",
                     f"data/snapshot-{date_tag}.json"],
