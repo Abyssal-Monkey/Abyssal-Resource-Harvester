@@ -72,3 +72,21 @@ The intended design is modular. Future collectors can add:
 - customer/problem signals for a productized research service.
 
 Each new source should have its own parser, provenance, freshness timestamp, and confidence rules.
+
+
+## Research and data-service experiment
+
+The first earning experiment focuses on web research, market research, fact-checking, document research, data collection, data cleanup, and spreadsheet work.
+
+- Add permitted, publicly sourced candidate listings to `data/service_inbox.json`.
+- Run `python service_triage.py` to rank them into `PRIORITY`, `REVIEW`, `VERIFY`, `LOW_PRIORITY`, or `REJECT`.
+- Results are written to `data/service_shortlist.json`.
+- Human-only tasks, calls, physical presence, private-account access, credentials, and explicit AI prohibitions are rejected.
+- A listed price is not proof of payment. Client identity, payment protection, scope, and acceptance criteria must be checked before work begins.
+
+Initial public discovery starting points (open and inspect listings manually; no marketplace scraping or applications are automated):
+
+- Upwork web research: https://www.upwork.com/freelance-jobs/web-research/
+- Upwork data collection: https://www.upwork.com/freelance-jobs/data-collection/
+
+The scanner does not scrape those marketplaces or bypass login, bot controls, or terms. Candidate records must be gathered through permitted means and reviewed before entering the inbox. No accounts, applications, client contact, purchases, or contracts are created by this system.
