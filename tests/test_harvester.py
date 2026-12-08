@@ -108,5 +108,32 @@ class HarvesterTests(unittest.TestCase):
                 harvester.DATA = old_data
 
 
+    def test_service_triage_prioritizes_clear_research_job(self):
+        score, decision, reasons = __import__("service_triage").score_listing({
+            "url": "https://example.com/job/1",
+            "task_type": "web_research",
+            "fixed_price_usd": 80,
+            "estimated_hours": 2,
+            "clear_deliverable": True,
+            "client_payment_verified": True,
+        })
+        self.assertEqual(decision, "PRIORITY")
+        self.assertGreaterEqual(score, 75)
+
+    def test_service_triage_rejects_human_only_and_physical_work(self):
+        triage = __import__("service_triage")
+        for flag in ("requires_calls", "onsite", "physical_presence", "ai_prohibited", "human_only"):
+            score, decision, _ = triage.score_listing({
+                "url": "https://example.com/job/2", "task_type": "web_research", flag: True
+            })
+            self.assertEqual(decision, "REJECT", flag)
+
+    def test_service_triage_requires_valid_source_and_supported_task(self):
+        triage = __import__("service_triage")
+        self.assertEqual(triage.score_listing({"task_type": "web_research"})[1], "REJECT")
+        self.assertEqual(triage.score_listing({
+            "url": "https://example.com/job/3", "task_type": "cold_calling"
+        })[1], "LOW_PRIORITY")
+
 if __name__ == "__main__":
     unittest.main()
