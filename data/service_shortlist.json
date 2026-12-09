@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-09T00:49:41+00:00",
+  "generated_at_utc": "2026-12-09T01:27:26+00:00",
   "count": 1,
   "decision_counts": {
     "PRIORITY": 0,
-    "REVIEW": 1,
-    "VERIFY": 0,
+    "REVIEW": 0,
+    "VERIFY": 1,
     "LOW_PRIORITY": 0,
     "REJECT": 0
   },
@@ -33,15 +33,15 @@
       "requires_credentials": false,
       "ai_prohibited": false,
       "human_only": false,
-      "score": 45,
-      "decision": "REVIEW",
+      "score": 20,
+      "decision": "VERIFY",
       "triage_reasons": [
-        "Advertised fixed price: $30; verify funded payment and scope.",
+        "Advertised fixed price: $30; this is not proof of funded payment.",
         "Time estimate missing; effort and effective rate are unknown.",
-        "Deliverable needs clarification.",
-        "Client/payment history not independently verified."
+        "Deliverable needs clarification; do not treat this as ready for work.",
+        "Client/payment history not independently verified; verify before committing effort."
       ],
-      "triaged_at_utc": "2026-12-09T00:49:41+00:00"
+      "triaged_at_utc": "2026-12-09T01:27:26+00:00"
     }
   ],
   "limitations": [
