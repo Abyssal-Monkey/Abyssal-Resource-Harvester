@@ -1,87 +1,109 @@
-# CresComm WiFi — Prospect Research Sample
+# CresComm WiFi — Prospect Research Sample (Corrected)
 
-**Pilot offer:** 15 researched business prospects for $35  
-**Sample:** 3 prospects selected from the current public-evidence research batch  
-**Research purpose:** Identify lodging operators with public evidence of possible guest Wi-Fi performance problems.
+**Audit date:** 2026-12-08  
+**Purpose:** Identify lodging businesses with public evidence of possible guest Wi-Fi reliability or coverage complaints.  
+**Scope:** Three sample prospects only. This is not a completed 15-prospect pilot.
 
 ## Important qualification note
 
-These are **prospects for a conversation**, not confirmed buyers or confirmed network faults. Guest reviews cannot identify whether the cause is the ISP/backhaul, Wi-Fi access-point placement, interference, configuration, or a device-specific problem. No business has been contacted. CresComm serviceability at each exact address has not been confirmed.
+These are **research leads for a possible discovery conversation**, not confirmed buyers, confirmed network faults, or confirmed CresComm service locations. Guest reviews describe individual experiences. They do not establish the cause, persistence, current status, service provider, management awareness, or willingness to purchase.
 
-CresComm advertises fixed wireless, fiber broadband, customized mesh Wi-Fi deployments, and commercial Wi-Fi systems. Its website says fixed-wireless coverage should be confirmed. The sample therefore identifies the customer-side opportunity and leaves technical fit/serviceability for CresComm to validate.
+A guest Wi-Fi problem could arise from upstream internet service, in-building access-point coverage, interference, configuration, congestion, or a guest device. A site assessment would be needed to diagnose it.
+
+CresComm's website advertises fixed wireless, fiber broadband, customized mesh wireless systems, and commercial Wi-Fi systems. Its site says fixed-wireless coverage should be confirmed. Exact-address CresComm availability has **not** been established for any prospect in this sample.
 
 ## 1. Olympic Inn & Suites — Port Angeles
 
-**Priority:** High  
+**Evidence status:** One verified review located  
+**Assessment:** Moderate research lead  
 **Address:** 1510 E Front St, Port Angeles, WA 98362  
 **Phone:** 360-452-4015  
 **Email:** info@olympicinnandsuites.net  
 **Website:** https://www.olympicinnandsuites.net/
 
-**Public evidence**
-- Verified guest review dated August 11, 2026 reported Wi-Fi not working.
-- A separate verified guest review dated October 6, 2026 reported repeated disconnections and said the property provided an in-room notice warning that Wi-Fi may not be reliable.
+### Public evidence
+- A Hotels.com review marked verified and dated **October 6, 2026** reports that Wi-Fi disconnects approximately every minute. The reviewer also says the hotel supplied a notice warning that Wi-Fi may not be reliable.
+- The same page shows an **August 11, 2026** verified review by Anne, but that review is positive and does **not** mention Wi-Fi. It is not evidence of a connectivity problem and is excluded.
 
-**Why it may fit:** Two recent reports plus a reported property notice create a stronger-than-usual signal that guest Wi-Fi reliability may be a known customer-experience issue.
+### Why it may fit
+The October review gives a specific, recent description of repeated disconnections and reports a property notice. That is enough to justify a carefully worded question, not a claim that the property has a confirmed network fault.
 
-**Caveat:** The notice is reported by a guest, not independently confirmed from a management statement. The cause and current status are unknown.
+### Limitations
+The reported notice is described by a guest and has not been independently confirmed from management. Only one relevant complaint was located in the checked source. Current performance and cause are unknown.
 
-**Sources**
-- https://uk.hotels.com/ho321176/olympic-inn-suites-port-angeles-united-states-of-america/
-- https://www.olympicinnandsuites.net/
-- https://olympiclodging.com/olympic-inn-suites-port-angeles/
+### Sources
+- Hotels.com review page: https://in.hotels.com/ho321176/olympic-inn-suites-port-angeles-united-states-of-america/
+- Official property website: https://www.olympicinnandsuites.net/
+- Additional property listing: https://olympiclodging.com/olympic-inn-suites-port-angeles/
 
 ## 2. Pacific Inn Motel — Forks
 
-**Priority:** Medium-high  
+**Evidence status:** Two guest reports located on TripAdvisor  
+**Assessment:** Moderate research lead  
 **Address:** 352 S Forks Ave, Forks, WA 98331  
 **Phone:** 360-374-9400  
 **Email:** info@pacificinnmotel.com  
 **Website:** https://www.pacificinnmotel.com/
 
-**Public evidence**
-- A verified guest review dated July 17, 2026 reported that Wi-Fi did not work.
-- A separate TripAdvisor review submitted in September 2026 described the connection as “a bit spotty.”
+### Public evidence
+- A TripAdvisor review describing a **June 2026** stay says Wi-Fi was down on arrival and remained somewhat unstable during the stay.
+- A separate TripAdvisor review dated **September 2026** says the Wi-Fi connection was “a bit spotty.”
 
-**Why it may fit:** Reports on separate travel platforms, several weeks apart, suggest a possible recurring guest experience issue.
+### Why it may fit
+Two separate guest reports several months apart describe intermittent connectivity. This is a plausible customer-experience lead, but not proof of a persistent or currently unresolved issue.
 
-**Caveat:** These reports do not establish a persistent fault, its cause, current status, or willingness to purchase a solution.
+### Limitations
+Both reports are on the same review platform. The July 17, 2026 Wotif review previously cited in the earlier report is positive and does **not** mention Wi-Fi. That claim has been removed. The cause, current status, and management awareness are unknown.
 
-**Sources**
-- https://www.wotif.co.nz/Forks-Hotels-Pacific-Inn-Motel.h4297664.Hotel-Information
-- https://www.tripadvisor.com.au/Hotel_Review-g58476-d672634-Reviews-or10-The_Pacific_Inn_Motel-Forks_Clallam_County_Washington.html
-- https://www.pacificinnmotel.com/
+### Sources
+- TripAdvisor reviews: https://www.tripadvisor.ca/Hotel_Review-g58476-d672634-Reviews-or10-The_Pacific_Inn_Motel-Forks_Clallam_County_Washington.html
+- Wotif listing checked to test the former attribution: https://www.wotif.co.nz/Forks-Hotels-Pacific-Inn-Motel.h4297664.Hotel-Information
+- Official property website: https://www.pacificinnmotel.com/
 
 ## 3. 3 Rivers Resort & Guide Service — Forks
 
-**Priority:** Medium  
+**Evidence status:** Two guest reports located on separate booking platforms  
+**Assessment:** Moderate research lead  
 **Address:** 7764 La Push Road, Forks, WA 98331  
 **Phone:** 360-374-5300  
 **Email:** threeriversresort@gmail.com  
 **Website:** https://www.forkslodging.net/
 
-**Public evidence**
-- A verified guest review dated July 4, 2026 said the Wi-Fi did not support watching TV.
-- A separate verified guest review dated July 29, 2026 described the Wi-Fi as spotty.
-- The property advertises free Wi-Fi.
+### Public evidence
+- A Trip.com guest review dated **July 28, 2026** says the Wi-Fi had been spotty for a long time and that the warning had been included in the property's information.
+- An Expedia review marked verified and dated **July 29, 2026** describes the Wi-Fi as spotty.
+- The booking listings advertise complimentary Wi-Fi.
 
-**Why it may fit:** Two verified reports within the same month point to a possible performance or coverage issue at a property that offers guest Wi-Fi.
+### Why it may fit
+Two reports on separate platforms within consecutive days suggest a possible guest Wi-Fi performance issue. The July 28 reviewer additionally says the warning appeared in the property information. That statement is still a guest's account, not a management confirmation.
 
-**Caveat:** The reports do not identify the cause, provider, persistence, current status, or operator awareness.
+### Limitations
+The reports do not establish the provider, technical cause, actual duration, current status, or willingness to purchase. The July 4 review previously cited in the earlier report has been removed from the evidence summary because its wording and property context were not sufficiently clear for this sample.
 
-**Sources**
-- https://www.forkswa.com/business-directory/3-rivers-resort/
-- https://www.expedia.com/Forks-Hotels-3-Rivers-Resort-And-Guide-Service.h87892967.Hotel-Information
-- https://www.google.com/travel/hotels/entity/ChgI7_mp0q3dqYSRARoLL2cvMXRoNjMxeTQQAQ
+### Sources
+- Expedia reviews: https://www.expedia.com/Forks-Hotels-3-Rivers-Resort-And-Guide-Service.h87892967.Hotel-Information
+- Trip.com reviews: https://in.trip.com/hotels/forks-hotel-detail-100409374/3-rivers-resort-and-guide-service/
+- Forks Chamber business directory: https://www.forkswa.com/business-directory/3-rivers-resort/
+- Property website: https://www.forkslodging.net/
 
 ---
 
 ## Research method and limits
 
-1. Use public business directories and official property pages to verify business identity, address, and public contact details.
-2. Prefer dated, verified guest reviews and independent corroboration.
-3. Record the review date and source; do not convert a guest complaint into a claim of a confirmed technical fault.
-4. Separate ISP availability from indoor Wi-Fi performance. A property may have adequate internet service but poor in-building coverage, or the reverse.
-5. Mark exact-address CresComm serviceability as **unverified** unless confirmed through CresComm or an authoritative address-level source.
+1. Record the review date, platform, and the substance of the guest's statement.
+2. Do not count a positive review as evidence of a fault, even if it is near a relevant negative review on the same page.
+3. Distinguish a verified booking-platform review from a management statement. “Verified” on a platform does not mean the technical claim has been independently tested.
+4. Treat multiple platforms as corroboration only when the reports are genuinely separate and refer to the same property.
+5. Do not infer ISP/backhaul failure from a Wi-Fi complaint.
+6. Do not claim CresComm coverage until exact-address serviceability is confirmed.
+7. Do not infer buyer intent from public complaints.
 
-**No outreach, calls, emails, site-survey submissions, or purchases have been made.**
+## Status and permissions
+
+- This corrected sample contains **three research leads**, not 15.
+- The proposed 15-prospect pilot for $35 is an untested offer. The remaining 12 prospects have not been researched and qualified for delivery.
+- No business has been contacted. No calls, emails, site-survey submissions, purchases, or payments have been made.
+- No exact-address CresComm coverage result has been obtained.
+- This sample is provided for evaluation and independent review, not as a representation that CresComm can serve these properties.
+
+**Correction note:** This version supersedes the earlier sample. It removes the unsupported Olympic August Wi-Fi complaint, corrects the Pacific Inn review attribution, and replaces the ambiguous 3 Rivers July 4 reference with the July 28 and July 29 reports.
