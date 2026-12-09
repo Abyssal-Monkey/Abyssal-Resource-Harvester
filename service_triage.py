@@ -41,13 +41,11 @@ def score_listing(item: dict[str, Any]) -> tuple[int, str, list[str]]:
 
     price = item.get("fixed_price_usd")
     if not isinstance(price, (int, float)) or isinstance(price, bool) or price <= 0:
-        reasons.append("No verified fixed price; clarify budget and payment terms.")
-        score = 25
-        decision = "VERIFY"
+        reasons.append("No valid fixed price; clarify budget and payment terms.")
+        score = 15
     else:
-        score = 45
-        reasons.append(f"Advertised fixed price: ${price:g}; verify funded payment and scope.")
-        decision = "REVIEW"
+        score = 25
+        reasons.append(f"Advertised fixed price: ${price:g}; this is not proof of funded payment.")
 
     hours = item.get("estimated_hours")
     if isinstance(hours, (int, float)) and not isinstance(hours, bool) and hours > 0:
@@ -55,23 +53,29 @@ def score_listing(item: dict[str, Any]) -> tuple[int, str, list[str]]:
         if effective >= 25:
             score += 20
             reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
-        elif effective < 12:
+        elif effective >= 12:
+            score += 10
+            reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
+        else:
             score -= 15
             reasons.append(f"Estimated gross rate is low at about ${effective:.2f}/hour.")
     else:
+        score -= 5
         reasons.append("Time estimate missing; effort and effective rate are unknown.")
 
-    if item.get("clear_deliverable") is True:
-        score += 15
+    deliverable_clear = item.get("clear_deliverable") is True
+    if deliverable_clear:
+        score += 20
         reasons.append("Deliverable is clearly defined.")
     else:
-        reasons.append("Deliverable needs clarification.")
+        reasons.append("Deliverable needs clarification; do not treat this as ready for work.")
 
-    if item.get("client_payment_verified") is True:
-        score += 15
+    payment_verified = item.get("client_payment_verified") is True
+    if payment_verified:
+        score += 20
         reasons.append("Client/payment history has been independently checked.")
     else:
-        reasons.append("Client/payment history not independently verified.")
+        reasons.append("Client/payment history not independently verified; verify before committing effort.")
 
     proposals = item.get("proposals_count")
     if isinstance(proposals, int) and not isinstance(proposals, bool):
@@ -88,9 +92,12 @@ def score_listing(item: dict[str, Any]) -> tuple[int, str, list[str]]:
             score -= 10
             reasons.append("Very short deadline increases delivery risk.")
 
-    if score >= 75:
+    # Scope and client/payment evidence are hard gates for REVIEW or PRIORITY.
+    if not deliverable_clear or not payment_verified:
+        decision = "VERIFY"
+    elif score >= 75:
         decision = "PRIORITY"
-    elif score >= 45:
+    elif score >= 50:
         decision = "REVIEW"
     else:
         decision = "VERIFY"
