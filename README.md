@@ -11,6 +11,7 @@ A small, auditable first step toward a self-sustaining resource-discovery system
 - When dollar amounts are missing, still promotes recent low-competition active repos to `VERIFY` so they are not invisible.
 - Applies explicit human-reviewed decisions in `data/seed-triage.json` after feed classification.
 - Collects secondary bounty sources, remote job-board research/data matches, and ranks manually collected remote leads.
+- **Promotes the strongest job-board research candidates into the remote inbox** so discovery feeds triage instead of dying in a dump file.
 - Writes JSON, CSV, Markdown digests, and a single **income action digest**.
 - Runs manually or daily through GitHub Actions.
 
@@ -18,10 +19,11 @@ A small, auditable first step toward a self-sustaining resource-discovery system
 
 Right now the highest-probability path to cash is **remote research / data / pricing / market intelligence work**, not open-source bounties (most current bounty listings lack machine-readable amounts).
 
-1. Keep `data/remote_opportunity_inbox.json` stocked with real public leads you have inspected.
+1. Job boards are collected → strongest research matches are auto-promoted into `data/remote_opportunity_inbox.json`.
 2. Run the pipeline (or let Actions do it) → read `data/income_action_digest.md`.
 3. Open the top VERIFY items on the live platform, confirm funded payment + scope, then apply only when clean.
 4. Use the demo reports in `research/` and the template in `templates/` as proof of work samples.
+5. Keep adding strong public leads you personally inspect into the inbox with honest dimension scores.
 
 ## What it deliberately does not do
 
@@ -39,8 +41,9 @@ Requires Python 3.10+ and network access. No third-party Python packages are req
 python harvester.py
 python secondary_bounty_collector.py
 python service_triage.py
-python remote_opportunity_pipeline.py
 python remote_job_board_collector.py
+python promote_job_board_candidates.py
+python remote_opportunity_pipeline.py
 python income_action_digest.py
 ```
 
@@ -48,6 +51,7 @@ Outputs appear in `data/`:
 - `latest.json` / `opportunities.csv` / `digest.md` — primary bounty snapshot
 - `remote_opportunity_shortlist.json` / `.csv` — ranked remote leads
 - `remote_job_board_candidates.json` / `.csv` — public job-board research matches
+- `remote_opportunity_inbox.json` — scored inbox (manual + auto-promoted)
 - `income_action_digest.md` — **start here each day**
 - dated snapshots and secondary sources
 
@@ -79,12 +83,13 @@ Always open the linked issue and verify status, acceptance criteria, and real pa
 
 - Secondary bounty collector (Daily Bug Bounties style public dataset)
 - Remote job boards: We Work Remotely, Himalayas, Jobicy, Remotive (attribution required; internal discovery only)
+- Auto-promotion of strongest job-board research matches into the scored inbox
 - Manual remote opportunity inbox + scoring model
 - Optional SAM.gov research/data notices
 
 ## Next modules (roadmap)
 
-- More high-quality remote research sources with strict rate limits and attribution
 - Outcome logging (applied / won / paid) to improve scoring weights
 - Lightweight proposal templates tuned to the demo reports already in `research/`
 - Stronger signal extraction from bounty issue bodies when amountUsd is absent
+- More high-quality remote research sources with strict rate limits and attribution
