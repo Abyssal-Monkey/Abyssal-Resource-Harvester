@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-11T23:31:25+00:00
+Generated: 2026-12-11T23:31:50+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-11T23:31:25+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 2, 'REJECT_OR_STALE': 0, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-11T23:31:49+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 4, 'REJECT_OR_STALE': 10, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -41,6 +41,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 - **Market Research Specialist Needed** — score 62 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999/)
 - **Market Research Consultant for Business Idea Validation and Pricing** — score 60 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904/)
+- **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168464-actuary-uk-6)
+- **Enablement Specialist** — score 50 — [Himalayas](https://himalayas.app/companies/arkatechture/jobs/enablement-specialist)
 
 ## Open-source bounty signals
 
@@ -52,7 +54,7 @@ Manual inspection of a few recent low-competition issues can still surface work.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-11T23:31:25+00:00 | Count: 198
+- Generated: 2026-12-11T23:31:49+00:00 | Count: 198
 - Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 17}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
