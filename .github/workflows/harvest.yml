@@ -2,7 +2,7 @@ name: Harvest public opportunities
 
 on:
   push:
-    branches: [main, feature/multi-source-bounty-collector]
+    branches: [main, feature/multi-source-bounty-collector, feature/remote-income-opportunity-engine]
   workflow_dispatch:
   schedule:
     - cron: "17 13 * * *"
@@ -42,7 +42,7 @@ jobs:
           echo "## Secondary bounty source unavailable" >> "$GITHUB_STEP_SUMMARY"
           echo "The secondary source failed freshness or schema validation. Existing outputs were not replaced." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Secondary bounty source collection failed."
-      - name: Rank research and data-service opportunities
+      - name: Rank remote research, data, and automation opportunities
         run: python service_triage.py
       - name: Commit updated resource records
         if: always()
