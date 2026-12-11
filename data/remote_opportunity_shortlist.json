@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T23:31:49+00:00",
-  "count": 17,
+  "generated_at_utc": "2026-12-11T23:32:09+00:00",
+  "count": 20,
   "duplicates_removed": 0,
   "decision_counts": {
     "PRIORITY_REVIEW": 0,
     "VERIFY": 3,
     "LOW_PRIORITY": 4,
-    "REJECT_OR_STALE": 10,
+    "REJECT_OR_STALE": 13,
     "REJECT_OR_REFRESH": 0
   },
   "listings": [
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -88,7 +88,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Current search result shows USD 150 fixed, worldwide remote, 4-5 competitor service prices, 20-50 proposals, client USD 12K spend and 53 hires. Earlier scan recorded a different posted-age value; posted_at left unknown rather than reconciling inconsistent timestamps. Call/transcription scope and funded milestone remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Pricing-Comparison-Researcher-Needed-for-Small-Business-Growth_~022130460199106107198",
-      "observed_age_hours": 15.2,
+      "observed_age_hours": 15.3,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -178,7 +178,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 6 days earlier, USD 1,000 fixed, worldwide remote, 50+ proposals, 18 interviewing, client $14K spend and 22 hires. Full scope, milestone funding, and current availability require live-page verification.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999",
-      "observed_age_hours": 15.2,
+      "observed_age_hours": 15.3,
       "posted_age_days": 8.0,
       "score": 62,
       "decision": "LOW_PRIORITY",
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -225,7 +225,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 4 days earlier, US-located freelancers only, remote, hourly with no visible rate, 20-50 proposals, 3 interviewing, client $2.1K spend and 2 hires. Customer recruitment/interview requirement may require live human work.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904",
-      "observed_age_hours": 15.2,
+      "observed_age_hours": 15.3,
       "posted_age_days": 5.0,
       "score": 60,
       "decision": "LOW_PRIORITY",
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -287,7 +287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Enablement Specialist",
@@ -335,7 +335,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -383,7 +383,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -431,7 +431,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Client Operations Associate",
@@ -479,7 +479,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Client Relationship Associate",
@@ -527,7 +527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Database Admin/Architect (BES)",
@@ -575,7 +575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Freelancer - Senior SAP Master Data & Data Migration Specialist",
@@ -623,7 +623,103 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+    },
+    {
+      "title": "NECSWS: Senior Service Designer - 12 week contract",
+      "source_name": "We Work Remotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "observed_at_utc": "2026-12-11T23:32:09+00:00",
+      "posted_at": "2026-12-09T13:20:29+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from We Work Remotely. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Headquarters: London, England, United Kingdom Company Description Come join us and make a difference in the world! NO AGENCIES PLEASE Job Description We are looking for a Senior Service Designer for a 12 Week Contract - the ideal candidate will be available to start on 4th January. At NEC Digital Studio, we believe in design practices that make the world more human. NEC Digital Studio was created ",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 30. Signals: soft terms: research; fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 30,
+      "canonical_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 2.4,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+    },
+    {
+      "title": "Noventra Group Europe: Paid Media Specialist",
+      "source_name": "We Work Remotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "observed_at_utc": "2026-12-11T23:32:09+00:00",
+      "posted_at": "2026-12-08T17:15:02+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from We Work Remotely. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Headquarters: Gabriël Metsustraat, 1071 EA Amsterdam URL: https://noventraeurope.com/ About Noventra ## Who We Are & What You'll Do Noventra Group works with selected brands, retail partners, and commercial channels across Europe, with a focus on retail partnership, product sourcing, brand development, and commercial market expansion. As our brand partners accelerate their e-commerce and digital p",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 33. Signals: soft terms: data, insights; fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 33,
+      "canonical_url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 3.3,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "People Systems & Payroll Analyst",
@@ -671,7 +767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
@@ -719,7 +815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "Stripe: Paid Media Lead, OpenRouter",
@@ -767,7 +863,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+    },
+    {
+      "title": "Technology Marketing Professional",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional",
+      "observed_at_utc": "2026-12-11T23:32:09+00:00",
+      "posted_at": "2026-12-11T23:01:04+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "• Create innovative marketing campaigns • Create innovative social media traffic • Produce designs for innovative and attractive marketing material • Continue to expand on our branding initiatives • Responsible for lead generation, volume, and cost per lead • Oversee new opportunities for generating leads • Create long-term brand strategy and initiatives • Proactively pursue new channels to lead b",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: research; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     },
     {
       "title": "VP, Strategic Accounts",
@@ -815,7 +959,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:31:49+00:00"
+      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
     }
   ],
   "guardrails": [
