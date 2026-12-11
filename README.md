@@ -115,3 +115,8 @@ python remote_opportunity_pipeline.py
 ```
 
 Input: `data/remote_opportunity_inbox.json`. Outputs: `data/remote_opportunity_shortlist.json` and `data/remote_opportunity_shortlist.csv`. See `research/remote_opportunity_intake_pipeline.md` for the schema, hard stops, source strategy, and limitations. This is not an automated marketplace scraper and never applies or contacts buyers.
+
+
+## SAM.gov research/data notice discovery
+
+`sam_opportunity_collector.py` searches the official SAM.gov API for recent research/data-related federal notices. It requires the repository Actions secret `SAM_API_KEY`; without it, the collector safely records a skipped state. See `research/sam_gov_collector.md`. SAM notices are not assumed to be remote or suitable for an individual.
