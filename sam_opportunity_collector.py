@@ -100,7 +100,10 @@ def fetch_keyword(api_key: str, keyword: str, posted_from: str, posted_to: str, 
         try:
             with urlopen(request, timeout=timeout) as response:
                 payload = json.loads(response.read().decode("utf-8"))
-        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        except HTTPError as exc:
+            # Report only the HTTP status; never expose the request URL or API key.
+            raise RuntimeError(f"SAM.gov request failed for keyword {keyword!r}: HTTP {exc.code}") from None
+        except (URLError, TimeoutError, OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
             # Do not print the request URL: the API key is a query parameter.
             raise RuntimeError(f"SAM.gov request failed for keyword {keyword!r}: {type(exc).__name__}") from None
         if not isinstance(payload, dict):
