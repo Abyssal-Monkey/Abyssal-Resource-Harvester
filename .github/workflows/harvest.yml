@@ -2,7 +2,7 @@ name: Harvest public opportunities
 
 on:
   push:
-    branches: [main, feature/multi-source-bounty-collector, feature/remote-paid-demand-scan]
+    branches: [main, feature/multi-source-bounty-collector, feature/remote-paid-demand-scan, feature/remote-job-board-sources]
   workflow_dispatch:
   schedule:
     - cron: "17 13 * * *"
@@ -58,6 +58,16 @@ jobs:
           echo "::warning::SAM.gov collection failed; continuing with independent remote-opportunity processing."
       - name: Normalize and score remote paid-demand leads
         run: python remote_opportunity_pipeline.py
+      - name: Collect remote research and data job boards
+        id: remote_job_boards
+        continue-on-error: true
+        run: python remote_job_board_collector.py
+      - name: Report remote job-board source status
+        if: steps.remote_job_boards.outcome == 'failure'
+        run: |
+          echo "## Remote job-board collection partially or fully unavailable" >> "$GITHUB_STEP_SUMMARY"
+          echo "Each publisher is isolated in the collector. Inspect source_status in data/remote_job_board_candidates.json before relying on results." >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Remote job-board collection had no successful source."
       - name: Commit updated resource records
         if: always() && github.ref == 'refs/heads/main'
         run: |
