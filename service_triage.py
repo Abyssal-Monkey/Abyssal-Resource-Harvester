@@ -59,15 +59,6 @@ def score_listing(item: dict[str, Any], today: date | None = None) -> tuple[int,
     if status in {"closed", "cancelled", "canceled", "awarded", "withdrawn", "filled"}:
         return 0, "CLOSED", [f"Listing status is {status}."]
 
-    observed = _date(item.get("observed_at_utc"))
-    if observed is None:
-        return 0, "VERIFY", ["Observation date is missing or invalid; freshness cannot be established."]
-    age_days = (today - observed).days
-    if age_days < 0:
-        return 0, "VERIFY", ["Observation date is in the future; check source record."]
-    if age_days > 3:
-        return 0, "STALE_CHECK", [f"Last observed {age_days} days ago; reopen the source before treating it as active."]
-
     blocked = [flag for flag in BLOCK_FLAGS if item.get(flag) is True]
     if blocked:
         return 0, "REJECT", [f"Outside the remote/AI-assisted operating model: {', '.join(blocked)}."]
@@ -76,6 +67,15 @@ def score_listing(item: dict[str, Any], today: date | None = None) -> tuple[int,
     track = TASK_TRACKS.get(task_type)
     if not track:
         return 5, "LOW_PRIORITY", ["Task type is not mapped to the current remote research/data/automation scope."]
+
+    observed = _date(item.get("observed_at_utc"))
+    if observed is None:
+        return 0, "VERIFY", ["Observation date is missing or invalid; freshness cannot be established."]
+    age_days = (today - observed).days
+    if age_days < 0:
+        return 0, "VERIFY", ["Observation date is in the future; check source record."]
+    if age_days > 3:
+        return 0, "STALE_CHECK", [f"Last observed {age_days} days ago; reopen the source before treating it as active."]
 
     reasons: list[str] = [f"Income track: {track}."]
     score = 10
