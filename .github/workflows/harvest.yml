@@ -2,7 +2,7 @@ name: Harvest public opportunities
 
 on:
   push:
-    branches: [main, feature/multi-source-bounty-collector]
+    branches: [main, feature/multi-source-bounty-collector, feature/remote-paid-demand-scan]
   workflow_dispatch:
   schedule:
     - cron: "17 13 * * *"
@@ -44,6 +44,8 @@ jobs:
           echo "::warning::Secondary bounty source collection failed."
       - name: Rank research and data-service opportunities
         run: python service_triage.py
+      - name: Normalize and score remote paid-demand leads
+        run: python remote_opportunity_pipeline.py
       - name: Commit updated resource records
         if: always()
         run: |
