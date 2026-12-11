@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "collection_policy": "Manually enter listings only after checking source terms and permitted access. Do not scrape login-only marketplaces or bypass controls.",
+  "listings": []
+}
