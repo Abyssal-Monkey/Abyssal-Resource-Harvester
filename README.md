@@ -90,3 +90,13 @@ Initial public discovery starting points (open and inspect listings manually; no
 - Upwork data collection: https://www.upwork.com/freelance-jobs/data-collection/
 
 The scanner does not scrape those marketplaces or bypass login, bot controls, or terms. Candidate records must be gathered through permitted means and reviewed before entering the inbox. No accounts, applications, client contact, purchases, or contracts are created by this system.
+
+
+## Public procurement opportunity triage
+
+- Add manually checked public tender notices to `data/procurement_inbox.json`.
+- Run `python procurement_triage.py` to produce `data/procurement_shortlist.json`.
+- Notices are ranked for marine, mechanical, inspection, and operational relevance, while deadlines, source status, geography, reviewed scope, and eligibility uncertainty remain visible.
+- Larger shipyard/prime-contractor notices are labeled `TEAMING_LEAD`, not treated as solo bids.
+- The initial seed is the WSDOT M.V. Chimacum drydocking notice (deadline 2027-01-12), identified as a potential teaming signal only. Full solicitation review and subcontracting eligibility are still outstanding.
+- This module does not scrape portals, register suppliers, bid, contact buyers, or commit funds. Official notice and addenda remain authoritative.
