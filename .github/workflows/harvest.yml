@@ -42,6 +42,8 @@ jobs:
           echo "## Secondary bounty source unavailable" >> "$GITHUB_STEP_SUMMARY"
           echo "The secondary source failed freshness or schema validation. Existing outputs were not replaced." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Secondary bounty source collection failed."
+      - name: Rank public procurement notices
+        run: python procurement_triage.py
       - name: Rank research and data-service opportunities
         run: python service_triage.py
       - name: Commit updated resource records
