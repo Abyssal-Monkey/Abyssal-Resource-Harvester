@@ -1,5 +1,67 @@
 {
   "schema_version": 1,
-  "collection_policy": "Manually enter listings only after checking source terms and permitted access. Do not scrape login-only marketplaces or bypass controls.",
-  "listings": []
+  "collection_policy": "Public marketplace listings observed through web search. Recheck the live listing and platform terms before any application. No scraping, outreach, or account actions.",
+  "listings": [
+    {
+      "title": "Market Research Specialist Needed",
+      "source_name": "Upwork",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999/",
+      "observed_at_utc": "2026-12-11T08:20:00Z",
+      "posted_at": "2026-12-04T00:00:00Z",
+      "status": "unknown",
+      "budget_amount": 1000,
+      "budget_currency": "USD",
+      "remote_status": "Remote; worldwide",
+      "eligibility": "Worldwide listing; confirm individual eligibility and contract terms",
+      "payment_terms": "Upwork fixed-price listing; funded milestone/payment protection not verified",
+      "buyer_evidence": "Listing shows USD 14K total spend and 22 hires; not independent proof of this job's funding",
+      "deliverable": "Market research for product launch: target audiences, competitor analysis, customer insights, trends, and actionable report",
+      "buyer_activity": "50+ proposals; 18 interviewing; last viewed 3 days before observation",
+      "score_dimensions": {
+        "buyer_evidence": 15,
+        "scope_clarity": 13,
+        "budget_quality": 10,
+        "freshness_activity": 10,
+        "remote_eligibility": 10,
+        "competition": 0,
+        "repeat_potential": 4
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Search result showed posted 6 days earlier, USD 1,000 fixed, worldwide remote, 50+ proposals, 18 interviewing, client $14K spend and 22 hires. Full scope, milestone funding, and current availability require live-page verification."
+    },
+    {
+      "title": "Market Research Consultant for Business Idea Validation and Pricing",
+      "source_name": "Upwork",
+      "source_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904/",
+      "observed_at_utc": "2026-12-11T08:20:00Z",
+      "posted_at": "2026-12-07T00:00:00Z",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote; US-located freelancers only",
+      "eligibility": "US-location requirement appears geographically compatible; account/work-authorization eligibility unverified",
+      "payment_terms": "Hourly listing; rate and payment protection not visible in search result",
+      "buyer_evidence": "Listing shows USD 2.1K total spend and 2 hires; limited history",
+      "deliverable": "Validate business idea, analyze target market and competitors, recommend pricing, recruit/interview prospective customers, and produce an evidence-backed go/revise/pause report",
+      "buyer_activity": "20-50 proposals; 3 interviewing; client last viewed yesterday",
+      "human_only_requirements": "Recruiting and interviewing prospective customers; determine whether live calls are required",
+      "score_dimensions": {
+        "buyer_evidence": 10,
+        "scope_clarity": 15,
+        "budget_quality": 5,
+        "freshness_activity": 12,
+        "remote_eligibility": 10,
+        "competition": 3,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Search result showed posted 4 days earlier, US-located freelancers only, remote, hourly with no visible rate, 20-50 proposals, 3 interviewing, client $2.1K spend and 2 hires. Customer recruitment/interview requirement may require live human work."
+    }
+  ]
 }
