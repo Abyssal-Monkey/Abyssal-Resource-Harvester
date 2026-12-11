@@ -56,8 +56,6 @@ jobs:
           echo "## SAM.gov unavailable; independent pipeline continues" >> "$GITHUB_STEP_SUMMARY"
           echo "The SAM.gov collector failed. Its output records the error. This does not block the remote paid-demand pipeline or other independent sources." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::SAM.gov collection failed; continuing with independent remote-opportunity processing."
-      - name: Normalize and score remote paid-demand leads
-        run: python remote_opportunity_pipeline.py
       - name: Collect remote research and data job boards
         id: remote_job_boards
         continue-on-error: true
@@ -68,6 +66,12 @@ jobs:
           echo "## Remote job-board collection partially or fully unavailable" >> "$GITHUB_STEP_SUMMARY"
           echo "Each publisher is isolated in the collector. Inspect source_status in data/remote_job_board_candidates.json before relying on results." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Remote job-board collection had no successful source."
+      - name: Promote strongest job-board candidates into remote inbox
+        id: promote_candidates
+        continue-on-error: true
+        run: python promote_job_board_candidates.py
+      - name: Normalize and score remote paid-demand leads
+        run: python remote_opportunity_pipeline.py
       - name: Build income action digest
         run: python income_action_digest.py
       - name: Commit updated resource records
