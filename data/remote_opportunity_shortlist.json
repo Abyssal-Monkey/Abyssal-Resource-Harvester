@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T09:25:00+00:00",
+  "generated_at_utc": "2026-12-11T09:35:08+00:00",
   "count": 5,
   "duplicates_removed": 0,
   "decision_counts": {
@@ -42,7 +42,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Public listing search result shows $200 fixed, worldwide remote, ongoing project/contract-to-hire, detailed research and spreadsheet deliverables, authoritative-source requirements, 20-50 proposals, 1 interviewing, and client history of $5K spend/6 hires. Listing explicitly rejects unsupported AI-generated statistics; every claim needs source evidence. Exact scope, hours, funded milestone, and current availability remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Travel-Research-Specialist-Data-Collection-Research-for-Digital-Campaigns_~022131019384963967648",
-      "observed_age_hours": 0.3,
+      "observed_age_hours": 0.5,
       "score": 78,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2026-12-11T09:25:00+00:00"
+      "triaged_at_utc": "2026-12-11T09:35:08+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -88,7 +88,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Current search result shows USD 150 fixed, worldwide remote, 4-5 competitor service prices, 20-50 proposals, client USD 12K spend and 53 hires. Earlier scan recorded a different posted-age value; posted_at left unknown rather than reconciling inconsistent timestamps. Call/transcription scope and funded milestone remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Pricing-Comparison-Researcher-Needed-for-Small-Business-Growth_~022130460199106107198",
-      "observed_age_hours": 1.1,
+      "observed_age_hours": 1.3,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T09:25:00+00:00"
+      "triaged_at_utc": "2026-12-11T09:35:08+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -133,7 +133,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result shows worldwide remote, hourly USD 5-16, less than 30 hours/week, duration over 6 months, 15-20 proposals, and no interviews. Client joined one day before observation; buyer payment history and payment protection are unverified. Rate is low and client risk is elevated.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Research-Assistant-for-SaaS_~022130982108346518647",
-      "observed_age_hours": 0.3,
+      "observed_age_hours": 0.5,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2026-12-11T09:25:00+00:00"
+      "triaged_at_utc": "2026-12-11T09:35:08+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -178,7 +178,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 6 days earlier, USD 1,000 fixed, worldwide remote, 50+ proposals, 18 interviewing, client $14K spend and 22 hires. Full scope, milestone funding, and current availability require live-page verification.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999",
-      "observed_age_hours": 1.1,
+      "observed_age_hours": 1.3,
       "posted_age_days": 7.4,
       "score": 62,
       "decision": "LOW_PRIORITY",
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2026-12-11T09:25:00+00:00"
+      "triaged_at_utc": "2026-12-11T09:35:08+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -225,7 +225,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 4 days earlier, US-located freelancers only, remote, hourly with no visible rate, 20-50 proposals, 3 interviewing, client $2.1K spend and 2 hires. Customer recruitment/interview requirement may require live human work.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904",
-      "observed_age_hours": 1.1,
+      "observed_age_hours": 1.3,
       "posted_age_days": 4.4,
       "score": 60,
       "decision": "LOW_PRIORITY",
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T09:25:00+00:00"
+      "triaged_at_utc": "2026-12-11T09:35:08+00:00"
     }
   ],
   "guardrails": [
