@@ -1,0 +1,20 @@
+{
+  "notices": [
+    {
+      "title": "M.V. Chimacum Drydocking Contract No. XE3778",
+      "buyer": "Washington State Department of Transportation",
+      "url": "https://wsdot.wa.gov/business-wsdot/contracts/search-contracting-opportunities",
+      "source_name": "WSDOT Contracting Opportunities",
+      "official_source": true,
+      "status": "Open",
+      "published_date": "2026-11-24",
+      "deadline": "2027-01-12",
+      "location": "Washington, Pacific Northwest",
+      "summary": "Olympic Class ferry drydocking, USCG credit drydocking and internal structural examinations, sea valve inspections, hull and guard inspection and coatings, potable water tank inspections, keel cooler gasket replacement.",
+      "scope_document_reviewed": false,
+      "requires_prime_contractor": true,
+      "individual_eligibility_confirmed": false,
+      "evidence_note": "Public listing describes vessel drydocking and inspection work. Treat as a potential subcontracting signal only until the full solicitation and prime-contractor requirements are reviewed."
+    }
+  ]
+}
