@@ -98,6 +98,7 @@ The remote-income research workstream is separate from the software-bounty colle
 
 - `research/remote_paid_demand_scan_2026-12-11.md`: dated scan of buyer-posted remote research opportunities, including scope, budget, competition, buyer-history signals, and unresolved payment/eligibility questions.
 - `research/demo_us_remote_bookkeeping_pricing_2026-12-11.md`: completed example of a sourced competitor-pricing report using five providers' own public pricing pages.
+- `research/remote_opportunity_scoring_model.md`: evidence-weighted 100-point triage rubric, hard-stop rules, and worked scores for the observed buyer listings.
 - `templates/competitor_pricing_intelligence_brief.md`: reusable report structure for future client work.
 
 The demonstration is not a claim of client experience or a market-wide price survey. It records public prices, separates facts from unknowns, and explicitly limits the conclusions. No applications, buyer outreach, purchases, or contracts are made by this workflow.
