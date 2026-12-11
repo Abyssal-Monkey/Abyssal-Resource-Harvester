@@ -1,0 +1,32 @@
+{
+  "status": "error",
+  "generated_at_utc": "2026-12-11T09:18:46+00:00",
+  "source": "https://api.sam.gov/opportunities/v2/search",
+  "search_window": {
+    "posted_from": "11/11/2026",
+    "posted_to": "12/11/2026"
+  },
+  "keywords": [
+    "market research",
+    "data analysis",
+    "research",
+    "survey",
+    "evaluation",
+    "information management"
+  ],
+  "count": 0,
+  "listings": [],
+  "errors": [
+    "SAM.gov request failed for keyword 'market research': HTTP 401",
+    "SAM.gov request failed for keyword 'data analysis': HTTP 401",
+    "SAM.gov request failed for keyword 'research': HTTP 401",
+    "SAM.gov request failed for keyword 'survey': HTTP 401",
+    "SAM.gov request failed for keyword 'evaluation': HTTP 401",
+    "SAM.gov request failed for keyword 'information management': HTTP 401"
+  ],
+  "guardrails": [
+    "SAM.gov metadata does not establish remote delivery or individual eligibility.",
+    "Read the complete solicitation and all amendments before considering a response.",
+    "No account creation, vendor registration, bid submission, or contracting is performed."
+  ]
+}
