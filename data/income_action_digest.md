@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-11T23:27:13+00:00
+Generated: 2026-12-11T23:31:25+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,7 +8,7 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-11T23:27:12+00:00
+- Generated: 2026-12-11T23:31:25+00:00
 - Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 2, 'REJECT_OR_STALE': 0, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
@@ -52,21 +52,21 @@ Manual inspection of a few recent low-competition issues can still surface work.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-11T23:27:13+00:00 | Count: 204
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 23}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-11T23:31:25+00:00 | Count: 198
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 17}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
+- **Consumer Planning Specialist - Remote | Upto $120/hr** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-remote-upto-120-hr-5008882715) | salary not stated
+- **Computational Biologist - Fully Remote | Upto $100/hr** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-upto-100-hr-557390387) | salary not stated
+- **IP Expert - Patent Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/ip-expert-patent-specialist-1732212237) | salary not stated
+- **Labor And Employment Attorney** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/labor-and-employment-attorney-5636155775) | salary not stated
+- **Data Analytics Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/metlife-legal-plans/jobs/data-analytics-engineer) | salary not stated
+- **Freelancer - Senior SAP Master Data & Data Migration Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/career-factory-eu/jobs/freelancer-senior-sap-master-data-data-migration-specialist) | salary not stated
 - **Data Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/matrix-global/jobs/data-scientist-2170683315) | salary not stated
 - **VP, Strategic Accounts** @ unknown — [Himalayas](https://himalayas.app/companies/healthcentral/jobs/vp-strategic-accounts) | salary not stated
 - **Client Relationship Associate** @ unknown — [Himalayas](https://himalayas.app/companies/management-science-associates-inc/jobs/client-relationship-associate) | salary not stated
 - **Database Admin/Architect (BES)** @ unknown — [Himalayas](https://himalayas.app/companies/le-fant-llc/jobs/database-admin-architect-bes) | salary not stated
-- **Mid Level Sales Hiring across all locations (Pune, IN)** @ unknown — [Himalayas](https://himalayas.app/companies/crif/jobs/mid-level-sales-hiring-across-all-locations-pune-in) | salary not stated
-- **Publishing Operations Manager, Conference Proceedings** @ unknown — [Himalayas](https://himalayas.app/companies/sage/jobs/publishing-operations-manager-conference-proceedings) | salary not stated
-- **Technology Marketing Professional** @ unknown — [Himalayas](https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional) | salary not stated
-- **Mind Computing: Proposal Coordinator (Remote Opportunity)** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/mind-computing-proposal-coordinator-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | salary not stated
-- **Business Development Representative: Infrastructure - Data Centers** @ unknown — [Himalayas](https://himalayas.app/companies/roxtec-inc/jobs/business-development-representative-infrastructure-data-centers) | salary not stated
-- **Enablement Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/arkatechture/jobs/enablement-specialist) | salary not stated
 
 ## Service inbox triage
 

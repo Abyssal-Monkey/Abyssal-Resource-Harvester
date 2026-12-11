@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T23:27:12+00:00",
+  "generated_at_utc": "2026-12-11T23:31:25+00:00",
   "count": 5,
   "duplicates_removed": 0,
   "decision_counts": {
@@ -42,7 +42,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Public listing search result shows $200 fixed, worldwide remote, ongoing project/contract-to-hire, detailed research and spreadsheet deliverables, authoritative-source requirements, 20-50 proposals, 1 interviewing, and client history of $5K spend/6 hires. Listing explicitly rejects unsupported AI-generated statistics; every claim needs source evidence. Exact scope, hours, funded milestone, and current availability remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Travel-Research-Specialist-Data-Collection-Research-for-Digital-Campaigns_~022131019384963967648",
-      "observed_age_hours": 14.3,
+      "observed_age_hours": 14.4,
       "score": 78,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:27:12+00:00"
+      "triaged_at_utc": "2026-12-11T23:31:25+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:27:12+00:00"
+      "triaged_at_utc": "2026-12-11T23:31:25+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -133,7 +133,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result shows worldwide remote, hourly USD 5-16, less than 30 hours/week, duration over 6 months, 15-20 proposals, and no interviews. Client joined one day before observation; buyer payment history and payment protection are unverified. Rate is low and client risk is elevated.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Research-Assistant-for-SaaS_~022130982108346518647",
-      "observed_age_hours": 14.3,
+      "observed_age_hours": 14.4,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:27:12+00:00"
+      "triaged_at_utc": "2026-12-11T23:31:25+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:27:12+00:00"
+      "triaged_at_utc": "2026-12-11T23:31:25+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:27:12+00:00"
+      "triaged_at_utc": "2026-12-11T23:31:25+00:00"
     }
   ],
   "guardrails": [
