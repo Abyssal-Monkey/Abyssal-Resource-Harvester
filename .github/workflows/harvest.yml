@@ -44,6 +44,10 @@ jobs:
           echo "::warning::Secondary bounty source collection failed."
       - name: Rank research and data-service opportunities
         run: python service_triage.py
+      - name: Collect SAM.gov research/data notices
+        env:
+          SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
+        run: python sam_opportunity_collector.py
       - name: Normalize and score remote paid-demand leads
         run: python remote_opportunity_pipeline.py
       - name: Commit updated resource records
