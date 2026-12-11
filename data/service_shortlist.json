@@ -1,12 +1,21 @@
 {
-  "generated_at_utc": "2026-12-11T07:56:48+00:00",
+  "generated_at_utc": "2026-12-11T08:04:08+00:00",
   "count": 1,
   "decision_counts": {
-    "PRIORITY": 0,
+    "READY_TO_TEST": 0,
     "REVIEW": 0,
     "VERIFY": 1,
+    "STALE_CHECK": 0,
+    "ASSET_SIGNAL": 0,
     "LOW_PRIORITY": 0,
+    "CLOSED": 0,
     "REJECT": 0
+  },
+  "track_counts": {
+    "IMMEDIATE": 1,
+    "REPEATABLE": 0,
+    "ASSET": 0,
+    "UNMAPPED": 0
   },
   "listings": [
     {
@@ -17,8 +26,12 @@
       "fixed_price_usd": 30,
       "estimated_hours": null,
       "clear_deliverable": false,
-      "client_payment_verified": false,
-      "proposals_count": 0,
+      "buyer_verified": false,
+      "payment_protection_verified": false,
+      "location_eligibility_confirmed": false,
+      "remote": true,
+      "status": "unverified",
+      "competition_count": null,
       "proposal_count_band": "Less than 5",
       "posted_age": "Posted 8 hours before observation",
       "client_member_since": "2026-12-02",
@@ -33,20 +46,25 @@
       "requires_credentials": false,
       "ai_prohibited": false,
       "human_only": false,
-      "score": 20,
+      "score": 35,
       "decision": "VERIFY",
+      "income_track": "IMMEDIATE",
       "triage_reasons": [
-        "Advertised fixed price: $30; this is not proof of funded payment.",
-        "Time estimate missing; effort and effective rate are unknown.",
-        "Deliverable needs clarification; do not treat this as ready for work.",
-        "Client/payment history not independently verified; verify before committing effort."
-      ],
-      "triaged_at_utc": "2026-12-11T07:56:48+00:00"
+        "Income track: IMMEDIATE.",
+        "Remote delivery is explicitly supported.",
+        "Advertised fixed price: $30; not proof of funded payment.",
+        "Effort estimate missing; effective rate is unknown.",
+        "Deliverable/acceptance criteria are not clear.",
+        "Buyer identity is not independently verified.",
+        "Payment protection/funding is not verified.",
+        "Location/contractor eligibility is not confirmed."
+      ]
     }
   ],
   "limitations": [
-    "Inbox records must be collected from sources in ways permitted by their terms.",
-    "Advertised prices are not proof of client legitimacy, funded escrow, or payment.",
-    "The system does not apply, contact clients, accept contracts, or submit work."
+    "Listings must be collected from sources in ways permitted by their terms.",
+    "Advertised prices are not proof of funded payment or successful collection.",
+    "A READY_TO_TEST label is a research triage result, not a guarantee of work or income.",
+    "The system does not apply, contact buyers, accept contracts, or submit work."
   ]
 }
