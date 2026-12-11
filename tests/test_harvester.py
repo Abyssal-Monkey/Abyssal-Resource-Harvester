@@ -112,12 +112,16 @@ class HarvesterTests(unittest.TestCase):
         score, decision, reasons = __import__("service_triage").score_listing({
             "url": "https://example.com/job/1",
             "task_type": "web_research",
+            "observed_at_utc": "2026-12-11",
+            "remote": True,
             "fixed_price_usd": 80,
             "estimated_hours": 2,
             "clear_deliverable": True,
-            "client_payment_verified": True,
-        })
-        self.assertEqual(decision, "PRIORITY")
+            "buyer_verified": True,
+            "payment_protection_verified": True,
+            "location_eligibility_confirmed": True,
+        }, today=harvester.date(2026, 12, 11))
+        self.assertEqual(decision, "READY_TO_TEST")
         self.assertGreaterEqual(score, 75)
 
     def test_service_triage_rejects_human_only_and_physical_work(self):
