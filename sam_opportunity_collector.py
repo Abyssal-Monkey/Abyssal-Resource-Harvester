@@ -154,7 +154,7 @@ def main() -> int:
         print(f"SAM.gov collection failed: {exc}", file=sys.stderr)
         return 2
     OUTPUT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps({"status": result["status"], "count": result["count"], "output": "data/sam_opportunities.json"}, indent=2))
+    print(json.dumps({"status": result["status"], "count": result["count"], "errors": result.get("errors", []), "output": "data/sam_opportunities.json"}, indent=2))
     return 0 if result["status"] != "error" else 2
 
 
