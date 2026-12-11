@@ -68,6 +68,8 @@ jobs:
           echo "## Remote job-board collection partially or fully unavailable" >> "$GITHUB_STEP_SUMMARY"
           echo "Each publisher is isolated in the collector. Inspect source_status in data/remote_job_board_candidates.json before relying on results." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Remote job-board collection had no successful source."
+      - name: Build income action digest
+        run: python income_action_digest.py
       - name: Commit updated resource records
         if: always() && github.ref == 'refs/heads/main'
         run: |

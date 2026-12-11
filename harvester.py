@@ -14,7 +14,7 @@ import math
 import os
 import sys
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -37,7 +37,7 @@ def is_number(value: Any) -> bool:
 def fetch_feed() -> dict:
     request = urllib.request.Request(
         FEED_URL,
-        headers={"User-Agent": "AbyssalResourceHarvester/0.2 (+public opportunity monitoring)"},
+        headers={"User-Agent": "AbyssalResourceHarvester/0.3 (+public opportunity monitoring)"},
     )
     with urllib.request.urlopen(request, timeout=30) as response:
         if response.status != 200:
@@ -48,8 +48,11 @@ def fetch_feed() -> dict:
     return payload
 
 
-def validate_feed_freshness(feed: dict, now: datetime | None = None, max_age_hours: int = 24) -> float:
-    """Reject feeds without a valid, recent generatedAt timestamp; return age in hours."""
+def validate_feed_freshness(feed: dict, now: datetime | None = None, max_age_hours: int = 48) -> float:
+    """Reject feeds without a valid, recent generatedAt timestamp; return age in hours.
+
+    Max age relaxed to 48h so short upstream outages do not zero the entire pipeline.
+    """
     raw_timestamp = feed.get("generatedAt")
     if not isinstance(raw_timestamp, str) or not raw_timestamp.strip():
         raise ValueError("Feed is missing generatedAt; refusing to treat undated data as current.")
@@ -71,20 +74,40 @@ def validate_feed_freshness(feed: dict, now: datetime | None = None, max_age_hou
 
 
 def classify(item: dict) -> tuple[str, str]:
+    """Conservative triage that still surfaces actionable signals when amount is missing."""
     amount = item.get("amountUsd")
     escrow = str(item.get("escrow") or "").lower()
     competition = item.get("openCompetingPrs")
     age = item.get("ageDays")
+    repo_pushed = item.get("repoPushedDaysAgo")
 
     if "platform down" in escrow or "502" in escrow:
         return "REJECT", "Payout platform reported down; do not invest time until resolved."
-    if not is_number(amount) or amount <= 0:
+
+    has_amount = is_number(amount) and amount > 0
+    high_competition = isinstance(competition, int) and not isinstance(competition, bool) and competition >= 10
+    old_listing = isinstance(age, int) and not isinstance(age, bool) and age > 30
+    recent_repo = isinstance(repo_pushed, int) and not isinstance(repo_pushed, bool) and repo_pushed <= 7
+    low_competition = isinstance(competition, int) and not isinstance(competition, bool) and competition <= 2
+    young = isinstance(age, int) and not isinstance(age, bool) and age <= 14
+
+    if not has_amount:
+        # Still surface promising activity even without a machine-readable dollar amount.
+        if high_competition:
+            return "LOW_PRIORITY", "No machine-readable amount + high competing PRs; only inspect if highly relevant."
+        if old_listing:
+            return "STALE_CHECK", "No machine-readable amount and listing is old; re-check issue and maintainer activity."
+        if recent_repo and low_competition and young:
+            return "VERIFY", "No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue."
+        if recent_repo or young:
+            return "UNVERIFIED", "No valid machine-readable cash amount; recent signals exist — confirm reward and terms on the issue before any work."
         return "UNVERIFIED", "No valid machine-readable cash amount; confirm reward and terms on the issue."
+
     if "unknown" in escrow or "verify" in escrow:
         return "VERIFY", "Cash amount is listed, but escrow/payment terms need independent confirmation."
-    if isinstance(competition, int) and not isinstance(competition, bool) and competition >= 10:
+    if high_competition:
         return "LOW_PRIORITY", "High competing-PR count; inspect current activity before attempting."
-    if isinstance(age, int) and not isinstance(age, bool) and age > 30:
+    if old_listing:
         return "STALE_CHECK", "Listing is old; re-check issue status and maintainer activity."
     return "REVIEW", "Potential opportunity; inspect issue, acceptance criteria, and payout before work."
 
