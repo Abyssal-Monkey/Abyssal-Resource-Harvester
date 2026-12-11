@@ -1,4 +1,5 @@
 import json
+from datetime import date
 import tempfile
 import unittest
 from pathlib import Path
@@ -120,7 +121,7 @@ class HarvesterTests(unittest.TestCase):
             "buyer_verified": True,
             "payment_protection_verified": True,
             "location_eligibility_confirmed": True,
-        }, today=harvester.date(2026, 12, 11))
+        }, today=date(2026, 12, 11))
         self.assertEqual(decision, "READY_TO_TEST")
         self.assertGreaterEqual(score, 75)
 
