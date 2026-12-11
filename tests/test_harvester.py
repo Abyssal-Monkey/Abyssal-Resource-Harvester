@@ -16,10 +16,11 @@ class HarvesterTests(unittest.TestCase):
         self.assertEqual(age, 12.0)
 
     def test_stale_feed_timestamp_is_rejected(self):
+        # max_age_hours defaults to 48; use a timestamp clearly older than that
         now = harvester.datetime(2026, 12, 8, 12, 0, tzinfo=harvester.timezone.utc)
         with self.assertRaisesRegex(ValueError, "stale"):
             harvester.validate_feed_freshness(
-                {"generatedAt": "2026-12-07T04:49:26.379Z"}, now=now
+                {"generatedAt": "2026-12-06T04:49:26.379Z"}, now=now
             )
 
     def test_missing_or_invalid_feed_timestamp_is_rejected(self):
