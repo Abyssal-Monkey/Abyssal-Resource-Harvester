@@ -102,3 +102,16 @@ The remote-income research workstream is separate from the software-bounty colle
 - `templates/competitor_pricing_intelligence_brief.md`: reusable report structure for future client work.
 
 The demonstration is not a claim of client experience or a market-wide price survey. It records public prices, separates facts from unknowns, and explicitly limits the conclusions. No applications, buyer outreach, purchases, or contracts are made by this workflow.
+
+
+## Remote opportunity intake pipeline
+
+`remote_opportunity_pipeline.py` normalizes and triages permitted, manually collected remote research/data leads. It retains source provenance, rejects stale or ineligible records, removes URL-tracking duplicates, applies a conservative evidence score, and writes JSON plus CSV outputs.
+
+Run it with:
+
+```bash
+python remote_opportunity_pipeline.py
+```
+
+Input: `data/remote_opportunity_inbox.json`. Outputs: `data/remote_opportunity_shortlist.json` and `data/remote_opportunity_shortlist.csv`. See `research/remote_opportunity_intake_pipeline.md` for the schema, hard stops, source strategy, and limitations. This is not an automated marketplace scraper and never applies or contacts buyers.
