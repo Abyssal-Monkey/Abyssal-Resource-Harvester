@@ -115,7 +115,7 @@ def triage_notice(item: dict[str, Any], today: date | None = None) -> tuple[int,
 def main() -> int:
     DATA.mkdir(exist_ok=True)
     if not INBOX.exists():
-        INBOX.write_text('{"notices": []}\\n', encoding="utf-8")
+        INBOX.write_text('{"notices": []}\n', encoding="utf-8")
     try:
         payload = json.loads(INBOX.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
@@ -146,7 +146,7 @@ def main() -> int:
             "The collector does not register suppliers, bid, contact buyers, or commit funds.",
         ],
     }
-    OUTPUT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({"result": "success", "count": len(ranked), "decisions": result["decision_counts"],
                       "output": "data/procurement_shortlist.json"}, indent=2))
     return 0
