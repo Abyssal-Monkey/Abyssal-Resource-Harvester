@@ -2,7 +2,7 @@ name: Harvest public opportunities
 
 on:
   push:
-    branches: [main]
+    branches: [main, feature/multi-source-bounty-collector]
   workflow_dispatch:
   schedule:
     - cron: "17 13 * * *"
@@ -32,6 +32,16 @@ jobs:
           echo "## Bounty feed unavailable or stale" >> "$GITHUB_STEP_SUMMARY"
           echo "The bounty collector rejected the upstream feed. Existing bounty records were not replaced with stale data. The independent service-opportunity pipeline will still run." >> "$GITHUB_STEP_SUMMARY"
           echo "::warning::Bounty feed collection failed or was rejected as stale. Check the upstream feed before relying on bounty results."
+      - name: Collect secondary bounty source
+        id: secondary_bounty
+        continue-on-error: true
+        run: python secondary_bounty_collector.py
+      - name: Report secondary source status
+        if: steps.secondary_bounty.outcome == 'failure'
+        run: |
+          echo "## Secondary bounty source unavailable" >> "$GITHUB_STEP_SUMMARY"
+          echo "The secondary source failed freshness or schema validation. Existing outputs were not replaced." >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::Secondary bounty source collection failed."
       - name: Rank research and data-service opportunities
         run: python service_triage.py
       - name: Commit updated resource records
