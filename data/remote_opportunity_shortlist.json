@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-11T08:14:16+00:00",
+  "count": 0,
+  "duplicates_removed": 0,
+  "decision_counts": {
+    "PRIORITY_REVIEW": 0,
+    "VERIFY": 0,
+    "LOW_PRIORITY": 0,
+    "REJECT_OR_STALE": 0,
+    "REJECT_OR_REFRESH": 0
+  },
+  "listings": [],
+  "guardrails": [
+    "Source terms and permitted collection method must be checked before intake.",
+    "A score is triage, not proof of buyer legitimacy, payment, or eligibility.",
+    "No scraping of login-only marketplaces, CAPTCHA bypass, applications, outreach, or contracting."
+  ]
+}

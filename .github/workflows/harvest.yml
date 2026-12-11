@@ -2,7 +2,7 @@ name: Harvest public opportunities
 
 on:
   push:
-    branches: [main, feature/multi-source-bounty-collector]
+    branches: [main, feature/multi-source-bounty-collector, feature/remote-paid-demand-scan]
   workflow_dispatch:
   schedule:
     - cron: "17 13 * * *"
@@ -44,8 +44,22 @@ jobs:
           echo "::warning::Secondary bounty source collection failed."
       - name: Rank research and data-service opportunities
         run: python service_triage.py
+      - name: Collect SAM.gov research/data notices
+        id: sam_gov
+        continue-on-error: true
+        env:
+          SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
+        run: python sam_opportunity_collector.py
+      - name: Report SAM.gov source status
+        if: steps.sam_gov.outcome == 'failure'
+        run: |
+          echo "## SAM.gov unavailable; independent pipeline continues" >> "$GITHUB_STEP_SUMMARY"
+          echo "The SAM.gov collector failed. Its output records the error. This does not block the remote paid-demand pipeline or other independent sources." >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::SAM.gov collection failed; continuing with independent remote-opportunity processing."
+      - name: Normalize and score remote paid-demand leads
+        run: python remote_opportunity_pipeline.py
       - name: Commit updated resource records
-        if: always()
+        if: always() && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -90,3 +90,33 @@ Initial public discovery starting points (open and inspect listings manually; no
 - Upwork data collection: https://www.upwork.com/freelance-jobs/data-collection/
 
 The scanner does not scrape those marketplaces or bypass login, bot controls, or terms. Candidate records must be gathered through permitted means and reviewed before entering the inbox. No accounts, applications, client contact, purchases, or contracts are created by this system.
+
+
+## Remote paid-demand research
+
+The remote-income research workstream is separate from the software-bounty collector. It focuses on non-physical, remotely deliverable research and data services.
+
+- `research/remote_paid_demand_scan_2026-12-11.md`: dated scan of buyer-posted remote research opportunities, including scope, budget, competition, buyer-history signals, and unresolved payment/eligibility questions.
+- `research/demo_us_remote_bookkeeping_pricing_2026-12-11.md`: completed example of a sourced competitor-pricing report using five providers' own public pricing pages.
+- `research/remote_opportunity_scoring_model.md`: evidence-weighted 100-point triage rubric, hard-stop rules, and worked scores for the observed buyer listings.
+- `templates/competitor_pricing_intelligence_brief.md`: reusable report structure for future client work.
+
+The demonstration is not a claim of client experience or a market-wide price survey. It records public prices, separates facts from unknowns, and explicitly limits the conclusions. No applications, buyer outreach, purchases, or contracts are made by this workflow.
+
+
+## Remote opportunity intake pipeline
+
+`remote_opportunity_pipeline.py` normalizes and triages permitted, manually collected remote research/data leads. It retains source provenance, rejects stale or ineligible records, removes URL-tracking duplicates, applies a conservative evidence score, and writes JSON plus CSV outputs.
+
+Run it with:
+
+```bash
+python remote_opportunity_pipeline.py
+```
+
+Input: `data/remote_opportunity_inbox.json`. Outputs: `data/remote_opportunity_shortlist.json` and `data/remote_opportunity_shortlist.csv`. See `research/remote_opportunity_intake_pipeline.md` for the schema, hard stops, source strategy, and limitations. This is not an automated marketplace scraper and never applies or contacts buyers.
+
+
+## SAM.gov research/data notice discovery
+
+`sam_opportunity_collector.py` searches the official SAM.gov API for recent research/data-related federal notices. It requires the repository Actions secret `SAM_API_KEY`; without it, the collector safely records a skipped state. See `research/sam_gov_collector.md`. SAM notices are not assumed to be remote or suitable for an individual.

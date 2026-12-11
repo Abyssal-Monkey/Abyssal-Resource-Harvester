@@ -73,3 +73,59 @@ Build a small sample report and a reusable spreadsheet template for competitor/p
 ## Actions not taken
 
 No applications, messages, account creation, purchases, contracts, or external commitments were made. No payment or client was independently verified.
+
+## Addendum — fresh live-demand check (2026-12-11)
+
+This addendum supplements the earlier three-item scan. Five records are now present in `data/remote_opportunity_inbox.json` and are processed by the automated intake pipeline. Scores are conservative triage, not verification of client legitimacy or payment.
+
+### Candidate 4 — travel research for digital PR (Upwork)
+
+- **Decision:** `VERIFY` (78/100).
+- **Listing:** [Travel Research Specialist – Data Collection & Research for US Digital PR Campaigns](https://www.upwork.com/freelance-jobs/apply/Travel-Research-Specialist-Data-Collection-Research-for-Digital-Campaigns_~022131019384963967648/)
+- **Observed:** 2026-12-11; listing search result said posted about 3 hours earlier.
+- **Budget:** USD $200 fixed; contract-to-hire and ongoing project labels.
+- **Buyer request:** Research public travel/aviation data, compare fees and prices, analyze trends, use authoritative sources, preserve source URLs/screenshots, and deliver spreadsheets plus publication-ready findings.
+- **Competition/activity:** 20–50 proposals; one interview; client last viewed about 3 hours before observation.
+- **Buyer history shown:** Member since 2015; USD $5,000 total spent; six hires; zero active.
+- **Remote/eligibility:** Marked worldwide and remote.
+- **AI/evidence condition:** Listing says unsupported AI-generated statistics will not be accepted. Any AI-assisted work must still be independently sourced and checked; no unsourced claims.
+- **Unknowns:** Whether USD $200 covers one study or a defined recurring unit; expected hours; exact brief; funded milestone; current availability.
+- **Assessment:** Best current match to the intended service: source-led online research, structured data, analysis, and clear reporting, with no live calls or physical work stated. The buyer has some platform history, but that does not verify this job's funding. High proposal count means this is not an easy win.
+- **Source checked:** Public Upwork listing search result, 2026-12-11.
+
+### Candidate 5 — ongoing SaaS research assistant (Upwork)
+
+- **Decision:** `VERIFY` (66/100).
+- **Listing:** [Research Assistant for SaaS](https://www.upwork.com/freelance-jobs/apply/Research-Assistant-for-SaaS_~022130982108346518647/)
+- **Observed:** 2026-12-11; listing said posted the previous day.
+- **Budget:** USD $5–$16/hour; less than 30 hours/week; more than six months.
+- **Buyer request:** Gather and organize market data, identify companies and decision-makers, and maintain accurate spreadsheet records for a SaaS/B2B marketing team.
+- **Competition/activity:** 15–20 proposals; zero interviews shown; client last viewed yesterday.
+- **Buyer history shown:** Client joined Upwork 2026-12-10; no spend or hire history shown.
+- **Remote/eligibility:** Marked worldwide and remote.
+- **Unknowns:** Actual hours, data quality expectations, payment method/protection, client identity and ability to pay.
+- **Assessment:** Potential recurring work, but the rate is low and the buyer has no visible platform history. Do not prioritize over the travel research brief unless payment protection and buyer details check out.
+- **Source checked:** Public Upwork listing search result, 2026-12-11.
+
+### Screened out — Contract Data Audit (Upwork)
+
+- **Listing:** [Contract Data Audit](https://www.upwork.com/freelance-jobs/apply/Contract-Data-Audit_~022130703899753174846/)
+- **Observed:** Posted about two days before 2026-12-11; worldwide, remote, under 30 hours/week, less than one month.
+- **Buyer request:** Cross-check a set of government-contract opportunity websites against the buyer's own platform and report missing records in a spreadsheet.
+- **Competition/activity:** 50+ proposals; zero interviews shown.
+- **Buyer history shown:** USD $282 total spent; 13 hires.
+- **Budget:** Not stated. Listing says, "don't ask what my budget is."
+- **Assessment:** Work type fits, but undisclosed budget, heavy competition, and limited spend history make it a weak first target. No application recommended on current evidence.
+- **Source checked:** Public Upwork listing search result, 2026-12-11.
+
+### Market availability context
+
+- Upwork's public research category page showed 1,089 research listings and 463 web-research listings in its category snapshots; these are category totals, not verified open jobs or a measure of accessible work.
+- Psst's public contract/freelance data-and-analysis page listed 283 roles on its 2026-12-10 snapshot, but only seven were tagged work-from-anywhere. This cautions against treating "remote" as "worldwide eligible." The page also says some company identities and application links require a paid subscription; no subscription was purchased.
+- Sources: [Upwork research listings](https://www.upwork.com/freelance-jobs/research/), [Upwork web research listings](https://www.upwork.com/freelance-jobs/web-research/), [Psst contract data and analysis listings](https://psstjobs.com/remote-jobs/data-and-analysis/contract/).
+
+### Updated operating conclusion
+
+The first service to test is still **source-backed competitor, pricing, and market intelligence**, but the new travel research brief is a more concrete demonstration of what buyers pay for: reproducible research, authoritative sources, structured data, and a publication-ready report. Build a sample around a narrowly defined travel/aviation question using public US government data. Do not claim prior client work. Use the sample to demonstrate method and quality.
+
+No applications, messages, account creation, purchases, contracts, or external commitments were made. No payment or client for these listings has been independently verified.
