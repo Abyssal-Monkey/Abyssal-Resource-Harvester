@@ -62,7 +62,7 @@ The feed reports its own generated timestamp. Always open the linked issue and v
 
 The harvester is a triage aid, not a substitute for checking the issue itself. Manual decisions in `data/seed-triage.json` take precedence over the feed's automated classification.
 
-## Next modules
+## Secondary bounty discovery source\n\n`secondary_bounty_collector.py` adds a separately stored discovery feed from the Daily Bug Bounties public dataset. It checks the dataset repository's latest commit timestamp (maximum age 48 hours), retains only open, non-archived HTTPS listings, and writes `data/secondary_bounty_candidates.json` plus a CSV. Source-reported payout type, payer verification, and prior-payment fields are explicitly labeled as claims; payment and eligibility remain unverified. Security audit programs are separated as specialist opportunities and must not be confused with ordinary research/data-service work. The secondary source does not overwrite the primary harvester snapshot.\n\n## Next modules
 
 The intended design is modular. Future collectors can add:
 - paid research and data-collection contracts;
