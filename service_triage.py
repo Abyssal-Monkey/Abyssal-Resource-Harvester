@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Rank manually collected public research/data-service listings.
+"""Conservative triage for remote, nonphysical paid-work opportunities.
 
-This module deliberately does not scrape marketplaces, create accounts, apply,
-contact clients, or accept work. Listings enter through data/service_inbox.json
-after a human or permitted connector has checked the source.
+Records are gathered manually or through permitted sources. This module does
+not scrape marketplaces, create accounts, apply, contact buyers, or accept work.
 """
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -17,87 +16,160 @@ DATA = ROOT / "data"
 INBOX = DATA / "service_inbox.json"
 OUTPUT = DATA / "service_shortlist.json"
 
-GOOD_TYPES = {"web_research", "market_research", "data_collection", "data_cleanup", "fact_checking", "document_research", "spreadsheet"}
-BLOCK_FLAGS = ("requires_calls", "onsite", "physical_presence", "requires_private_account", "requires_credentials", "ai_prohibited", "human_only")
+TASK_TRACKS = {
+    "web_research": "IMMEDIATE", "market_research": "IMMEDIATE",
+    "data_collection": "IMMEDIATE", "data_cleanup": "IMMEDIATE",
+    "fact_checking": "IMMEDIATE", "document_research": "IMMEDIATE",
+    "spreadsheet": "IMMEDIATE", "lead_generation": "IMMEDIATE",
+    "data_enrichment": "IMMEDIATE", "document_processing": "IMMEDIATE",
+    "transcription": "IMMEDIATE", "ownership_research": "IMMEDIATE",
+    "due_diligence_research": "IMMEDIATE", "competitive_intelligence": "IMMEDIATE",
+    "supplier_research": "IMMEDIATE", "grant_research": "IMMEDIATE",
+    "rfp_research": "IMMEDIATE", "database_building": "REPEATABLE",
+    "recurring_monitoring": "REPEATABLE", "research_subscription": "REPEATABLE",
+    "workflow_automation": "REPEATABLE", "business_process_automation": "REPEATABLE",
+    "niche_database_product": "ASSET", "subscription_intelligence_product": "ASSET",
+    "research_template_product": "ASSET", "curated_dataset_product": "ASSET",
+}
+BLOCK_FLAGS = (
+    "requires_calls", "onsite", "physical_presence", "requires_private_account",
+    "requires_credentials", "ai_prohibited", "human_only",
+)
 
 
-def score_listing(item: dict[str, Any]) -> tuple[int, str, list[str]]:
-    """Return score, decision and reasons. Conservative by design."""
-    reasons: list[str] = []
+def _date(value: Any) -> date | None:
+    if not isinstance(value, str) or not value.strip():
+        return None
+    try:
+        return date.fromisoformat(value[:10])
+    except ValueError:
+        return None
+
+
+def score_listing(item: dict[str, Any], today: date | None = None) -> tuple[int, str, list[str]]:
+    """Return score, decision and auditable reasons. Today enables deterministic tests."""
+    today = today or datetime.now(timezone.utc).date()
     if not isinstance(item, dict):
         return 0, "REJECT", ["Listing is not a structured object."]
-    if not item.get("url") or not str(item.get("url")).startswith(("https://", "http://")):
-        return 0, "REJECT", ["Missing valid source URL."]
-    for flag in BLOCK_FLAGS:
-        if item.get(flag) is True:
-            reasons.append(f"Requires human-only or unavailable capability: {flag}.")
-    if reasons:
-        return 0, "REJECT", reasons
+    url = str(item.get("url", "")).strip()
+    if not url.startswith("https://"):
+        return 0, "REJECT", ["A source HTTPS URL is required."]
+
+    status = str(item.get("status", "open")).strip().casefold()
+    if status in {"closed", "cancelled", "canceled", "awarded", "withdrawn", "filled"}:
+        return 0, "CLOSED", [f"Listing status is {status}."]
+
+    observed = _date(item.get("observed_at_utc"))
+    if observed is None:
+        return 0, "VERIFY", ["Observation date is missing or invalid; freshness cannot be established."]
+    age_days = (today - observed).days
+    if age_days < 0:
+        return 0, "VERIFY", ["Observation date is in the future; check source record."]
+    if age_days > 3:
+        return 0, "STALE_CHECK", [f"Last observed {age_days} days ago; reopen the source before treating it as active."]
+
+    blocked = [flag for flag in BLOCK_FLAGS if item.get(flag) is True]
+    if blocked:
+        return 0, "REJECT", [f"Outside the remote/AI-assisted operating model: {', '.join(blocked)}."]
 
     task_type = str(item.get("task_type", "")).strip().lower()
-    if task_type not in GOOD_TYPES:
-        reasons.append("Task type is outside the initial research/data-service focus.")
-        return 10, "LOW_PRIORITY", reasons
+    track = TASK_TRACKS.get(task_type)
+    if not track:
+        return 5, "LOW_PRIORITY", ["Task type is not mapped to the current remote research/data/automation scope."]
+
+    reasons: list[str] = [f"Income track: {track}."]
+    score = 10
+    if item.get("remote") is True:
+        score += 10
+        reasons.append("Remote delivery is explicitly supported.")
+    elif item.get("remote") is False:
+        return 0, "REJECT", ["Listing explicitly requires non-remote delivery."]
+    else:
+        reasons.append("Remote eligibility is not explicitly confirmed.")
 
     price = item.get("fixed_price_usd")
-    if not isinstance(price, (int, float)) or isinstance(price, bool) or price <= 0:
-        reasons.append("No valid fixed price; clarify budget and payment terms.")
-        score = 15
+    hourly = item.get("hourly_rate_usd")
+    if isinstance(price, (int, float)) and not isinstance(price, bool) and price > 0:
+        score += 15
+        reasons.append(f"Advertised fixed price: ${price:g}; not proof of funded payment.")
+    elif isinstance(hourly, (int, float)) and not isinstance(hourly, bool) and hourly > 0:
+        score += 15
+        reasons.append(f"Advertised hourly rate: ${hourly:g}; not proof of paid hours.")
     else:
-        score = 25
-        reasons.append(f"Advertised fixed price: ${price:g}; this is not proof of funded payment.")
+        reasons.append("No usable budget/rate disclosed.")
 
     hours = item.get("estimated_hours")
     if isinstance(hours, (int, float)) and not isinstance(hours, bool) and hours > 0:
-        effective = price / hours if isinstance(price, (int, float)) and not isinstance(price, bool) else 0
-        if effective >= 25:
-            score += 20
-            reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
-        elif effective >= 12:
-            score += 10
-            reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
-        else:
-            score -= 15
-            reasons.append(f"Estimated gross rate is low at about ${effective:.2f}/hour.")
+        amount = price if isinstance(price, (int, float)) and not isinstance(price, bool) else (
+            hourly * hours if isinstance(hourly, (int, float)) and not isinstance(hourly, bool) else None
+        )
+        if amount is not None:
+            effective = amount / hours
+            if effective >= 25:
+                score += 15
+                reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
+            elif effective >= 12:
+                score += 8
+                reasons.append(f"Estimated gross rate is about ${effective:.2f}/hour.")
+            else:
+                score -= 5
+                reasons.append(f"Estimated gross rate is low at about ${effective:.2f}/hour.")
     else:
-        score -= 5
-        reasons.append("Time estimate missing; effort and effective rate are unknown.")
+        reasons.append("Effort estimate missing; effective rate is unknown.")
 
-    deliverable_clear = item.get("clear_deliverable") is True
-    if deliverable_clear:
+    scope_clear = item.get("clear_deliverable") is True
+    if scope_clear:
         score += 20
-        reasons.append("Deliverable is clearly defined.")
+        reasons.append("Deliverable and acceptance criteria are marked clear.")
     else:
-        reasons.append("Deliverable needs clarification; do not treat this as ready for work.")
+        reasons.append("Deliverable/acceptance criteria are not clear.")
 
-    payment_verified = item.get("client_payment_verified") is True
+    buyer_verified = item.get("buyer_verified") is True
+    if buyer_verified:
+        score += 10
+        reasons.append("Buyer identity has been independently checked.")
+    else:
+        reasons.append("Buyer identity is not independently verified.")
+
+    payment_verified = item.get("payment_protection_verified") is True
     if payment_verified:
-        score += 20
-        reasons.append("Client/payment history has been independently checked.")
+        score += 15
+        reasons.append("Payment protection or funded payment mechanism has been checked.")
     else:
-        reasons.append("Client/payment history not independently verified; verify before committing effort.")
+        reasons.append("Payment protection/funding is not verified.")
 
-    proposals = item.get("proposals_count")
-    if isinstance(proposals, int) and not isinstance(proposals, bool):
-        if proposals >= 20:
-            score -= 15
-            reasons.append("Crowded proposal pool (20+ proposals).")
-        elif proposals >= 5:
-            score -= 5
-            reasons.append("Some proposal competition is already present.")
+    eligibility = item.get("location_eligibility_confirmed") is True
+    if eligibility:
+        score += 10
+        reasons.append("Location and contractor eligibility are confirmed.")
+    else:
+        reasons.append("Location/contractor eligibility is not confirmed.")
 
-    if item.get("deadline_days") is not None:
-        deadline = item.get("deadline_days")
-        if isinstance(deadline, (int, float)) and not isinstance(deadline, bool) and deadline < 1:
+    competition = item.get("competition_count")
+    if isinstance(competition, int) and not isinstance(competition, bool):
+        if competition >= 20:
             score -= 10
-            reasons.append("Very short deadline increases delivery risk.")
+            reasons.append("High competition (20+ applicants/proposals).")
+        elif competition >= 5:
+            score -= 5
+            reasons.append("Some competition is already present.")
 
-    # Scope and client/payment evidence are hard gates for REVIEW or PRIORITY.
-    if not deliverable_clear or not payment_verified:
-        decision = "VERIFY"
-    elif score >= 75:
-        decision = "PRIORITY"
-    elif score >= 50:
+    if track == "REPEATABLE" and item.get("recurring_demand_evidence") is True:
+        score += 10
+        reasons.append("Evidence suggests recurring buyer demand.")
+    if track == "ASSET":
+        if item.get("buyer_demand_evidence") is True:
+            score += 10
+            reasons.append("Evidence of buyer demand is recorded for this digital asset.")
+        else:
+            reasons.append("Asset idea has no recorded buyer-demand evidence yet.")
+
+    hard_gates = scope_clear and buyer_verified and payment_verified and eligibility
+    if track == "ASSET":
+        decision = "ASSET_SIGNAL" if item.get("buyer_demand_evidence") is True else "VERIFY"
+    elif hard_gates and item.get("remote") is True and score >= 75:
+        decision = "READY_TO_TEST"
+    elif scope_clear and item.get("remote") is True:
         decision = "REVIEW"
     else:
         decision = "VERIFY"
@@ -120,32 +192,32 @@ def main() -> int:
     ranked = []
     for item in payload["listings"]:
         score, decision, reasons = score_listing(item)
-        if isinstance(item, dict):
-            ranked.append({
-                **item,
-                "score": score,
-                "decision": decision,
-                "triage_reasons": reasons,
-                "triaged_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            })
-        else:
-            ranked.append({"decision": decision, "score": score, "triage_reasons": reasons})
+        row = dict(item) if isinstance(item, dict) else {}
+        row.update({"score": score, "decision": decision, "income_track": TASK_TRACKS.get(
+            str(row.get("task_type", "")).strip().lower(), "UNMAPPED"),
+            "triage_reasons": reasons})
+        ranked.append(row)
 
     ranked.sort(key=lambda row: (-row["score"], str(row.get("title", "")).casefold()))
     result = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "count": len(ranked),
         "decision_counts": {name: sum(row.get("decision") == name for row in ranked)
-                            for name in ("PRIORITY", "REVIEW", "VERIFY", "LOW_PRIORITY", "REJECT")},
+                            for name in ("READY_TO_TEST", "REVIEW", "VERIFY", "STALE_CHECK",
+                                         "ASSET_SIGNAL", "LOW_PRIORITY", "CLOSED", "REJECT")},
+        "track_counts": {name: sum(row.get("income_track") == name for row in ranked)
+                         for name in ("IMMEDIATE", "REPEATABLE", "ASSET", "UNMAPPED")},
         "listings": ranked,
         "limitations": [
-            "Inbox records must be collected from sources in ways permitted by their terms.",
-            "Advertised prices are not proof of client legitimacy, funded escrow, or payment.",
-            "The system does not apply, contact clients, accept contracts, or submit work.",
+            "Listings must be collected from sources in ways permitted by their terms.",
+            "Advertised prices are not proof of funded payment or successful collection.",
+            "A READY_TO_TEST label is a research triage result, not a guarantee of work or income.",
+            "The system does not apply, contact buyers, accept contracts, or submit work.",
         ],
     }
     OUTPUT.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(json.dumps({"result": "success", "count": len(ranked), "decisions": result["decision_counts"],
+    print(json.dumps({"result": "success", "count": len(ranked),
+                      "decisions": result["decision_counts"], "tracks": result["track_counts"],
                       "output": "data/service_shortlist.json"}, indent=2))
     return 0
 
