@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-11T07:58:35+00:00",
+  "count": 1,
+  "decision_counts": {
+    "DIRECT_REVIEW": 0,
+    "TEAMING_LEAD": 1,
+    "VERIFY": 0,
+    "LOW_PRIORITY": 0,
+    "CLOSED": 0,
+    "EXPIRED": 0,
+    "REJECT": 0
+  },
+  "notices": [
+    {
+      "title": "M.V. Chimacum Drydocking Contract No. XE3778",
+      "buyer": "Washington State Department of Transportation",
+      "url": "https://wsdot.wa.gov/business-wsdot/contracts/search-contracting-opportunities",
+      "source_name": "WSDOT Contracting Opportunities",
+      "official_source": true,
+      "status": "Open",
+      "published_date": "2026-11-24",
+      "deadline": "2027-01-12",
+      "location": "Washington, Pacific Northwest",
+      "summary": "Olympic Class ferry drydocking, USCG credit drydocking and internal structural examinations, sea valve inspections, hull and guard inspection and coatings, potable water tank inspections, keel cooler gasket replacement.",
+      "scope_document_reviewed": false,
+      "requires_prime_contractor": true,
+      "individual_eligibility_confirmed": false,
+      "evidence_note": "Public listing describes vessel drydocking and inspection work. Treat as a potential subcontracting signal only until the full solicitation and prime-contractor requirements are reviewed.",
+      "score": 50,
+      "decision": "TEAMING_LEAD",
+      "triage_reasons": [
+        "Relevant capability signals: marine, inspection.",
+        "Geography matches a current target region.",
+        "Source is marked as an official buyer/procurement portal; still verify the notice.",
+        "Full scope/specifications have not been reviewed.",
+        "Likely prime-contractor/shipyard scale; assess subcontracting rather than solo bidding.",
+        "Individual/small-vendor eligibility is not confirmed."
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a triage aid, not a bid/no-bid decision or legal/eligibility determination.",
+    "Public notice does not establish that a solo contractor can qualify or that subcontracting is permitted.",
+    "Check the official notice, addenda, deadlines, insurance, bonding, registration, geography, and scope before action.",
+    "The collector does not register suppliers, bid, contact buyers, or commit funds."
+  ]
+}\n
