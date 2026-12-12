@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T23:32:09+00:00",
-  "count": 20,
+  "generated_at_utc": "2026-12-12T06:34:57+00:00",
+  "count": 28,
   "duplicates_removed": 0,
   "decision_counts": {
     "PRIORITY_REVIEW": 0,
     "VERIFY": 3,
     "LOW_PRIORITY": 4,
-    "REJECT_OR_STALE": 13,
+    "REJECT_OR_STALE": 21,
     "REJECT_OR_REFRESH": 0
   },
   "listings": [
@@ -42,7 +42,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Public listing search result shows $200 fixed, worldwide remote, ongoing project/contract-to-hire, detailed research and spreadsheet deliverables, authoritative-source requirements, 20-50 proposals, 1 interviewing, and client history of $5K spend/6 hires. Listing explicitly rejects unsupported AI-generated statistics; every claim needs source evidence. Exact scope, hours, funded milestone, and current availability remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Travel-Research-Specialist-Data-Collection-Research-for-Digital-Campaigns_~022131019384963967648",
-      "observed_age_hours": 14.4,
+      "observed_age_hours": 21.5,
       "score": 78,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -88,7 +88,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Current search result shows USD 150 fixed, worldwide remote, 4-5 competitor service prices, 20-50 proposals, client USD 12K spend and 53 hires. Earlier scan recorded a different posted-age value; posted_at left unknown rather than reconciling inconsistent timestamps. Call/transcription scope and funded milestone remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Pricing-Comparison-Researcher-Needed-for-Small-Business-Growth_~022130460199106107198",
-      "observed_age_hours": 15.3,
+      "observed_age_hours": 22.3,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -133,7 +133,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result shows worldwide remote, hourly USD 5-16, less than 30 hours/week, duration over 6 months, 15-20 proposals, and no interviews. Client joined one day before observation; buyer payment history and payment protection are unverified. Rate is low and client risk is elevated.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Research-Assistant-for-SaaS_~022130982108346518647",
-      "observed_age_hours": 14.4,
+      "observed_age_hours": 21.5,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -178,8 +178,8 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 6 days earlier, USD 1,000 fixed, worldwide remote, 50+ proposals, 18 interviewing, client $14K spend and 22 hires. Full scope, milestone funding, and current availability require live-page verification.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999",
-      "observed_age_hours": 15.3,
-      "posted_age_days": 8.0,
+      "observed_age_hours": 22.3,
+      "posted_age_days": 8.3,
       "score": 62,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -225,8 +225,8 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 4 days earlier, US-located freelancers only, remote, hourly with no visible rate, 20-50 proposals, 3 interviewing, client $2.1K spend and 2 hires. Customer recruitment/interview requirement may require live human work.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904",
-      "observed_age_hours": 15.3,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 22.3,
+      "posted_age_days": 5.3,
       "score": 60,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -273,8 +273,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 50,
       "canonical_url": "https://jobicy.com/jobs/168464-actuary-uk-6",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.6,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.9,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -287,7 +287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Enablement Specialist",
@@ -321,8 +321,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://himalayas.app/companies/arkatechture/jobs/enablement-specialist",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.3,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -335,7 +335,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "A2R Stream Lead",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/a2r-stream-lead",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:05:36+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Project Description: We are looking for an experienced A2R Stream Lead to join an upcoming ERP carve-out project focused on financial process separation, data migration, testing, and Day 1 readiness.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: data; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/a2r-stream-lead",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -369,8 +417,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 47,
       "canonical_url": "https://jobicy.com/jobs/168456-actuarial-associate-uk-7",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.6,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -383,7 +431,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Benefits Operations Specialist (EDI/API Analyst)",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/rippling/jobs/benefits-operations-specialist-edi-api-analyst",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:04:38+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Rippling Rippling gives businesses one place to run HR, IT, and Finance.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: analyst; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/rippling/jobs/benefits-operations-specialist-edi-api-analyst",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -417,8 +513,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.6,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -431,7 +527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Client Operations Associate",
@@ -465,8 +561,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/168511-client-operations-associate",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.4,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -479,7 +575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Client Relationship Associate",
@@ -513,8 +609,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/management-science-associates-inc/jobs/client-relationship-associate",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -527,7 +623,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Database Admin/Architect (BES)",
@@ -561,8 +657,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/le-fant-llc/jobs/database-admin-architect-bes",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -575,7 +671,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Freelancer - Senior SAP Master Data & Data Migration Specialist",
@@ -609,6 +705,54 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/career-factory-eu/jobs/freelancer-senior-sap-master-data-data-migration-specialist",
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.3,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Head of IT UK Permanent",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/satalia/jobs/head-of-it-uk-permanent",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:23:53+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Head of IT Role type: Permanent Location: UK Remote Preferred start date: ASAP LIFE AS A SATALIAN As an organisation, we push the boundaries of data science, optimisation and artificial intelligence to solve the most complex problems in industry.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, intelligence; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://himalayas.app/companies/satalia/jobs/head-of-it-uk-permanent",
       "observed_age_hours": 0.0,
       "posted_age_days": 0.0,
       "score": 43,
@@ -623,7 +767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "NECSWS: Senior Service Designer - 12 week contract",
@@ -657,8 +801,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 30,
       "canonical_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 2.4,
+      "observed_age_hours": 7.0,
+      "posted_age_days": 2.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -671,7 +815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Noventra Group Europe: Paid Media Specialist",
@@ -705,8 +849,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 33,
       "canonical_url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 3.3,
+      "observed_age_hours": 7.0,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -719,7 +863,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "People Systems & Payroll Analyst",
@@ -753,8 +897,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.4,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -767,7 +911,103 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Principal Tax Analyst",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/blackbaud/jobs/principal-tax-analyst",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T05:56:59+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About the Role Blackbaud is seeking a Principal Tax Analyst to join our Finance & Administration organization.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: analyst; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/blackbaud/jobs/principal-tax-analyst",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Senior Clinical Data Programmer",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/clario/jobs/senior-clinical-data-programmer",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:28:23+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "At Clario, part of Thermo Fisher Scientific, we develop regulated technology that helps unlock better evidence and improve patient outcomes worldwide.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: data; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/clario/jobs/senior-clinical-data-programmer",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
@@ -801,8 +1041,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/168471-senior-staff-research-scientist-quantum-algorithms-fault-tolerant-applications",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.6,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -815,7 +1055,151 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Service Desk Analyst",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/ovationhc/jobs/service-desk-analyst",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T05:58:12+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About the Job Welcome to Ovation Healthcare! At Ovation Healthcare, we’ve been making local healthcare better for more than 40 years.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: analyst; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/ovationhc/jobs/service-desk-analyst",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Sr Data Scientist",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/dataiku/jobs/sr-data-scientist",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:12:36+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: data; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/dataiku/jobs/sr-data-scientist",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
+    },
+    {
+      "title": "Strategic Project Lead, Robotics",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/micro1/jobs/strategic-project-lead-robotics",
+      "observed_at_utc": "2026-12-12T06:34:57+00:00",
+      "posted_at": "2026-12-12T06:20:19+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Job Title: Strategic Project Lead, Robotics Job Type: Full-time Location: Remote Your Role: As a Strategic Projects Lead (Robotics), you will own robotics data pipelines end-to-end.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: data; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/micro1/jobs/strategic-project-lead-robotics",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Stripe: Paid Media Lead, OpenRouter",
@@ -849,8 +1233,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://weworkremotely.com/remote-jobs/stripe-paid-media-lead-openrouter",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.2,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -863,7 +1247,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "Technology Marketing Professional",
@@ -897,8 +1281,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 7.0,
+      "posted_age_days": 0.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -911,7 +1295,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     },
     {
       "title": "VP, Strategic Accounts",
@@ -945,8 +1329,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/healthcentral/jobs/vp-strategic-accounts",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 7.1,
+      "posted_age_days": 0.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -959,7 +1343,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-11T23:32:09+00:00"
+      "triaged_at_utc": "2026-12-12T06:34:57+00:00"
     }
   ],
   "guardrails": [

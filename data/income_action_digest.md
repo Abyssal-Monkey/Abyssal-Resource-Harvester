@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-11T23:32:09+00:00
+Generated: 2026-12-12T06:34:57+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-11T23:32:09+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 4, 'REJECT_OR_STALE': 13, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-12T06:34:57+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 4, 'REJECT_OR_STALE': 21, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -54,21 +54,21 @@ Manual inspection of a few recent low-competition issues can still surface work.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-11T23:32:09+00:00 | Count: 198
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 17}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-12T06:34:57+00:00 | Count: 203
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 22}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Consumer Planning Specialist - Remote | Upto $120/hr** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-remote-upto-120-hr-5008882715) | salary not stated
-- **Computational Biologist - Fully Remote | Upto $100/hr** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/computational-biologist-fully-remote-upto-100-hr-557390387) | salary not stated
-- **IP Expert - Patent Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/ip-expert-patent-specialist-1732212237) | salary not stated
-- **Labor And Employment Attorney** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/labor-and-employment-attorney-5636155775) | salary not stated
-- **Data Analytics Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/metlife-legal-plans/jobs/data-analytics-engineer) | salary not stated
-- **Freelancer - Senior SAP Master Data & Data Migration Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/career-factory-eu/jobs/freelancer-senior-sap-master-data-data-migration-specialist) | salary not stated
-- **Data Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/matrix-global/jobs/data-scientist-2170683315) | salary not stated
-- **VP, Strategic Accounts** @ unknown — [Himalayas](https://himalayas.app/companies/healthcentral/jobs/vp-strategic-accounts) | salary not stated
-- **Client Relationship Associate** @ unknown — [Himalayas](https://himalayas.app/companies/management-science-associates-inc/jobs/client-relationship-associate) | salary not stated
-- **Database Admin/Architect (BES)** @ unknown — [Himalayas](https://himalayas.app/companies/le-fant-llc/jobs/database-admin-architect-bes) | salary not stated
+- **Senior Clinical Data Programmer** @ unknown — [Himalayas](https://himalayas.app/companies/clario/jobs/senior-clinical-data-programmer) | salary not stated
+- **Forward Deployed Engineer, FDE (L4)** @ unknown — [Himalayas](https://himalayas.app/companies/databricks/jobs/forward-deployed-engineer-fde-l4) | salary not stated
+- **Senior Forward Deployed Engineer, Sr FDE (L5)** @ unknown — [Himalayas](https://himalayas.app/companies/databricks/jobs/senior-forward-deployed-engineer-sr-fde-l5) | salary not stated
+- **Founding Partnerships Lead** @ unknown — [Himalayas](https://himalayas.app/companies/david-joseph-company/jobs/founding-partnerships-lead) | salary not stated
+- **Medical Records** @ unknown — [Himalayas](https://himalayas.app/companies/impact-bpo/jobs/medical-records) | salary not stated
+- **Head of IT UK Permanent** @ unknown — [Himalayas](https://himalayas.app/companies/satalia/jobs/head-of-it-uk-permanent) | salary not stated
+- **Senior Clinical Data Manager (Remote - Colombia)** @ unknown — [Himalayas](https://himalayas.app/companies/mms/jobs/senior-clinical-data-manager-remote-colombia) | salary not stated
+- **Strategic Project Lead, Robotics** @ unknown — [Himalayas](https://himalayas.app/companies/micro1/jobs/strategic-project-lead-robotics) | salary not stated
+- **Business Development Representative** @ unknown — [Himalayas](https://himalayas.app/companies/appen/jobs/business-development-representative) | salary not stated
+- **Sr Data Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/dataiku/jobs/sr-data-scientist) | salary not stated
 
 ## Service inbox triage
 
