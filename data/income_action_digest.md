@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-13T05:14:51+00:00
+Generated: 2026-12-14T04:25:45+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-13T05:14:51+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 9, 'REJECT_OR_STALE': 28, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-14T04:25:45+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 11, 'REJECT_OR_STALE': 38, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -43,8 +43,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 - **Market Research Consultant for Business Idea Validation and Pricing** — score 60 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904/)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168702-actuary-uk-7)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168464-actuary-uk-6)
+- **Applied Researcher - Ecosystem & Product** — score 50 — [Jobicy](https://jobicy.com/jobs/168711-applied-researcher-ecosystem-product)
 - **Applied Researcher - Quantitative Finance** — score 50 — [Jobicy](https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance)
-- **Applied Researcher - Robotics** — score 50 — [Jobicy](https://jobicy.com/jobs/168701-applied-researcher-robotics)
 
 ## Open-source bounty signals
 
@@ -56,21 +56,21 @@ Manual inspection of a few recent low-competition issues can still surface work.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-13T05:14:51+00:00 | Count: 201
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 80}, 'Himalayas': {'status': 'success', 'matching_listings': 18}, 'Jobicy': {'status': 'success', 'matching_listings': 96}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-14T04:25:45+00:00 | Count: 194
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 80}, 'Himalayas': {'status': 'success', 'matching_listings': 16}, 'Jobicy': {'status': 'success', 'matching_listings': 91}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Lead, Device Complaints Safety and Surveillance - Remote** @ unknown — [Himalayas](https://himalayas.app/companies/abbvie/jobs/lead-device-complaints-safety-and-surveillance-remote) | salary not stated
-- **Travel Experience Coordinator – Remote** @ unknown — [Himalayas](https://himalayas.app/companies/memories-by-christi/jobs/travel-experience-coordinator-remote) | salary not stated
-- **Integrador Oracle OSD ODI** @ unknown — [Himalayas](https://himalayas.app/companies/prosegur/jobs/integrador-oracle-osd-odi) | salary not stated
-- **Revenue Operations Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/qad-inc/jobs/revenue-operations-analyst) | salary not stated
-- **VP of Business Development - (Must have experience in Clinical Research)** @ unknown — [Himalayas](https://himalayas.app/companies/alcanza-clinical-research/jobs/vp-of-business-development-must-have-experience-in-clinical-research) | salary not stated
-- **Inside Sales Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/elitechgroup/jobs/inside-sales-specialist) | salary not stated
-- **Marketing Operations & CRM Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/pack-com/jobs/marketing-operations-crm-specialist) | salary not stated
-- **Incident Response Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/coalition/jobs/incident-response-analyst-2573850518) | salary not stated
-- **Analyst, Corporate Strategy** @ unknown — [Himalayas](https://himalayas.app/companies/dirtt/jobs/analyst-corporate-strategy) | salary not stated
-- **Sr Specialized Sales - NAAS (WORKS FROM HOME, CO, US)** @ unknown — [Himalayas](https://himalayas.app/companies/centurylink/jobs/sr-specialized-sales-naas-works-from-home-co-us) | salary not stated
+- **Business Intelligence & Analytics Partner - Growth** @ unknown — [Himalayas](https://himalayas.app/companies/alegra/jobs/business-intelligence-analytics-partner-growth) | salary not stated
+- **Senior Threat Hunting Intelligence Analyst II, CAO Elite (Remote, US EST/CST)** @ unknown — [Himalayas](https://himalayas.app/companies/crowdstrike/jobs/senior-threat-hunting-intelligence-analyst-ii-cao-elite-remote-us-est-cst) | salary not stated
+- **Certified Public Accountant (CPA)** @ unknown — [Himalayas](https://himalayas.app/companies/handshake/jobs/certified-public-accountant-cpa) | salary not stated
+- **Senior Customer Success Manager** @ unknown — [Himalayas](https://himalayas.app/companies/level-data/jobs/senior-customer-success-manager) | salary not stated
+- **Director, Data Research** @ unknown — [Himalayas](https://himalayas.app/companies/oxford-data-plan/jobs/director-data-research) | salary not stated
+- **RevOps Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/disher-talent/jobs/revops-analyst) | salary not stated
+- **VP DATA ANALYTICS AND ENGINEERING** @ unknown — [Himalayas](https://himalayas.app/companies/sedgwick/jobs/vp-data-analytics-and-engineering) | salary not stated
+- **Business Analyst, High Value Fundraising** @ unknown — [Himalayas](https://himalayas.app/companies/international-rescue-committee/jobs/business-analyst-high-value-fundraising) | salary not stated
+- **Full Stack Software Engineer - Staff or Principal** @ unknown — [Himalayas](https://himalayas.app/companies/seeq/jobs/full-stack-software-engineer-staff-or-principal-3050387133) | salary not stated
+- **Epic ASAP Senior Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/nordic-global/jobs/epic-asap-senior-analyst) | salary not stated
 
 ## Service inbox triage
 
