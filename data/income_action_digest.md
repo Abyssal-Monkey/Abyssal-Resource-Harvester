@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-14T04:25:45+00:00
+Generated: 2026-12-15T10:50:55+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-14T04:25:45+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 11, 'REJECT_OR_STALE': 38, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-15T10:50:55+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 14, 'REJECT_OR_STALE': 47, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,29 +48,80 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-10T04:11:15+00:00
-- Status counts: {'REVIEW': 0, 'VERIFY': 0, 'STALE_CHECK': 0, 'LOW_PRIORITY': 0, 'UNVERIFIED': 43, 'REJECT': 1}
+- Collected: 2026-12-15T10:50:52+00:00
+- Status counts: {'REVIEW': 0, 'VERIFY': 12, 'STALE_CHECK': 1, 'LOW_PRIORITY': 3, 'UNVERIFIED': 5, 'REJECT': 1}
 
-No high-signal bounty items currently pass triage (most lack machine-readable amounts).
-Manual inspection of a few recent low-competition issues can still surface work.
+### Review / Verify queue
+
+- **[💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1)** — VERIFY | $50
+  - madin-ll/bounty-pipeline-e2e-verify | age 20d | competing PRs 23
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[radar] SN open bounty 2026-12-14T07:41](https://github.com/relayhop/sn-monetization-runtime/issues/1473)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 0d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-13T17:25](https://github.com/relayhop/sn-monetization-runtime/issues/1470)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-13T21:19](https://github.com/relayhop/sn-monetization-runtime/issues/1471)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 1d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2)** — VERIFY | amount unverified
+  - opencodeiiita/lumen-browser | age 1d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136)** — VERIFY | amount unverified
+  - alfrexo95/bounty-bot | age 1d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137)** — VERIFY | amount unverified
+  - alfrexo95/bounty-bot | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-12T21:58](https://github.com/relayhop/sn-monetization-runtime/issues/1469)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 2d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[20 JNZ] Field report: a watch-only node for 7 days on your hardware](https://github.com/janzeerOrg/janzeer-node/issues/12)** — VERIFY | amount unverified
+  - janzeerOrg/janzeer-node | age 3d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard](https://github.com/janzeerOrg/janzeer-node/issues/11)** — VERIFY | amount unverified
+  - janzeerOrg/janzeer-node | age 3d | competing PRs 2
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[50 JNZ] Telegram bot example](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16)** — VERIFY | amount unverified
+  - janzeerOrg/janzeer-sdk-python | age 3d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-11T23:16](https://github.com/relayhop/sn-monetization-runtime/issues/1466)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 3d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[addNumberingStyle DO NOT add Numbering Styles](https://github.com/PHPOffice/PHPWord/issues/2672)** — STALE_CHECK | amount unverified
+  - PHPOffice/PHPWord | age 693d | competing PRs 1
+  - No machine-readable amount and listing is old; re-check issue and maintainer activity.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-14T04:25:45+00:00 | Count: 194
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 80}, 'Himalayas': {'status': 'success', 'matching_listings': 16}, 'Jobicy': {'status': 'success', 'matching_listings': 91}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-15T10:50:55+00:00 | Count: 193
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 81}, 'Himalayas': {'status': 'success', 'matching_listings': 10}, 'Jobicy': {'status': 'success', 'matching_listings': 96}, 'Remotive': {'status': 'success', 'matching_listings': 7}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Business Intelligence & Analytics Partner - Growth** @ unknown — [Himalayas](https://himalayas.app/companies/alegra/jobs/business-intelligence-analytics-partner-growth) | salary not stated
-- **Senior Threat Hunting Intelligence Analyst II, CAO Elite (Remote, US EST/CST)** @ unknown — [Himalayas](https://himalayas.app/companies/crowdstrike/jobs/senior-threat-hunting-intelligence-analyst-ii-cao-elite-remote-us-est-cst) | salary not stated
-- **Certified Public Accountant (CPA)** @ unknown — [Himalayas](https://himalayas.app/companies/handshake/jobs/certified-public-accountant-cpa) | salary not stated
-- **Senior Customer Success Manager** @ unknown — [Himalayas](https://himalayas.app/companies/level-data/jobs/senior-customer-success-manager) | salary not stated
-- **Director, Data Research** @ unknown — [Himalayas](https://himalayas.app/companies/oxford-data-plan/jobs/director-data-research) | salary not stated
-- **RevOps Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/disher-talent/jobs/revops-analyst) | salary not stated
-- **VP DATA ANALYTICS AND ENGINEERING** @ unknown — [Himalayas](https://himalayas.app/companies/sedgwick/jobs/vp-data-analytics-and-engineering) | salary not stated
-- **Business Analyst, High Value Fundraising** @ unknown — [Himalayas](https://himalayas.app/companies/international-rescue-committee/jobs/business-analyst-high-value-fundraising) | salary not stated
-- **Full Stack Software Engineer - Staff or Principal** @ unknown — [Himalayas](https://himalayas.app/companies/seeq/jobs/full-stack-software-engineer-staff-or-principal-3050387133) | salary not stated
-- **Epic ASAP Senior Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/nordic-global/jobs/epic-asap-senior-analyst) | salary not stated
+- **Key Account Manager - Data Center (San Francisco, CA, US)** @ unknown — [Himalayas](https://himalayas.app/companies/harting-technology-group/jobs/key-account-manager-data-center-san-francisco-ca-us) | salary not stated
+- **Software Engineer – AI Projects (Contract)** @ unknown — [Himalayas](https://himalayas.app/companies/clera/jobs/coding-expert-ai-trainer) | salary not stated
+- **NVIDIA: Senior Software Architect - Data Center Systems** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | salary not stated
+- **Experienced Clinical Research Associate - Multi-Sponsored Model** @ unknown — [Himalayas](https://himalayas.app/companies/iqvia/jobs/experienced-clinical-research-associate-multi-sponsored-model) | salary not stated
+- **AVP of Institutional Effectiveness** @ unknown — [Himalayas](https://himalayas.app/companies/american-public-university-system/jobs/avp-of-institutional-effectiveness) | salary not stated
+- **CRM Manager*in (m/w/d) - Remote** @ unknown — [Himalayas](https://himalayas.app/companies/naturtreu-de/jobs/crm-manager-in-m-w-d-remote) | salary not stated
+- **Junior IT-Berater (m/w/d) – Daten & Business Intelligence** @ unknown — [Himalayas](https://himalayas.app/companies/wayunit-gmbh/jobs/junior-it-berater-m-w-d-daten-business-intelligence) | salary not stated
+- **Oracle Spatial Database Architect** @ unknown — [Himalayas](https://himalayas.app/companies/niyam-it/jobs/oracle-spatial-database-architect) | salary not stated
+- **Senior Product Manager (Kestra Cloud)** @ unknown — [Himalayas](https://himalayas.app/companies/kestra-technologies/jobs/senior-product-manager-kestra-cloud) | salary not stated
+- **Strategic Account Manager** @ unknown — [Himalayas](https://himalayas.app/companies/iea-infrastructure-and-energy-alternatives/jobs/strategic-account-manager) | salary not stated
 
 ## Service inbox triage
 
