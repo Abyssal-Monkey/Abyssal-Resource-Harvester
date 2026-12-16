@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-16T06:34:59+00:00
+Generated: 2026-12-16T21:46:00+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-16T06:34:59+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 17, 'REJECT_OR_STALE': 56, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-16T21:46:00+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 18, 'REJECT_OR_STALE': 59, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,80 +48,40 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-16T06:34:55+00:00
-- Status counts: {'REVIEW': 0, 'VERIFY': 12, 'STALE_CHECK': 1, 'LOW_PRIORITY': 3, 'UNVERIFIED': 5, 'REJECT': 1}
+- Collected: 2026-12-16T21:45:58+00:00
+- Status counts: {'REVIEW': 0, 'VERIFY': 2, 'STALE_CHECK': 1, 'LOW_PRIORITY': 1, 'UNVERIFIED': 1, 'REJECT': 1}
 
 ### Review / Verify queue
 
 - **[💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1)** — VERIFY | $50
-  - madin-ll/bounty-pipeline-e2e-verify | age 20d | competing PRs 23
+  - madin-ll/bounty-pipeline-e2e-verify | age 22d | competing PRs 23
   - Cash amount is listed, but escrow/payment terms need independent confirmation.
 
-- **[[radar] SN open bounty 2026-12-14T07:41](https://github.com/relayhop/sn-monetization-runtime/issues/1473)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 0d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[radar] SN open bounty 2026-12-13T17:25](https://github.com/relayhop/sn-monetization-runtime/issues/1470)** — VERIFY | amount unverified
+- **[[radar] SN open bounty 2026-12-15T04:56](https://github.com/relayhop/sn-monetization-runtime/issues/1477)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
-- **[[radar] SN open bounty 2026-12-13T21:19](https://github.com/relayhop/sn-monetization-runtime/issues/1471)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 1d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2)** — VERIFY | amount unverified
-  - opencodeiiita/lumen-browser | age 1d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136)** — VERIFY | amount unverified
-  - alfrexo95/bounty-bot | age 1d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137)** — VERIFY | amount unverified
-  - alfrexo95/bounty-bot | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[radar] SN open bounty 2026-12-12T21:58](https://github.com/relayhop/sn-monetization-runtime/issues/1469)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 2d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[20 JNZ] Field report: a watch-only node for 7 days on your hardware](https://github.com/janzeerOrg/janzeer-node/issues/12)** — VERIFY | amount unverified
-  - janzeerOrg/janzeer-node | age 3d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard](https://github.com/janzeerOrg/janzeer-node/issues/11)** — VERIFY | amount unverified
-  - janzeerOrg/janzeer-node | age 3d | competing PRs 2
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[50 JNZ] Telegram bot example](https://github.com/janzeerOrg/janzeer-sdk-python/issues/16)** — VERIFY | amount unverified
-  - janzeerOrg/janzeer-sdk-python | age 3d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[radar] SN open bounty 2026-12-11T23:16](https://github.com/relayhop/sn-monetization-runtime/issues/1466)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 3d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
 - **[addNumberingStyle DO NOT add Numbering Styles](https://github.com/PHPOffice/PHPWord/issues/2672)** — STALE_CHECK | amount unverified
-  - PHPOffice/PHPWord | age 693d | competing PRs 1
+  - PHPOffice/PHPWord | age 695d | competing PRs 1
   - No machine-readable amount and listing is old; re-check issue and maintainer activity.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-16T06:34:59+00:00 | Count: 187
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 80}, 'Himalayas': {'status': 'success', 'matching_listings': 11}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 7}}
+- Generated: 2026-12-16T21:46:00+00:00 | Count: 198
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 11}, 'Jobicy': {'status': 'success', 'matching_listings': 97}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Freelance Corporate Facilitator — Leadership & Management** @ unknown — [Himalayas](https://himalayas.app/companies/marcus-evans/jobs/freelance-corporate-facilitator-leadership-management) | salary not stated
-- **Security Analyst 2nd Lvl (m/w/d)** @ unknown — [Himalayas](https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521) | salary not stated
-- **Teacher (m/w/d) Data Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer) | salary not stated
-- **Senior Research Financial Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/baystate-health/jobs/senior-research-financial-analyst) | salary not stated
-- **German Conversation Data Collection Participant** @ unknown — [Himalayas](https://himalayas.app/companies/tsmg/jobs/german-conversation-data-collection-participant-5393020247) | salary not stated
-- **Senior Full Stack Developer (Integrations and Data)** @ unknown — [Himalayas](https://himalayas.app/companies/media-removal/jobs/senior-full-stack-developer-integrations-and-data) | salary not stated
-- **Enterprise Account Manager** @ unknown — [Himalayas](https://himalayas.app/companies/fintrx/jobs/enterprise-account-manager) | salary not stated
-- **Senior Cyber Incident Response Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/integrity360/jobs/senior-cyber-incident-response-analyst-8013443867) | salary not stated
-- **Product Specialist (UX)** @ unknown — [Himalayas](https://himalayas.app/companies/cohere-commerce/jobs/product-specialist-ux) | salary not stated
-- **Business Analyst (Job 1553)** @ unknown — [Himalayas](https://himalayas.app/companies/dlh-corporation/jobs/business-analyst-job-1553) | salary not stated
+- **OLED Flexible Screen Sales Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/alttrix-cloud/jobs/oled-flexible-screen-sales-engineer) | salary not stated
+- **Senior Technical Product Manager** @ unknown — [Himalayas](https://himalayas.app/companies/paxafe/jobs/senior-technical-product-manager) | salary not stated
+- **Business Systems Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/new-generation-group/jobs/business-systems-analyst) | salary not stated
+- **Senior SRE** @ unknown — [Himalayas](https://himalayas.app/companies/accelerant/jobs/senior-sre) | salary not stated
+- **Bid Presales Analyst- US Government Contracts** @ unknown — [Himalayas](https://himalayas.app/companies/omm-it-solutions/jobs/bid-presales-analyst-us-government-contracts) | salary not stated
+- **Senior Power Engineer-Energy Storage** @ unknown — [Himalayas](https://himalayas.app/companies/dlb-associates/jobs/senior-power-engineer-energy-storage-9271999722) | salary not stated
+- **Reports Analyst (Philippines)** @ unknown — [Himalayas](https://himalayas.app/companies/24-hours-group/jobs/reports-analyst-philippines-4357813272) | salary not stated
+- **Data Engineer GCP/ Dataform** @ unknown — [Himalayas](https://himalayas.app/companies/joinready/jobs/data-engineer-gcp-dataform) | salary not stated
+- **Senior Software Engineer(Java)** @ unknown — [Himalayas](https://himalayas.app/companies/minfy-technologies/jobs/senior-software-engineer-java) | salary not stated
+- **Senior Data Engineer* Microsoft Fabric** @ unknown — [Himalayas](https://himalayas.app/companies/inovex-gmbh/jobs/senior-data-engineer-microsoft-fabric) | salary not stated
 
 ## Service inbox triage
 
