@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-16T21:45:58+00:00",
+  "generated_at_utc": "2026-12-17T18:27:30+00:00",
   "feed_generated_at": "2026-12-16T15:43:37.534Z",
-  "feed_age_hours_at_collection": 6.04,
+  "feed_age_hours_at_collection": 26.73,
   "feed_url": "https://muhib-karim.github.io/bounty-radar/bounties.json",
   "count": 6,
   "status_counts": {
@@ -28,7 +28,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 22,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00"
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00"
     },
     {
       "status": "VERIFY",
@@ -44,7 +44,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00"
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00"
     },
     {
       "status": "STALE_CHECK",
@@ -60,7 +60,7 @@
       "escrow_evidence": "unknown — Algora was mentioned; check thread for offer",
       "source": "algora-mention",
       "repo_pushed_days_ago": 37,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00"
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00"
     },
     {
       "status": "LOW_PRIORITY",
@@ -76,7 +76,7 @@
       "escrow_evidence": "unknown — Algora was mentioned; check thread for offer",
       "source": "algora-mention",
       "repo_pushed_days_ago": 12,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00"
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00"
     },
     {
       "status": "UNVERIFIED",
@@ -92,7 +92,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 12,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00"
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00"
     },
     {
       "status": "REJECT",
@@ -108,7 +108,7 @@
       "escrow_evidence": "opire — verify platform is up (has been 502) & app installed on repo",
       "source": "opire",
       "repo_pushed_days_ago": 14,
-      "fetched_at_utc": "2026-12-16T21:45:58+00:00",
+      "fetched_at_utc": "2026-12-17T18:27:30+00:00",
       "manual_only": false,
       "evidence_note": "GitHub issue #2843 says AI coding agents are forbidden and requires human review plus physical testing on real hardware.",
       "manual_triage": true

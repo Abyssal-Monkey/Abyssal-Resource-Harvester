@@ -1,6 +1,6 @@
 # Public opportunity digest
 
-- Collected: 2026-12-16T21:45:58+00:00
+- Collected: 2026-12-17T18:27:30+00:00
 - Feed: https://muhib-karim.github.io/bounty-radar/bounties.json
 - Listings: 6
 
