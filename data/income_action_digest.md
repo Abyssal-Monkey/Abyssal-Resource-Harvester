@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-17T18:27:32+00:00
+Generated: 2026-12-18T18:08:44+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-17T18:27:32+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 20, 'REJECT_OR_STALE': 69, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-18T18:08:44+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 20, 'REJECT_OR_STALE': 81, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -67,21 +67,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-17T18:27:32+00:00 | Count: 196
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 11}, 'Jobicy': {'status': 'success', 'matching_listings': 95}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-18T18:08:44+00:00 | Count: 203
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 17}, 'Jobicy': {'status': 'success', 'matching_listings': 96}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Generative AI Associate Chinese Speaking - Flexible Hours** @ unknown — [Himalayas](https://himalayas.app/companies/innodata/jobs/generative-ai-associate-chinese-speaking-flexible-hours-8199975782) | salary not stated
-- **Generative AI Associate Portuguese Speaking - Flexible Hours** @ unknown — [Himalayas](https://himalayas.app/companies/innodata/jobs/generative-ai-associate-portuguese-speaking-flexible-hours-9296670708) | salary not stated
-- **Technology Analyst - User Experience** @ unknown — [Himalayas](https://himalayas.app/companies/southland-industries/jobs/technology-analyst-user-experience) | salary not stated
-- **Freelance Senior Environmental & Social (E&S) Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/3e/jobs/freelance-senior-environmental-social-e-s-specialist) | salary not stated
-- **Assistant Vice President - Technology - Digital Data Platforms** @ unknown — [Himalayas](https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms) | salary not stated
-- **Gastroenterology Physician - Fully Remote | Upto $200/hr** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/gastroenterology-physician-fully-remote-upto-200-hr-8037288920) | salary not stated
-- **Pathology Support Coordinator II** @ unknown — [Himalayas](https://himalayas.app/companies/natera/jobs/pathology-support-coordinator-ii) | salary not stated
-- **Partner Sales Executive, Americas Channel** @ unknown — [Himalayas](https://himalayas.app/companies/yugabytedb/jobs/partner-sales-executive-americas-channel) | salary not stated
-- **Salesforce: Senior Marketing Designer** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/salesforce-senior-marketing-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | salary not stated
-- **Credentialing & Provider Enrollment Expert - AI Training** @ unknown — [Himalayas](https://himalayas.app/companies/beech-valley-solutions/jobs/credentialing-provider-enrollment-expert-ai-training) | salary not stated
+- **Project Manager (Design) – Data Center & Mission-Critical** @ unknown — [Himalayas](https://himalayas.app/companies/critical-facility-group/jobs/project-manager-design-data-center-mission-critical) | salary not stated
+- **Senior Aero Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/concepts-nrec/jobs/senior-aero-engineer) | salary not stated
+- **Language Lead - German (Albania)** @ unknown — [Himalayas](https://himalayas.app/companies/perle/jobs/language-lead-german-albania) | salary not stated
+- **Philippines and India based Creative professionals, Musicians, Youtubers and Inf** @ unknown — [Himalayas](https://himalayas.app/companies/summa-linguae-technologies/jobs/philippines-and-india-based-creative-professionals-musicians-youtubers-and-inf) | salary not stated
+- **AWS Data Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/proarch/jobs/aws-data-engineer) | salary not stated
+- **Program Manager, Operations (Human Data Operations)** @ unknown — [Himalayas](https://himalayas.app/companies/netflix/jobs/program-manager-operations-human-data-operations) | salary not stated
+- **Senior Information Security Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/emergent-software/jobs/senior-information-security-engineer) | salary not stated
+- **Learning Analytics Researcher** @ unknown — [Himalayas](https://himalayas.app/companies/digital-promise/jobs/learning-analytics-researcher) | salary not stated
+- **Senior Digital Designer** @ unknown — [Himalayas](https://himalayas.app/companies/insider-one/jobs/senior-digital-designer) | salary not stated
+- **French Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator** @ unknown — [Himalayas](https://himalayas.app/companies/volga-partners/jobs/french-labor-payroll-hr-compliance-specialist-sme-ai-evaluator-1845653252) | salary not stated
 
 ## Service inbox triage
 

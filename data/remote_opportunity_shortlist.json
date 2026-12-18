@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T18:27:32+00:00",
-  "count": 92,
+  "generated_at_utc": "2026-12-18T18:08:44+00:00",
+  "count": 104,
   "duplicates_removed": 0,
   "decision_counts": {
     "PRIORITY_REVIEW": 0,
     "VERIFY": 3,
     "LOW_PRIORITY": 20,
-    "REJECT_OR_STALE": 69,
+    "REJECT_OR_STALE": 81,
     "REJECT_OR_REFRESH": 0
   },
   "listings": [
@@ -42,7 +42,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Public listing search result shows $200 fixed, worldwide remote, ongoing project/contract-to-hire, detailed research and spreadsheet deliverables, authoritative-source requirements, 20-50 proposals, 1 interviewing, and client history of $5K spend/6 hires. Listing explicitly rejects unsupported AI-generated statistics; every claim needs source evidence. Exact scope, hours, funded milestone, and current availability remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Travel-Research-Specialist-Data-Collection-Research-for-Digital-Campaigns_~022131019384963967648",
-      "observed_age_hours": 153.3,
+      "observed_age_hours": 177.0,
       "score": 78,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -88,7 +88,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Current search result shows USD 150 fixed, worldwide remote, 4-5 competitor service prices, 20-50 proposals, client USD 12K spend and 53 hires. Earlier scan recorded a different posted-age value; posted_at left unknown rather than reconciling inconsistent timestamps. Call/transcription scope and funded milestone remain unverified.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Pricing-Comparison-Researcher-Needed-for-Small-Business-Growth_~022130460199106107198",
-      "observed_age_hours": 154.2,
+      "observed_age_hours": 177.9,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -133,7 +133,7 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result shows worldwide remote, hourly USD 5-16, less than 30 hours/week, duration over 6 months, 15-20 proposals, and no interviews. Client joined one day before observation; buyer payment history and payment protection are unverified. Rate is low and client risk is elevated.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Research-Assistant-for-SaaS_~022130982108346518647",
-      "observed_age_hours": 153.3,
+      "observed_age_hours": 177.0,
       "score": 66,
       "decision": "VERIFY",
       "hard_stops": [],
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -178,8 +178,8 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 6 days earlier, USD 1,000 fixed, worldwide remote, 50+ proposals, 18 interviewing, client $14K spend and 22 hires. Full scope, milestone funding, and current availability require live-page verification.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999",
-      "observed_age_hours": 154.2,
-      "posted_age_days": 13.8,
+      "observed_age_hours": 177.9,
+      "posted_age_days": 14.8,
       "score": 62,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -225,8 +225,8 @@
       "credential_sharing_required": false,
       "evidence_note": "Search result showed posted 4 days earlier, US-located freelancers only, remote, hourly with no visible rate, 20-50 proposals, 3 interviewing, client $2.1K spend and 2 hires. Customer recruitment/interview requirement may require live human work.",
       "canonical_url": "https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904",
-      "observed_age_hours": 154.2,
-      "posted_age_days": 10.8,
+      "observed_age_hours": 177.9,
+      "posted_age_days": 11.8,
       "score": 60,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -273,8 +273,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 50,
       "canonical_url": "https://jobicy.com/jobs/168702-actuary-uk-7",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.0,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -287,7 +287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -321,8 +321,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 50,
       "canonical_url": "https://jobicy.com/jobs/168464-actuary-uk-6",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.4,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.4,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -335,7 +335,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Applied Researcher - Ecosystem & Product",
@@ -369,8 +369,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 55,
       "canonical_url": "https://jobicy.com/jobs/168711-applied-researcher-ecosystem-product",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 4.3,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 5.3,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -383,7 +383,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Applied Researcher - Quantitative Finance",
@@ -417,8 +417,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 55,
       "canonical_url": "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.0,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -431,7 +431,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Applied Researcher - Robotics",
@@ -465,8 +465,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 55,
       "canonical_url": "https://jobicy.com/jobs/168701-applied-researcher-robotics",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.0,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -479,7 +479,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Applied Researcher - Sovereign AI",
@@ -513,8 +513,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 55,
       "canonical_url": "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.0,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -527,7 +527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Business Intelligence & Analytics Partner - Growth",
@@ -561,8 +561,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://himalayas.app/companies/alegra/jobs/business-intelligence-analytics-partner-growth",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -575,7 +575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Data Analyst",
@@ -609,8 +609,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://jobicy.com/jobs/162172-data-analyst-3",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -623,7 +623,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Enablement Specialist",
@@ -657,8 +657,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://himalayas.app/companies/arkatechture/jobs/enablement-specialist",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -671,7 +671,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Freelance Corporate Facilitator — Leadership & Management",
@@ -705,8 +705,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://himalayas.app/companies/marcus-evans/jobs/freelance-corporate-facilitator-leadership-management",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -719,7 +719,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Freelance Senior Environmental & Social (E&S) Specialist",
@@ -753,8 +753,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://himalayas.app/companies/3e/jobs/freelance-senior-environmental-social-e-s-specialist",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.0,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -767,7 +767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "German Conversation Data Collection Participant",
@@ -801,8 +801,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://himalayas.app/companies/tsmg/jobs/german-conversation-data-collection-participant-5393020247",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -815,7 +815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Junior IT-Berater (m/w/d) – Daten & Business Intelligence",
@@ -849,8 +849,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://himalayas.app/companies/wayunit-gmbh/jobs/junior-it-berater-m-w-d-daten-business-intelligence",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.4,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.4,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -863,7 +863,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Nelson Education LTD: Data Analyst",
@@ -897,8 +897,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 4.7,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 5.7,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -911,7 +911,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Reports Analyst (Philippines)",
@@ -945,8 +945,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 52,
       "canonical_url": "https://himalayas.app/companies/24-hours-group/jobs/reports-analyst-philippines-4357813272",
-      "observed_age_hours": 20.7,
-      "posted_age_days": 0.9,
+      "observed_age_hours": 44.4,
+      "posted_age_days": 1.9,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -959,7 +959,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Creative Strategist (DTC / eCommerce)",
@@ -993,8 +993,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://jobicy.com/jobs/162201-senior-creative-strategist-dtc-ecommerce",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -1007,7 +1007,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Data Analyst, Marketing Measurement",
@@ -1041,8 +1041,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://jobicy.com/jobs/162412-senior-data-analyst-marketing-measurement",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.6,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.6,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -1055,7 +1055,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Data Analyst, RevOps (GTM)",
@@ -1089,8 +1089,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://jobicy.com/jobs/169613-senior-data-analyst-revops-gtm",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 50,
       "decision": "LOW_PRIORITY",
       "hard_stops": [],
@@ -1103,7 +1103,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "A2R Stream Lead",
@@ -1137,8 +1137,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/a2r-stream-lead",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1151,7 +1151,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Acrisure Mortgage LLC: Non-QM Underwriter",
@@ -1185,8 +1185,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 30,
       "canonical_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter",
-      "observed_age_hours": 20.7,
-      "posted_age_days": 5.4,
+      "observed_age_hours": 44.4,
+      "posted_age_days": 6.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1199,7 +1199,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -1233,8 +1233,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 47,
       "canonical_url": "https://jobicy.com/jobs/168697-actuarial-associate-uk-8",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.0,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1247,7 +1247,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -1281,8 +1281,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 47,
       "canonical_url": "https://jobicy.com/jobs/168456-actuarial-associate-uk-7",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.4,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1295,7 +1295,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
@@ -1329,8 +1329,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 4.6,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 5.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1343,7 +1343,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Analyst, Corporate Strategy",
@@ -1377,8 +1377,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/dirtt/jobs/analyst-corporate-strategy",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 4.6,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 5.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1391,7 +1391,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Artemis AI Data Rater - Japanese",
@@ -1425,8 +1425,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/169591-artemis-ai-data-rater-japanese",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1439,7 +1439,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Assistant Vice President - Technology - Digital Data Platforms",
@@ -1473,8 +1473,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-digital-data-platforms",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1487,7 +1487,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Associate Lead Fincrime Analyst",
@@ -1521,8 +1521,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://jobicy.com/jobs/169563-associate-lead-fincrime-analyst",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1535,7 +1535,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Assurance Lead",
@@ -1569,8 +1569,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162103-assurance-lead",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1583,7 +1583,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "BCBA - Clinical Assessor",
@@ -1617,8 +1617,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162268-bcba-clinical-assessor",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.6,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1631,7 +1631,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer",
@@ -1665,8 +1665,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/169595-bellatrix-english-portuguese-br-lyric-translation-reviewer",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1679,7 +1679,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer",
@@ -1713,8 +1713,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/169598-bellatrix-korean-spanish-mx-lyric-translation-reviewer",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1727,7 +1727,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Benefits Operations Specialist (EDI/API Analyst)",
@@ -1761,8 +1761,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/rippling/jobs/benefits-operations-specialist-edi-api-analyst",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1775,7 +1775,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!",
@@ -1809,8 +1809,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://jobicy.com/jobs/162275-board-certified-assistant-behavior-analyst-bcaba-sign-on-bonus",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.6,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1823,7 +1823,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Brazilian Subject Matter Expert in Sports",
@@ -1857,8 +1857,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/169606-brazilian-subject-matter-expert-in-sports",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1871,7 +1871,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Business Analyst, High Value Fundraising",
@@ -1905,8 +1905,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/international-rescue-committee/jobs/business-analyst-high-value-fundraising",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1919,7 +1919,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Business Systems Analyst",
@@ -1953,8 +1953,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/new-generation-group/jobs/business-systems-analyst",
-      "observed_age_hours": 20.7,
-      "posted_age_days": 0.9,
+      "observed_age_hours": 44.4,
+      "posted_age_days": 1.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -1967,7 +1967,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Certified Public Accountant (CPA)",
@@ -2001,8 +2001,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/handshake/jobs/certified-public-accountant-cpa",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2015,7 +2015,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Chenega Advanced Solutions and Intelligence Services, LLC: Help Desk Technician (Tier 3)",
@@ -2049,8 +2049,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://weworkremotely.com/remote-jobs/chenega-advanced-solutions-and-intelligence-services-llc-help-desk-technician-tier-3",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.4,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2063,7 +2063,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -2097,8 +2097,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.4,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2111,7 +2111,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Client Operations Associate",
@@ -2145,8 +2145,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/168511-client-operations-associate",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.2,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.2,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2159,7 +2159,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Client Relationship Associate",
@@ -2193,8 +2193,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/management-science-associates-inc/jobs/client-relationship-associate",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2207,7 +2207,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Core Network Lead, Run Team",
@@ -2241,8 +2241,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162116-core-network-lead-run-team",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2255,7 +2255,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Corporate Development Analyst",
@@ -2289,8 +2289,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/twenty-one-capital-inc/jobs/corporate-development-analyst",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2303,7 +2303,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Customer service",
@@ -2337,8 +2337,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/voyagerstransport/jobs/customer-service",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2351,7 +2351,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Customer Support Operations",
@@ -2385,8 +2385,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162107-customer-support-operations",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2399,7 +2399,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Database Admin/Architect (BES)",
@@ -2433,8 +2433,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/le-fant-llc/jobs/database-admin-architect-bes",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2447,7 +2447,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Disabled Veteran Solutions: Customer Service Agent - Fully Remote",
@@ -2481,8 +2481,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 4.7,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 5.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2495,7 +2495,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Dragos: Associate OT Security Analyst (AUS)",
@@ -2529,8 +2529,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.8,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2543,7 +2543,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "eCOA Coordinator",
@@ -2577,8 +2577,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/169092-ecoa-coordinator",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2591,7 +2591,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Engagement Advisor",
@@ -2625,8 +2625,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162190-engagement-advisor",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2639,7 +2639,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "English to Bulgarian Medical Devices Linguist",
@@ -2673,8 +2673,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162106-english-to-bulgarian-medical-devices-linguist",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2687,7 +2687,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "English to German Austria Medical Devices Linguist",
@@ -2721,8 +2721,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/162110-english-to-german-austria-medical-devices-linguist",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.6,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2735,7 +2735,151 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "English to Korean Linguist & Copy Editor for UI, Product & Marketing Content",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169819-english-to-korean-linguist-copy-editor-for-ui-product-marketing-content",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:43:58+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "South Korea",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Welo Global'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s fi",
+      "buyer_activity": "Promoted from job-board feed. Location text: South Korea.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/169819-english-to-korean-linguist-copy-editor-for-ui-product-marketing-content",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "English to Latvian Review Lead for UI, Marketing & Product Content",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169821-english-to-latvian-review-lead-for-ui-marketing-product-content-2",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:45:01+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Welo Global'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s fi",
+      "buyer_activity": "Promoted from job-board feed. Location text: Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, China, Costa Rica, Croatia, Czechia, Denmark, Finland, France, Germany, Greece, Hong Kong, Hungary, Ireland, Israel, Italy, Japan, Lithuania, Malaysia, Mexico, Netherlands, New Zealand, Norway, Philippines, Poland, Portugal, Romania, Singapore, South Korea, Spain, Sweden, Switzerland, Thailand, Türkiye, UAE, UK, USA, Vietnam.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/169821-english-to-latvian-review-lead-for-ui-marketing-product-content-2",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "English to Ukrainian Linguist & Copy Editor for UI, Product & Marketing Content",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169823-english-to-ukrainian-linguist-copy-editor-for-ui-product-marketing-content",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:45:03+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "France, Ukraine",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Welo Global'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over 500,000 linguists and domain experts, with advanced NLP, computational linguistics, and best-in-class compliance backed by seven ISO certifications. Welo Global’s fi",
+      "buyer_activity": "Promoted from job-board feed. Location text: France, Ukraine.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/169823-english-to-ukrainian-linguist-copy-editor-for-ui-product-marketing-content",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Epic ASAP Senior Analyst",
@@ -2769,8 +2913,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/nordic-global/jobs/epic-asap-senior-analyst",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2783,7 +2927,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Experienced Clinical Research Associate - Multi-Sponsored Model",
@@ -2817,8 +2961,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/iqvia/jobs/experienced-clinical-research-associate-multi-sponsored-model",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.4,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2831,7 +2975,103 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Founding MTS - Data Center Designer (RA or PE required)",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/aran-industries/jobs/founding-mts-data-center-designer-ra-or-pe-required",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T17:09:42+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "You own building design and its automation for our data center and industrial projects — from building layouts and equipment access to envelopes, life safety, and construction documentation.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: data; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/aran-industries/jobs/founding-mts-data-center-designer-ra-or-pe-required",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Freelance Transcriptionist - Spanish (Colombia)",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-spanish-colombia",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T16:54:06+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Perle Perle is an AI infrastructure company building expert-driven training data, evaluation systems, and applied AI products for the world's leading labs and enterprises.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-spanish-colombia",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.1,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Freelancer - Senior SAP Master Data & Data Migration Specialist",
@@ -2865,8 +3105,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/career-factory-eu/jobs/freelancer-senior-sap-master-data-data-migration-specialist",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2879,7 +3119,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "French Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/volga-partners/jobs/french-labor-payroll-hr-compliance-specialist-sme-ai-evaluator-1845653252",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T17:13:00+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About the Opportunity Volga Partners is seeking knowledgeable Human Resources, Labor Law, and Payroll Compliance professionals with specialized expertise in the employment regulations, labor laws, payroll administration, statutory benefits, and HR compliance practices of their country of expertise to support an upcoming Artificial Intelligence (AI) content evaluation pilot.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: intelligence, evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://himalayas.app/companies/volga-partners/jobs/french-labor-payroll-hr-compliance-specialist-sme-ai-evaluator-1845653252",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Fullstack Senior Data Scientist",
@@ -2913,8 +3201,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/168606-fullstack-senior-data-scientist",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 5.4,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 6.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2927,7 +3215,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "German to English Linguists for Patent",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:45:06+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Canada, France, Germany, Netherlands, UK, USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Welo Global'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation services in translation, localization, and adaptation for over 250 languages with a growing network of over 400,000 in-country linguistic resources. Driving innovat",
+      "buyer_activity": "Promoted from job-board feed. Location text: Canada, France, Germany, Netherlands, UK, USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, intelligence; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Head of IT UK Permanent",
@@ -2961,8 +3297,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/satalia/jobs/head-of-it-uk-permanent",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -2975,7 +3311,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Health Lab Report Documents - Freelance AI Data Contributor",
@@ -3009,8 +3345,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 4.6,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 5.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3023,7 +3359,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Incident Response Analyst",
@@ -3057,8 +3393,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/coalition/jobs/incident-response-analyst-2573850518",
-      "observed_age_hours": 109.2,
-      "posted_age_days": 4.6,
+      "observed_age_hours": 132.9,
+      "posted_age_days": 5.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3071,7 +3407,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
@@ -3105,8 +3441,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/169607-korean-to-spanish-mexico-lyrics-evaluator-annotator",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3119,7 +3455,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Learning Analytics Researcher",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/digital-promise/jobs/learning-analytics-researcher",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T17:31:57+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Digital Promise Global Digital Promise is a global nonprofit working to expand opportunity for every learner.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 46. Signals: soft terms: research; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 46,
+      "canonical_url": "https://himalayas.app/companies/digital-promise/jobs/learning-analytics-researcher",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Lyra Health: Data Integration Senior Associate",
@@ -3153,8 +3537,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate",
-      "observed_age_hours": 20.7,
-      "posted_age_days": 0.9,
+      "observed_age_hours": 44.4,
+      "posted_age_days": 1.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3167,7 +3551,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "NECSWS: Senior Service Designer - 12 week contract",
@@ -3201,8 +3585,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 30,
       "canonical_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 8.2,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 9.2,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3215,7 +3599,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Noventra Group Europe: Paid Media Specialist",
@@ -3249,8 +3633,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 33,
       "canonical_url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 9.1,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 10.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3263,7 +3647,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Oracle Spatial Database Architect",
@@ -3297,8 +3681,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/niyam-it/jobs/oracle-spatial-database-architect",
-      "observed_age_hours": 55.6,
-      "posted_age_days": 2.4,
+      "observed_age_hours": 79.3,
+      "posted_age_days": 3.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3311,7 +3695,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "People Systems & Payroll Analyst",
@@ -3345,8 +3729,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://jobicy.com/jobs/168499-people-systems-payroll-analyst",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.2,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.2,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3359,7 +3743,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Principal Applied Scientist, Grounded Model Training (Remote, US)",
@@ -3393,8 +3777,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/168784-principal-applied-scientist-grounded-model-training-remote-us",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 4.3,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 5.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3407,7 +3791,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Principal Research Strategist (San Francisco)",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169761-principal-research-strategist-san-francisco",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:23:07+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Conveo.ai'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Principal Research Strategist Be the face of Conveo's Insight function in the US: the research expert our biggest clients call first, and the commercial partner who helps us win our largest deals. You'll be based near San Francisco, with regular in-person time with the West Coast team. Client travel expected. About Conveo Conveo is the AI research platform enabling fast, affordable, and high quali",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 49. Signals: soft terms: research, insights; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 49,
+      "canonical_url": "https://jobicy.com/jobs/169761-principal-research-strategist-san-francisco",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Principal Tax Analyst",
@@ -3441,8 +3873,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/blackbaud/jobs/principal-tax-analyst",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3455,7 +3887,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Product Specialist (UX)",
@@ -3489,8 +3921,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/cohere-commerce/jobs/product-specialist-ux",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3503,7 +3935,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "RevOps Analyst",
@@ -3537,8 +3969,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/disher-talent/jobs/revops-analyst",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3551,7 +3983,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Security Analyst 2nd Lvl (m/w/d)",
@@ -3585,8 +4017,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3599,7 +4031,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Senior Business Systems Analyst, NetSuite",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/169776-senior-business-systems-analyst-netsuite",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T12:25:50+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Canada",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Fullscript'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Fullscript We’re an industry-leading health technology company on a mission to help people get better. We started in 2011 with one simple idea. Make it easier for practitioners to access the products they trust so they can deliver better care. That simple idea grew into a platform that powers every part of care. Today, more than 125,000 practitioners use Fullscript for clinical insights, lab",
+      "buyer_activity": "Promoted from job-board feed. Location text: Canada.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 49. Signals: soft terms: analyst, insights; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 49,
+      "canonical_url": "https://jobicy.com/jobs/169776-senior-business-systems-analyst-netsuite",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Clinical Data Programmer",
@@ -3633,8 +4113,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/clario/jobs/senior-clinical-data-programmer",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3647,7 +4127,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Cyber Incident Response Analyst",
@@ -3681,8 +4161,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/integrity360/jobs/senior-cyber-incident-response-analyst-8013443867",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3695,7 +4175,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Privacy Counsel",
@@ -3729,8 +4209,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/169569-senior-privacy-counsel",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.3,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.3,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3743,7 +4223,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Product Analyst, Integrations & Onboarding",
@@ -3777,6 +4257,54 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/exol/jobs/senior-product-analyst-integrations-onboarding",
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Senior Research & Insights Consultant",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/cortico-x-llc/jobs/senior-research-insights-consultant",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T17:07:39+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Senior Research & Insights Consultant The DRG, a division of Cortico-X Remote (U.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 49. Signals: soft terms: research, insights; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 49,
+      "canonical_url": "https://himalayas.app/companies/cortico-x-llc/jobs/senior-research-insights-consultant",
       "observed_age_hours": 0.0,
       "posted_age_days": 0.0,
       "score": 43,
@@ -3791,7 +4319,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Research Financial Analyst",
@@ -3825,8 +4353,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://himalayas.app/companies/baystate-health/jobs/senior-research-financial-analyst",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3839,7 +4367,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
@@ -3873,8 +4401,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/168471-senior-staff-research-scientist-quantum-algorithms-fault-tolerant-applications",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.4,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3887,7 +4415,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Senior Threat Hunting Intelligence Analyst II, CAO Elite (Remote, US EST/CST)",
@@ -3921,8 +4449,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://himalayas.app/companies/crowdstrike/jobs/senior-threat-hunting-intelligence-analyst-ii-cao-elite-remote-us-est-cst",
-      "observed_age_hours": 86.0,
-      "posted_age_days": 3.6,
+      "observed_age_hours": 109.7,
+      "posted_age_days": 4.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3935,7 +4463,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Service Desk Analyst",
@@ -3969,8 +4497,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/ovationhc/jobs/service-desk-analyst",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -3983,7 +4511,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Sr Data Scientist",
@@ -4017,8 +4545,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/dataiku/jobs/sr-data-scientist",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4031,7 +4559,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Sr. Clinical Research Associate",
@@ -4065,8 +4593,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/emmes/jobs/sr-clinical-research-associate",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.5,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4079,7 +4607,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Sr. Clinical Research Associate (Hungary)",
@@ -4113,8 +4641,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://jobicy.com/jobs/162304-sr-clinical-research-associate-hungary",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.6,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4127,7 +4655,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Staff Data Scientist, Pricing",
@@ -4161,8 +4689,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/162414-staff-data-scientist-pricing",
-      "observed_age_hours": 35.9,
-      "posted_age_days": 1.6,
+      "observed_age_hours": 59.6,
+      "posted_age_days": 2.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4175,7 +4703,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Strategic Project Lead, Robotics",
@@ -4209,8 +4737,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/micro1/jobs/strategic-project-lead-robotics",
-      "observed_age_hours": 131.9,
-      "posted_age_days": 5.5,
+      "observed_age_hours": 155.6,
+      "posted_age_days": 6.5,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4223,7 +4751,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Stripe: Paid Media Lead, OpenRouter",
@@ -4257,8 +4785,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://weworkremotely.com/remote-jobs/stripe-paid-media-lead-openrouter",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 6.0,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 7.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4271,7 +4799,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Technology Analyst - User Experience",
@@ -4305,8 +4833,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/southland-industries/jobs/technology-analyst-user-experience",
-      "observed_age_hours": 0.0,
-      "posted_age_days": 0.0,
+      "observed_age_hours": 23.7,
+      "posted_age_days": 1.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4319,7 +4847,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "Technology Marketing Professional",
@@ -4353,8 +4881,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4367,7 +4895,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     },
     {
       "title": "VP, Strategic Accounts",
@@ -4401,8 +4929,8 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/healthcentral/jobs/vp-strategic-accounts",
-      "observed_age_hours": 138.9,
-      "posted_age_days": 5.8,
+      "observed_age_hours": 162.6,
+      "posted_age_days": 6.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
       "hard_stops": [],
@@ -4415,7 +4943,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2026-12-17T18:27:32+00:00"
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
+    },
+    {
+      "title": "Vultr: Senior Compliance Analyst",
+      "source_name": "We Work Remotely",
+      "source_url": "https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "observed_at_utc": "2026-12-18T18:08:43+00:00",
+      "posted_at": "2026-12-18T10:40:06+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from We Work Remotely. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud G",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 49. Signals: soft terms: analyst, data; very fresh; title match. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 49,
+      "canonical_url": "https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.3,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2026-12-18T18:08:44+00:00"
     }
   ],
   "guardrails": [
