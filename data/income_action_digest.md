@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-18T18:08:44+00:00
+Generated: 2026-12-19T17:39:30+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-18T18:08:44+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 20, 'REJECT_OR_STALE': 81, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-19T17:39:30+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 20, 'REJECT_OR_STALE': 91, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -67,21 +67,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-18T18:08:44+00:00 | Count: 203
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 17}, 'Jobicy': {'status': 'success', 'matching_listings': 96}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-19T17:39:29+00:00 | Count: 202
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 18}, 'Jobicy': {'status': 'success', 'matching_listings': 94}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Project Manager (Design) – Data Center & Mission-Critical** @ unknown — [Himalayas](https://himalayas.app/companies/critical-facility-group/jobs/project-manager-design-data-center-mission-critical) | salary not stated
-- **Senior Aero Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/concepts-nrec/jobs/senior-aero-engineer) | salary not stated
-- **Language Lead - German (Albania)** @ unknown — [Himalayas](https://himalayas.app/companies/perle/jobs/language-lead-german-albania) | salary not stated
-- **Philippines and India based Creative professionals, Musicians, Youtubers and Inf** @ unknown — [Himalayas](https://himalayas.app/companies/summa-linguae-technologies/jobs/philippines-and-india-based-creative-professionals-musicians-youtubers-and-inf) | salary not stated
-- **AWS Data Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/proarch/jobs/aws-data-engineer) | salary not stated
-- **Program Manager, Operations (Human Data Operations)** @ unknown — [Himalayas](https://himalayas.app/companies/netflix/jobs/program-manager-operations-human-data-operations) | salary not stated
-- **Senior Information Security Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/emergent-software/jobs/senior-information-security-engineer) | salary not stated
-- **Learning Analytics Researcher** @ unknown — [Himalayas](https://himalayas.app/companies/digital-promise/jobs/learning-analytics-researcher) | salary not stated
-- **Senior Digital Designer** @ unknown — [Himalayas](https://himalayas.app/companies/insider-one/jobs/senior-digital-designer) | salary not stated
-- **French Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator** @ unknown — [Himalayas](https://himalayas.app/companies/volga-partners/jobs/french-labor-payroll-hr-compliance-specialist-sme-ai-evaluator-1845653252) | salary not stated
+- **Senior Consultant Defense & Security Internal Controls & Fraud** @ unknown — [Himalayas](https://himalayas.app/companies/guidehouse/jobs/senior-consultant-defense-security-internal-controls-fraud) | salary not stated
+- **CDP System Developer (Customer Data Platform)** @ unknown — [Himalayas](https://himalayas.app/companies/avantor/jobs/cdp-system-developer-customer-data-platform) | salary not stated
+- **Senior Analytics Consultant** @ unknown — [Himalayas](https://himalayas.app/companies/humana/jobs/senior-analytics-consultant) | salary not stated
+- **Senior Analytics Solutions Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/humana/jobs/senior-analytics-solutions-engineer) | salary not stated
+- **Sr Systems Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/health-care-service-corporation/jobs/sr-systems-analyst-4891371654) | salary not stated
+- **Associate Director, Real Estate Market Analysis** @ unknown — [Himalayas](https://himalayas.app/companies/orix-corporation-usa/jobs/associate-director-real-estate-market-analysis) | salary not stated
+- **Senior Technical Project Manager** @ unknown — [Himalayas](https://himalayas.app/companies/cambium-learning-group/jobs/senior-technical-project-manager) | salary not stated
+- **Senior Principal Account Executive** @ unknown — [Himalayas](https://himalayas.app/companies/cloud-software-group/jobs/senior-principal-account-executive) | salary not stated
+- **Program Director, Physician Assistant** @ unknown — [Himalayas](https://himalayas.app/companies/university-of-western-states/jobs/program-director-physician-assistant) | salary not stated
+- **Senior Manager, Technical Accounting** @ unknown — [Himalayas](https://himalayas.app/companies/nielseniq/jobs/senior-manager-technical-accounting) | salary not stated
 
 ## Service inbox triage
 
