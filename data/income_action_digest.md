@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-19T17:39:30+00:00
+Generated: 2026-12-20T17:47:52+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-19T17:39:30+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 20, 'REJECT_OR_STALE': 91, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-20T17:47:52+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 22, 'REJECT_OR_STALE': 101, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -41,10 +41,10 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 - **Market Research Specialist Needed** — score 62 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999/)
 - **Market Research Consultant for Business Idea Validation and Pricing** — score 60 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904/)
+- **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/170156-actuary-uk-8)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168702-actuary-uk-7)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168464-actuary-uk-6)
 - **Applied Researcher - Ecosystem & Product** — score 50 — [Jobicy](https://jobicy.com/jobs/168711-applied-researcher-ecosystem-product)
-- **Applied Researcher - Quantitative Finance** — score 50 — [Jobicy](https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance)
 
 ## Open-source bounty signals
 
@@ -67,21 +67,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-19T17:39:29+00:00 | Count: 202
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 18}, 'Jobicy': {'status': 'success', 'matching_listings': 94}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-20T17:47:52+00:00 | Count: 206
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 19}, 'Jobicy': {'status': 'success', 'matching_listings': 95}, 'Remotive': {'status': 'success', 'matching_listings': 10}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Senior Consultant Defense & Security Internal Controls & Fraud** @ unknown — [Himalayas](https://himalayas.app/companies/guidehouse/jobs/senior-consultant-defense-security-internal-controls-fraud) | salary not stated
-- **CDP System Developer (Customer Data Platform)** @ unknown — [Himalayas](https://himalayas.app/companies/avantor/jobs/cdp-system-developer-customer-data-platform) | salary not stated
-- **Senior Analytics Consultant** @ unknown — [Himalayas](https://himalayas.app/companies/humana/jobs/senior-analytics-consultant) | salary not stated
-- **Senior Analytics Solutions Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/humana/jobs/senior-analytics-solutions-engineer) | salary not stated
-- **Sr Systems Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/health-care-service-corporation/jobs/sr-systems-analyst-4891371654) | salary not stated
-- **Associate Director, Real Estate Market Analysis** @ unknown — [Himalayas](https://himalayas.app/companies/orix-corporation-usa/jobs/associate-director-real-estate-market-analysis) | salary not stated
-- **Senior Technical Project Manager** @ unknown — [Himalayas](https://himalayas.app/companies/cambium-learning-group/jobs/senior-technical-project-manager) | salary not stated
-- **Senior Principal Account Executive** @ unknown — [Himalayas](https://himalayas.app/companies/cloud-software-group/jobs/senior-principal-account-executive) | salary not stated
-- **Program Director, Physician Assistant** @ unknown — [Himalayas](https://himalayas.app/companies/university-of-western-states/jobs/program-director-physician-assistant) | salary not stated
-- **Senior Manager, Technical Accounting** @ unknown — [Himalayas](https://himalayas.app/companies/nielseniq/jobs/senior-manager-technical-accounting) | salary not stated
+- **EPIC MYCHART SOLUTIONS DEVELOPER** @ unknown — [Himalayas](https://himalayas.app/companies/ochin/jobs/epic-mychart-solutions-developer) | salary not stated
+- **Senior Manager, Network Philanthropy - Collaboration, Music and Membership Tiers** @ unknown — [Himalayas](https://himalayas.app/companies/npr-national-public-radio/jobs/senior-manager-network-philanthropy-collaboration-music-and-membership-tiers) | salary not stated
+- **Data Architect** @ unknown — [Himalayas](https://himalayas.app/companies/verndale/jobs/data-architect-2349291260) | salary not stated
+- **Senior Strategy & Customer Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/cash-access-uk/jobs/senior-strategy-customer-analyst) | salary not stated
+- **Temporary Market Intelligence Research Assistant** @ unknown — [Himalayas](https://himalayas.app/companies/tcs-education/jobs/temporary-market-intelligence-research-assistant) | salary not stated
+- **Consultant Analyst Staff** @ unknown — [Himalayas](https://himalayas.app/companies/lockheed-martin-corporation/jobs/consultant-analyst-staff) | salary not stated
+- **Sr. API Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/anika-systems/jobs/sr-api-engineer-9615030947) | salary not stated
+- **Senior Applied Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-applied-scientist-1783150319) | salary not stated
+- **Legal Expert - Derivatives** @ unknown — [Himalayas](https://himalayas.app/companies/prointegrate/jobs/legal-expert-derivatives) | salary not stated
+- **Associate Manager, Marketing Science, Organic Search & AI Discovery** @ unknown — [Himalayas](https://himalayas.app/companies/doordash/jobs/associate-manager-marketing-science-organic-search-ai-discovery) | salary not stated
 
 ## Service inbox triage
 
