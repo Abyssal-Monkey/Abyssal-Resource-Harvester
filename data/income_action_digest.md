@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-20T17:47:52+00:00
+Generated: 2026-12-21T21:41:17+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-20T17:47:52+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 22, 'REJECT_OR_STALE': 101, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-21T21:41:17+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 23, 'REJECT_OR_STALE': 112, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,40 +48,88 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-17T18:27:30+00:00
-- Status counts: {'REVIEW': 0, 'VERIFY': 2, 'STALE_CHECK': 1, 'LOW_PRIORITY': 1, 'UNVERIFIED': 1, 'REJECT': 1}
+- Collected: 2026-12-21T21:41:13+00:00
+- Status counts: {'REVIEW': 0, 'VERIFY': 17, 'STALE_CHECK': 0, 'LOW_PRIORITY': 2, 'UNVERIFIED': 1, 'REJECT': 1}
 
 ### Review / Verify queue
 
 - **[💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1)** — VERIFY | $50
-  - madin-ll/bounty-pipeline-e2e-verify | age 22d | competing PRs 23
+  - madin-ll/bounty-pipeline-e2e-verify | age 27d | competing PRs 30
   - Cash amount is listed, but escrow/payment terms need independent confirmation.
 
-- **[[radar] SN open bounty 2026-12-15T04:56](https://github.com/relayhop/sn-monetization-runtime/issues/1477)** — VERIFY | amount unverified
+- **[[radar] SN open bounty 2026-12-20T18:14](https://github.com/relayhop/sn-monetization-runtime/issues/1482)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-20T22:16](https://github.com/relayhop/sn-monetization-runtime/issues/1483)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-21T01:58](https://github.com/relayhop/sn-monetization-runtime/issues/1484)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-20T11:58](https://github.com/relayhop/sn-monetization-runtime/issues/1480)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
-- **[addNumberingStyle DO NOT add Numbering Styles](https://github.com/PHPOffice/PHPWord/issues/2672)** — STALE_CHECK | amount unverified
-  - PHPOffice/PHPWord | age 695d | competing PRs 1
-  - No machine-readable amount and listing is old; re-check issue and maintainer activity.
+- **[[radar] SN open bounty 2026-12-20T13:11](https://github.com/relayhop/sn-monetization-runtime/issues/1481)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)](https://github.com/rafarfafara/nexus-1/issues/18)** — VERIFY | amount unverified
+  - rafarfafara/nexus-1 | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[Community challenge (free): make RunuX faster and better tested](https://github.com/xaviercallens/runux/issues/3)** — VERIFY | amount unverified
+  - xaviercallens/runux | age 1d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[Good First Task] Run your first 10-minute micro-task & get listed in CITATION.cff](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/1)** — VERIFY | amount unverified
+  - LBD-Literature-Based-Discovery/conjecture-lab | age 2d | competing PRs 1
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
+
+- **[[radar] SN open bounty 2026-12-19T11:53](https://github.com/relayhop/sn-monetization-runtime/issues/1479)** — VERIFY | amount unverified
+  - relayhop/sn-monetization-runtime | age 2d | competing PRs 0
+  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-20T17:47:52+00:00 | Count: 206
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 19}, 'Jobicy': {'status': 'success', 'matching_listings': 95}, 'Remotive': {'status': 'success', 'matching_listings': 10}}
+- Generated: 2026-12-21T21:41:17+00:00 | Count: 207
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 24}, 'Jobicy': {'status': 'success', 'matching_listings': 93}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **EPIC MYCHART SOLUTIONS DEVELOPER** @ unknown — [Himalayas](https://himalayas.app/companies/ochin/jobs/epic-mychart-solutions-developer) | salary not stated
-- **Senior Manager, Network Philanthropy - Collaboration, Music and Membership Tiers** @ unknown — [Himalayas](https://himalayas.app/companies/npr-national-public-radio/jobs/senior-manager-network-philanthropy-collaboration-music-and-membership-tiers) | salary not stated
-- **Data Architect** @ unknown — [Himalayas](https://himalayas.app/companies/verndale/jobs/data-architect-2349291260) | salary not stated
-- **Senior Strategy & Customer Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/cash-access-uk/jobs/senior-strategy-customer-analyst) | salary not stated
-- **Temporary Market Intelligence Research Assistant** @ unknown — [Himalayas](https://himalayas.app/companies/tcs-education/jobs/temporary-market-intelligence-research-assistant) | salary not stated
-- **Consultant Analyst Staff** @ unknown — [Himalayas](https://himalayas.app/companies/lockheed-martin-corporation/jobs/consultant-analyst-staff) | salary not stated
-- **Sr. API Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/anika-systems/jobs/sr-api-engineer-9615030947) | salary not stated
-- **Senior Applied Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-applied-scientist-1783150319) | salary not stated
-- **Legal Expert - Derivatives** @ unknown — [Himalayas](https://himalayas.app/companies/prointegrate/jobs/legal-expert-derivatives) | salary not stated
-- **Associate Manager, Marketing Science, Organic Search & AI Discovery** @ unknown — [Himalayas](https://himalayas.app/companies/doordash/jobs/associate-manager-marketing-science-organic-search-ai-discovery) | salary not stated
+- **Okta: Staff Product Manager** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/okta-staff-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | salary not stated
+- **Account Executive, National Security (UK)** @ unknown — [Himalayas](https://himalayas.app/companies/pure-storage/jobs/account-executive-national-security-uk) | salary not stated
+- **Datadog: Enterprise Sales Engineer - TOLA** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-tola?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | salary not stated
+- **FP&A Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/connectwise/jobs/fp-a-analyst) | salary not stated
+- **Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)** @ unknown — [Himalayas](https://himalayas.app/companies/micro1/jobs/professional-photographer-sony-a1-ii-or-a7r-vi-remote-project-based) | salary not stated
+- **GitLab: Staff Backend Engineer (Go), Application Lifestyle** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | salary not stated
+- **BI Lead Analyst - Enterprise** @ unknown — [Himalayas](https://himalayas.app/companies/aledade/jobs/bi-lead-analyst-enterprise) | salary not stated
+- **Technical Content & Knowledge Manager | Tax Research & AI** @ unknown — [Himalayas](https://himalayas.app/companies/wertz-associates/jobs/technical-content-knowledge-manager-tax-research-ai) | salary not stated
+- **Software Engineer, AI Data - Paris, France** @ unknown — [Himalayas](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-paris-france) | salary not stated
+- **Software Engineer, AI Data - Saint Paul, MN, USA** @ unknown — [Himalayas](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-saint-paul-mn-usa) | salary not stated
 
 ## Service inbox triage
 
