@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-21T21:41:17+00:00
+Generated: 2026-12-22T19:55:38+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-21T21:41:17+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 23, 'REJECT_OR_STALE': 112, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-22T19:55:38+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 24, 'REJECT_OR_STALE': 123, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,7 +48,7 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-21T21:41:13+00:00
+- Collected: 2026-12-22T19:55:35+00:00
 - Status counts: {'REVIEW': 0, 'VERIFY': 17, 'STALE_CHECK': 0, 'LOW_PRIORITY': 2, 'UNVERIFIED': 1, 'REJECT': 1}
 
 ### Review / Verify queue
@@ -115,21 +115,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-21T21:41:17+00:00 | Count: 207
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 24}, 'Jobicy': {'status': 'success', 'matching_listings': 93}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-22T19:55:38+00:00 | Count: 198
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 16}, 'Jobicy': {'status': 'success', 'matching_listings': 91}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Okta: Staff Product Manager** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/okta-staff-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) | salary not stated
-- **Account Executive, National Security (UK)** @ unknown — [Himalayas](https://himalayas.app/companies/pure-storage/jobs/account-executive-national-security-uk) | salary not stated
-- **Datadog: Enterprise Sales Engineer - TOLA** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer-tola?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | salary not stated
-- **FP&A Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/connectwise/jobs/fp-a-analyst) | salary not stated
-- **Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)** @ unknown — [Himalayas](https://himalayas.app/companies/micro1/jobs/professional-photographer-sony-a1-ii-or-a7r-vi-remote-project-based) | salary not stated
-- **GitLab: Staff Backend Engineer (Go), Application Lifestyle** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/gitlab-staff-backend-engineer-go-application-lifestyle?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | salary not stated
-- **BI Lead Analyst - Enterprise** @ unknown — [Himalayas](https://himalayas.app/companies/aledade/jobs/bi-lead-analyst-enterprise) | salary not stated
-- **Technical Content & Knowledge Manager | Tax Research & AI** @ unknown — [Himalayas](https://himalayas.app/companies/wertz-associates/jobs/technical-content-knowledge-manager-tax-research-ai) | salary not stated
-- **Software Engineer, AI Data - Paris, France** @ unknown — [Himalayas](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-paris-france) | salary not stated
-- **Software Engineer, AI Data - Saint Paul, MN, USA** @ unknown — [Himalayas](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-saint-paul-mn-usa) | salary not stated
+- **Editor I, NPR One** @ unknown — [Himalayas](https://himalayas.app/companies/npr-national-public-radio/jobs/editor-i-npr-one) | salary not stated
+- **Strategic Sourcing Partner** @ unknown — [Himalayas](https://himalayas.app/companies/wex/jobs/strategic-sourcing-partner-4554664743) | salary not stated
+- **Director, Media Planning** @ unknown — [Himalayas](https://himalayas.app/companies/penta-group/jobs/director-media-planning) | salary not stated
+- **Think Ahead: Security Analyst - Vulnerability Management** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | salary not stated
+- **Clinical Proposal Associate (UK)** @ unknown — [Himalayas](https://himalayas.app/companies/celerion/jobs/clinical-proposal-associate-uk) | salary not stated
+- **Senior Specialized Sales - Security** @ unknown — [Himalayas](https://himalayas.app/companies/lumen-technologies/jobs/senior-specialized-sales-security-1005122284) | salary not stated
+- **Workday Payroll, Absence, and Time Tracking Optimization Senior Consultant** @ unknown — [Himalayas](https://himalayas.app/companies/guidehouse/jobs/workday-payroll-absence-and-time-tracking-optimization-senior-consultant) | salary not stated
+- **Resident Teacher, Hydrographic Surveying** @ unknown — [Himalayas](https://himalayas.app/companies/deep-bv/jobs/resident-teacher-hydrographic-surveying) | salary not stated
+- **Research Scientist - Machine Learning** @ unknown — [Himalayas](https://himalayas.app/companies/isee/jobs/research-scientist-machine-learning) | salary not stated
+- **Senior Solution Engineer (Observability, North America, Remote)** @ unknown — [Himalayas](https://himalayas.app/companies/victoria-metrics-inc/jobs/senior-solution-engineer-observability-north-america-remote) | salary not stated
 
 ## Service inbox triage
 

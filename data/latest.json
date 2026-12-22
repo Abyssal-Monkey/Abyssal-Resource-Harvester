@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-21T21:41:13+00:00",
+  "generated_at_utc": "2026-12-22T19:55:35+00:00",
   "feed_generated_at": "2026-12-21T03:28:05.082Z",
-  "feed_age_hours_at_collection": 18.22,
+  "feed_age_hours_at_collection": 40.46,
   "feed_url": "https://muhib-karim.github.io/bounty-radar/bounties.json",
   "count": 21,
   "status_counts": {
@@ -28,7 +28,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 27,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -44,7 +44,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -60,7 +60,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -76,7 +76,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -92,7 +92,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -108,7 +108,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -124,7 +124,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -140,7 +140,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -156,7 +156,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -172,7 +172,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -188,7 +188,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -204,7 +204,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -220,7 +220,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -236,7 +236,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -252,7 +252,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 0,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -268,7 +268,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "VERIFY",
@@ -284,7 +284,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "LOW_PRIORITY",
@@ -300,7 +300,7 @@
       "escrow_evidence": "unknown — verify escrow before investing time",
       "source": "github-label",
       "repo_pushed_days_ago": 1,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "LOW_PRIORITY",
@@ -316,7 +316,7 @@
       "escrow_evidence": "unknown — Algora was mentioned; check thread for offer",
       "source": "algora-mention",
       "repo_pushed_days_ago": 16,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "UNVERIFIED",
@@ -332,7 +332,7 @@
       "escrow_evidence": "unknown — Algora was mentioned; check thread for offer",
       "source": "algora-mention",
       "repo_pushed_days_ago": 42,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00"
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00"
     },
     {
       "status": "REJECT",
@@ -348,7 +348,7 @@
       "escrow_evidence": "opire — verify platform is up (has been 502) & app installed on repo",
       "source": "opire",
       "repo_pushed_days_ago": 2,
-      "fetched_at_utc": "2026-12-21T21:41:13+00:00",
+      "fetched_at_utc": "2026-12-22T19:55:35+00:00",
       "manual_only": false,
       "evidence_note": "GitHub issue #2843 says AI coding agents are forbidden and requires human review plus physical testing on real hardware.",
       "manual_triage": true
