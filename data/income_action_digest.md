@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-22T19:55:38+00:00
+Generated: 2026-12-23T19:36:51+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-22T19:55:38+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 24, 'REJECT_OR_STALE': 123, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-23T19:36:51+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 24, 'REJECT_OR_STALE': 135, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -115,21 +115,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-22T19:55:38+00:00 | Count: 198
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 16}, 'Jobicy': {'status': 'success', 'matching_listings': 91}, 'Remotive': {'status': 'success', 'matching_listings': 9}}
+- Generated: 2026-12-23T19:36:51+00:00 | Count: 196
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 84}, 'Himalayas': {'status': 'success', 'matching_listings': 11}, 'Jobicy': {'status': 'success', 'matching_listings': 94}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Editor I, NPR One** @ unknown — [Himalayas](https://himalayas.app/companies/npr-national-public-radio/jobs/editor-i-npr-one) | salary not stated
-- **Strategic Sourcing Partner** @ unknown — [Himalayas](https://himalayas.app/companies/wex/jobs/strategic-sourcing-partner-4554664743) | salary not stated
-- **Director, Media Planning** @ unknown — [Himalayas](https://himalayas.app/companies/penta-group/jobs/director-media-planning) | salary not stated
-- **Think Ahead: Security Analyst - Vulnerability Management** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | salary not stated
-- **Clinical Proposal Associate (UK)** @ unknown — [Himalayas](https://himalayas.app/companies/celerion/jobs/clinical-proposal-associate-uk) | salary not stated
-- **Senior Specialized Sales - Security** @ unknown — [Himalayas](https://himalayas.app/companies/lumen-technologies/jobs/senior-specialized-sales-security-1005122284) | salary not stated
-- **Workday Payroll, Absence, and Time Tracking Optimization Senior Consultant** @ unknown — [Himalayas](https://himalayas.app/companies/guidehouse/jobs/workday-payroll-absence-and-time-tracking-optimization-senior-consultant) | salary not stated
-- **Resident Teacher, Hydrographic Surveying** @ unknown — [Himalayas](https://himalayas.app/companies/deep-bv/jobs/resident-teacher-hydrographic-surveying) | salary not stated
-- **Research Scientist - Machine Learning** @ unknown — [Himalayas](https://himalayas.app/companies/isee/jobs/research-scientist-machine-learning) | salary not stated
-- **Senior Solution Engineer (Observability, North America, Remote)** @ unknown — [Himalayas](https://himalayas.app/companies/victoria-metrics-inc/jobs/senior-solution-engineer-observability-north-america-remote) | salary not stated
+- **Business Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/loyalty-juggernaut/jobs/business-analyst) | salary not stated
+- **Sales Director - Austin** @ unknown — [Himalayas](https://himalayas.app/companies/solace/jobs/sales-director-austin-7474254725) | salary not stated
+- **Sales Director - Atlanta** @ unknown — [Himalayas](https://himalayas.app/companies/solace/jobs/sales-director-atlanta-2816530008) | salary not stated
+- **Senior Radar Systems Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/umbra/jobs/senior-radar-systems-engineer) | salary not stated
+- **Subcontractor & Consultants interested in partnering with VIA** @ unknown — [Himalayas](https://himalayas.app/companies/via-evaluation/jobs/subcontractor-consultants-interested-in-partnering-with-via-2637487151) | salary not stated
+- **Clinical Research Associate (Pool)** @ unknown — [Himalayas](https://himalayas.app/companies/vanguard-clinical/jobs/clinical-research-associate-pool-8796042947) | salary not stated
+- **SAP IS-U CIS Test Lead** @ unknown — [Himalayas](https://himalayas.app/companies/sapsol-technologies-inc/jobs/sap-is-u-cis-test-lead) | salary not stated
+- **Senior Clinical Trial Finance Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/cardiovascular-associates-of-america/jobs/senior-clinical-trial-finance-specialist) | salary not stated
+- **Senior Clinical Research Associate (Pool)** @ unknown — [Himalayas](https://himalayas.app/companies/vanguard-clinical/jobs/senior-clinical-research-associate-pool-918877122) | salary not stated
+- **Compliance Operations & Technology Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/ciena/jobs/compliance-operations-technology-analyst) | salary not stated
 
 ## Service inbox triage
 
