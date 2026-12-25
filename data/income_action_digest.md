@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-24T19:32:28+00:00
+Generated: 2026-12-25T19:20:24+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-24T19:32:28+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 25, 'REJECT_OR_STALE': 146, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-25T19:20:24+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 27, 'REJECT_OR_STALE': 156, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -115,21 +115,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-24T19:32:28+00:00 | Count: 193
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 13}, 'Jobicy': {'status': 'success', 'matching_listings': 91}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-25T19:20:24+00:00 | Count: 209
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 23}, 'Jobicy': {'status': 'success', 'matching_listings': 97}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Java Backend Engineer-AZ/Remote** @ unknown — [Himalayas](https://himalayas.app/companies/photon-interactive-uk-limited/jobs/java-backend-engineer-az-remote) | salary not stated
-- **Finance Intern - Small Business Services** @ unknown — [Himalayas](https://himalayas.app/companies/lcg-advisors/jobs/finance-intern-small-business-services) | salary not stated
-- **Partner – Head of Data Protection team – Senior Data Protection Solicitor** @ unknown — [Himalayas](https://himalayas.app/companies/harper-james/jobs/partner-head-of-data-protection-team-senior-data-protection-solicitor) | salary not stated
-- **Senior Solution Engineer (Observability & Linux, EMEA, Remote)** @ unknown — [Himalayas](https://himalayas.app/companies/victoria-metrics-inc/jobs/senior-solution-engineer-observability-linux-emea-remote) | salary not stated
-- **Data QA Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/practifi/jobs/data-qa-analyst) | salary not stated
-- **Principal Data&AI Architect** @ unknown — [Himalayas](https://himalayas.app/companies/carbon60/jobs/principal-data-ai-architect-2344945510) | salary not stated
-- **AI Architect (AWS & Agentic AI)** @ unknown — [Himalayas](https://himalayas.app/companies/theapplabb/jobs/ai-architect-aws-agentic-ai-5412215399) | salary not stated
-- **Laboratory Data Ontologist** @ unknown — [Himalayas](https://himalayas.app/companies/semaphore-solutions/jobs/laboratory-data-ontologist-3676360144) | salary not stated
-- **Systems Analyst - Technical Support** @ unknown — [Himalayas](https://himalayas.app/companies/1valet/jobs/systems-analyst-technical-support) | salary not stated
-- **Senior Fullstack Software Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/cial-dun-bradstreet/jobs/senior-fullstack-software-engineer-7100977871) | salary not stated
+- **Investment Banking Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/investment-banking-analyst-4470493538) | salary not stated
+- **Commercial Account Executive, Employer** @ unknown — [Himalayas](https://himalayas.app/companies/merative/jobs/commercial-account-executive-employer) | salary not stated
+- **Executive Assistant & Program Coordinator** @ unknown — [Himalayas](https://himalayas.app/companies/resmed/jobs/executive-assistant-program-coordinator) | salary not stated
+- **Leader of ERP Solutions** @ unknown — [Himalayas](https://himalayas.app/companies/hargrovefirm/jobs/leader-of-erp-solutions) | salary not stated
+- **Senior Customer Success Manager** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-customer-success-manager) | salary not stated
+- **Senior Sales Engineer - Enterprise UK&I** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-enterprise-uk-i) | salary not stated
+- **Senior Sales Engineer - UK** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-uk) | salary not stated
+- **Enterprise Core Sales Engineer - France** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/enterprise-core-sales-engineer-france) | salary not stated
+- **Enterprise Core Sales Engineer - DACH** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/enterprise-core-sales-engineer-dach) | salary not stated
+- **Customer Success Account Manager, Mid-Market - German** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/customer-success-account-manager-mid-market-german-3401465057) | salary not stated
 
 ## Service inbox triage
 
