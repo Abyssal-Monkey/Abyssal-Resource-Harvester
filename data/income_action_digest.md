@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-25T19:20:24+00:00
+Generated: 2026-12-26T18:06:26+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-25T19:20:24+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 27, 'REJECT_OR_STALE': 156, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-26T18:06:26+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 30, 'REJECT_OR_STALE': 162, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -41,10 +41,10 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 - **Market Research Specialist Needed** — score 62 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Specialist-Needed_~022128834108583014999/)
 - **Market Research Consultant for Business Idea Validation and Pricing** — score 60 — [Upwork](https://www.upwork.com/freelance-jobs/apply/Market-Research-Consultant-for-Business-Idea-Validation-and-Pricing_~022129663014395007904/)
+- **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/171828-actuary-uk-9)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/170156-actuary-uk-8)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168702-actuary-uk-7)
 - **Actuary, UK** — score 50 — [Jobicy](https://jobicy.com/jobs/168464-actuary-uk-6)
-- **Applied Researcher - Ecosystem & Product** — score 50 — [Jobicy](https://jobicy.com/jobs/168711-applied-researcher-ecosystem-product)
 
 ## Open-source bounty signals
 
@@ -115,21 +115,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-25T19:20:24+00:00 | Count: 209
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 23}, 'Jobicy': {'status': 'success', 'matching_listings': 97}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-26T18:06:26+00:00 | Count: 196
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 85}, 'Himalayas': {'status': 'success', 'matching_listings': 7}, 'Jobicy': {'status': 'success', 'matching_listings': 97}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Investment Banking Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/mercor/jobs/investment-banking-analyst-4470493538) | salary not stated
-- **Commercial Account Executive, Employer** @ unknown — [Himalayas](https://himalayas.app/companies/merative/jobs/commercial-account-executive-employer) | salary not stated
-- **Executive Assistant & Program Coordinator** @ unknown — [Himalayas](https://himalayas.app/companies/resmed/jobs/executive-assistant-program-coordinator) | salary not stated
-- **Leader of ERP Solutions** @ unknown — [Himalayas](https://himalayas.app/companies/hargrovefirm/jobs/leader-of-erp-solutions) | salary not stated
-- **Senior Customer Success Manager** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-customer-success-manager) | salary not stated
-- **Senior Sales Engineer - Enterprise UK&I** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-enterprise-uk-i) | salary not stated
-- **Senior Sales Engineer - UK** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-uk) | salary not stated
-- **Enterprise Core Sales Engineer - France** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/enterprise-core-sales-engineer-france) | salary not stated
-- **Enterprise Core Sales Engineer - DACH** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/enterprise-core-sales-engineer-dach) | salary not stated
-- **Customer Success Account Manager, Mid-Market - German** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/customer-success-account-manager-mid-market-german-3401465057) | salary not stated
+- **Manager, Key Accounts Team** @ unknown — [Himalayas](https://himalayas.app/companies/ecolab-inc/jobs/manager-key-accounts-team) | salary not stated
+- **(USA) Staff, Data Scientist** @ unknown — [Himalayas](https://himalayas.app/companies/walmart-com/jobs/usa-staff-data-scientist-8413228879) | salary not stated
+- **Product Analyst - Home Office** @ unknown — [Himalayas](https://himalayas.app/companies/maxisend/jobs/product-analyst-home-office) | salary not stated
+- **VP of Sales, North America** @ unknown — [Himalayas](https://himalayas.app/companies/flosum/jobs/vp-of-sales-north-america) | salary not stated
+- **Regulatory Operations Business Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/howden-group-holdings/jobs/regulatory-operations-business-analyst) | salary not stated
+- **Business Analyst - Temporary for 3 months** @ unknown — [Himalayas](https://himalayas.app/companies/papaya-global/jobs/business-analyst-temporary-for-3-months) | salary not stated
+- **Mandataire en assurance H/F** @ unknown — [Himalayas](https://himalayas.app/companies/skiill/jobs/mandataire-en-assurance-h-f) | salary not stated
+- **DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)** @ Smartsheet — [Jobicy](https://jobicy.com/jobs/171867-devops-engineer-edge-and-developer-experience-remote-eligible-in-bulgaria-2) | salary not stated
+- **System Software Engineer - GCC/LLVM compiler, tooling, and ecosystem** @ Canonical — [Jobicy](https://jobicy.com/jobs/171865-system-software-engineer-gcc-llvm-compiler-tooling-and-ecosystem-2) | salary not stated
+- **Software Engineer - Ubuntu Server Certification** @ Canonical — [Jobicy](https://jobicy.com/jobs/171864-software-engineer-ubuntu-server-certification-2) | salary not stated
 
 ## Service inbox triage
 
