@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-27T18:29:23+00:00
+Generated: 2026-12-28T23:23:32+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-27T18:29:23+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 32, 'REJECT_OR_STALE': 172, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-28T23:23:32+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 34, 'REJECT_OR_STALE': 182, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,88 +48,80 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-22T19:55:35+00:00
-- Status counts: {'REVIEW': 0, 'VERIFY': 17, 'STALE_CHECK': 0, 'LOW_PRIORITY': 2, 'UNVERIFIED': 1, 'REJECT': 1}
+- Collected: 2026-12-28T23:23:30+00:00
+- Status counts: {'REVIEW': 0, 'VERIFY': 13, 'STALE_CHECK': 0, 'LOW_PRIORITY': 1, 'UNVERIFIED': 1, 'REJECT': 1}
 
 ### Review / Verify queue
 
-- **[💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1)** — VERIFY | $50
-  - madin-ll/bounty-pipeline-e2e-verify | age 27d | competing PRs 30
+- **[[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Bx1-dev/bounty-board/issues/175)** — VERIFY | $2,665
+  - Bx1-dev/bounty-board | age 0d | competing PRs 1
   - Cash amount is listed, but escrow/payment terms need independent confirmation.
 
-- **[[radar] SN open bounty 2026-12-20T18:14](https://github.com/relayhop/sn-monetization-runtime/issues/1482)** — VERIFY | amount unverified
+- **[[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Bx1-dev/bounty-board/issues/174)** — VERIFY | $200
+  - Bx1-dev/bounty-board | age 0d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[💎 Bounty $50: parse_duration drops the days (d) unit](https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1)** — VERIFY | $50
+  - madin-ll/bounty-pipeline-e2e-verify | age 34d | competing PRs 30
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times at two checkout lanes](https://github.com/Bx1-dev/bounty-board/issues/171)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 0d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a perfect bigram score hides a different string](https://github.com/Bx1-dev/bounty-board/issues/172)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 0d | competing PRs 1
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/Bx1-dev/bounty-board/issues/173)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 0d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - filter shipment rows with a per-label mask](https://github.com/Bx1-dev/bounty-board/issues/177)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 0d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-Lateralus port](https://github.com/Bx1-dev/bounty-board/issues/180)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 0d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling attendance alerts with excused sessions](https://github.com/Bx1-dev/bounty-board/issues/170)** — VERIFY | $25
+  - Bx1-dev/bounty-board | age 1d | competing PRs 0
+  - Cash amount is listed, but escrow/payment terms need independent confirmation.
+
+- **[[radar] SN open bounty 2026-12-27T20:34](https://github.com/relayhop/sn-monetization-runtime/issues/1508)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
-- **[[radar] SN open bounty 2026-12-20T22:16](https://github.com/relayhop/sn-monetization-runtime/issues/1483)** — VERIFY | amount unverified
+- **[[radar] SN open bounty 2026-12-28T00:55](https://github.com/relayhop/sn-monetization-runtime/issues/1509)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
-- **[[radar] SN open bounty 2026-12-21T01:58](https://github.com/relayhop/sn-monetization-runtime/issues/1484)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 0d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[radar] SN open bounty 2026-12-20T11:58](https://github.com/relayhop/sn-monetization-runtime/issues/1480)** — VERIFY | amount unverified
+- **[[radar] SN open bounty 2026-12-27T13:00](https://github.com/relayhop/sn-monetization-runtime/issues/1506)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
-- **[[radar] SN open bounty 2026-12-20T13:11](https://github.com/relayhop/sn-monetization-runtime/issues/1481)** — VERIFY | amount unverified
+- **[[radar] SN open bounty 2026-12-27T16:01](https://github.com/relayhop/sn-monetization-runtime/issues/1507)** — VERIFY | amount unverified
   - relayhop/sn-monetization-runtime | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)](https://github.com/rafarfafara/nexus-1/issues/18)** — VERIFY | amount unverified
-  - rafarfafara/nexus-1 | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[Community challenge (free): make RunuX faster and better tested](https://github.com/xaviercallens/runux/issues/3)** — VERIFY | amount unverified
-  - xaviercallens/runux | age 1d | competing PRs 0
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[Good First Task] Run your first 10-minute micro-task & get listed in CITATION.cff](https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/1)** — VERIFY | amount unverified
-  - LBD-Literature-Based-Discovery/conjecture-lab | age 2d | competing PRs 1
-  - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
-
-- **[[radar] SN open bounty 2026-12-19T11:53](https://github.com/relayhop/sn-monetization-runtime/issues/1479)** — VERIFY | amount unverified
-  - relayhop/sn-monetization-runtime | age 2d | competing PRs 0
   - No machine-readable amount, but recent repo activity, low competition, and young listing — verify reward and terms on the issue.
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-27T18:29:23+00:00 | Count: 197
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 82}, 'Himalayas': {'status': 'success', 'matching_listings': 14}, 'Jobicy': {'status': 'success', 'matching_listings': 94}, 'Remotive': {'status': 'success', 'matching_listings': 8}}
+- Generated: 2026-12-28T23:23:32+00:00 | Count: 192
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 84}, 'Himalayas': {'status': 'success', 'matching_listings': 9}, 'Jobicy': {'status': 'success', 'matching_listings': 93}, 'Remotive': {'status': 'success', 'matching_listings': 7}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Account Development Representative - Canada** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/account-development-representative-canada-7383460802) | salary not stated
-- **A/AI Machine Learning Engineering Sr** @ unknown — [Himalayas](https://himalayas.app/companies/lockheed-martin-corporation/jobs/a-ai-machine-learning-engineering-sr-7108995511) | salary not stated
-- **Account Executive, Commercial - NYC** @ Zscaler — [Jobicy](https://jobicy.com/jobs/172197-account-executive-commercial-nyc) | salary not stated
-- **General Manager, Communication, Media, Entertainment and Technology** @ Toptal — [Jobicy](https://jobicy.com/jobs/172196-general-manager-communication-media-entertainment-and-technology-2) | salary not stated
-- **Senior Azure Platform / DevOps Engineer** @ Makai Labs — [Jobicy](https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2) | salary not stated
-- **Capacity Deployment Lead - Data Center Operations** @ Anthropic — [Jobicy](https://jobicy.com/jobs/172194-capacity-deployment-lead-data-center-operations) | salary not stated
-- **Account Executive, Commercial - Heartland** @ Zscaler — [Jobicy](https://jobicy.com/jobs/172193-account-executive-commercial-heartland) | salary not stated
-- **Enterprise Sales Executive, Healthcare and Life Sciences** @ Toptal — [Jobicy](https://jobicy.com/jobs/172192-enterprise-sales-executive-healthcare-and-life-sciences) | salary not stated
-- **Customer Solutions Director** @ Cloudbeds — [Jobicy](https://jobicy.com/jobs/172191-customer-solutions-director) | salary not stated
-- **AI Engineer** @ Makai Labs — [Jobicy](https://jobicy.com/jobs/172190-ai-engineer-10) | salary not stated
+- **Order Management Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/order-management-specialist) | salary not stated
+- **Sales Director, Mid-Market** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/sales-director-mid-market) | salary not stated
+- **Associate Education Monitoring Analyst - Shift 2-1030pm** @ unknown — [Himalayas](https://himalayas.app/companies/qoria-com/jobs/associate-education-monitoring-analyst-shift-2-1030pm) | salary not stated
+- **AI Solutions and Go-to-Market Healthcare Senior Director - REMOTE role in US (Pl** @ unknown — [Himalayas](https://himalayas.app/companies/nttdata/jobs/ai-solutions-and-go-to-market-healthcare-senior-director-remote-role-in-us-pl) | salary not stated
+- **AI Safety Evaluator – Portuguese (Mexico)** @ unknown — [Himalayas](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico) | salary not stated
+- **AI Safety Evaluator – Spanish (Mexico)** @ unknown — [Himalayas](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico) | salary not stated
+- **Performance Marketer, ChatGPT Ads** @ unknown — [Himalayas](https://himalayas.app/companies/vidiq/jobs/performance-marketer-chatgpt-ads) | salary not stated
+- **Data Analyst III** @ unknown — [Himalayas](https://himalayas.app/companies/children-s-wisconsin/jobs/data-analyst-iii) | salary not stated
+- **Global HS Classification Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/mks-instruments/jobs/global-hs-classification-specialist-1331605706) | salary not stated
+- **Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!** @ Above and Beyond Therapy — [Jobicy](https://jobicy.com/jobs/172710-board-certified-behavior-analyst-bcba-tuition-reimbursement-offered) | salary not stated
 
 ## Service inbox triage
 
