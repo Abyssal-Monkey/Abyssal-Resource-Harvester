@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-28T23:23:32+00:00
+Generated: 2026-12-29T20:48:31+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-28T23:23:32+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 34, 'REJECT_OR_STALE': 182, 'REJECT_OR_REFRESH': 0}
+- Generated: 2026-12-29T20:48:30+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 34, 'REJECT_OR_STALE': 194, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -48,7 +48,7 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Open-source bounty signals
 
-- Collected: 2026-12-28T23:23:30+00:00
+- Collected: 2026-12-29T20:48:27+00:00
 - Status counts: {'REVIEW': 0, 'VERIFY': 13, 'STALE_CHECK': 0, 'LOW_PRIORITY': 1, 'UNVERIFIED': 1, 'REJECT': 1}
 
 ### Review / Verify queue
@@ -107,21 +107,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-28T23:23:32+00:00 | Count: 192
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 84}, 'Himalayas': {'status': 'success', 'matching_listings': 9}, 'Jobicy': {'status': 'success', 'matching_listings': 93}, 'Remotive': {'status': 'success', 'matching_listings': 7}}
+- Generated: 2026-12-29T20:48:30+00:00 | Count: 200
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 81}, 'Himalayas': {'status': 'success', 'matching_listings': 16}, 'Jobicy': {'status': 'success', 'matching_listings': 97}, 'Remotive': {'status': 'success', 'matching_listings': 7}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Order Management Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/order-management-specialist) | salary not stated
-- **Sales Director, Mid-Market** @ unknown — [Himalayas](https://himalayas.app/companies/samsara/jobs/sales-director-mid-market) | salary not stated
-- **Associate Education Monitoring Analyst - Shift 2-1030pm** @ unknown — [Himalayas](https://himalayas.app/companies/qoria-com/jobs/associate-education-monitoring-analyst-shift-2-1030pm) | salary not stated
-- **AI Solutions and Go-to-Market Healthcare Senior Director - REMOTE role in US (Pl** @ unknown — [Himalayas](https://himalayas.app/companies/nttdata/jobs/ai-solutions-and-go-to-market-healthcare-senior-director-remote-role-in-us-pl) | salary not stated
-- **AI Safety Evaluator – Portuguese (Mexico)** @ unknown — [Himalayas](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-portuguese-mexico) | salary not stated
-- **AI Safety Evaluator – Spanish (Mexico)** @ unknown — [Himalayas](https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-spanish-mexico) | salary not stated
-- **Performance Marketer, ChatGPT Ads** @ unknown — [Himalayas](https://himalayas.app/companies/vidiq/jobs/performance-marketer-chatgpt-ads) | salary not stated
-- **Data Analyst III** @ unknown — [Himalayas](https://himalayas.app/companies/children-s-wisconsin/jobs/data-analyst-iii) | salary not stated
-- **Global HS Classification Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/mks-instruments/jobs/global-hs-classification-specialist-1331605706) | salary not stated
-- **Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!** @ Above and Beyond Therapy — [Jobicy](https://jobicy.com/jobs/172710-board-certified-behavior-analyst-bcba-tuition-reimbursement-offered) | salary not stated
+- **Systems Engineering Manager, UK Government and Public Sector.** @ unknown — [Himalayas](https://himalayas.app/companies/pure-storage/jobs/systems-engineering-manager-uk-government-and-public-sector) | salary not stated
+- **Assistente de Monitoração - Noturno** @ unknown — [Himalayas](https://himalayas.app/companies/deal-group/jobs/assistente-de-monitoracao-noturno) | salary not stated
+- **Event Data Coordinator (Contract)** @ unknown — [Himalayas](https://himalayas.app/companies/fondo/jobs/event-data-coordinator-contract) | salary not stated
+- **#22 Forward Deployed Airflow Specialist** @ unknown — [Himalayas](https://himalayas.app/companies/mutt-data/jobs/22-forward-deployed-airflow-specialist) | salary not stated
+- **Plan Implementation Sr. Representative - Evernorth - Remote** @ unknown — [Himalayas](https://himalayas.app/companies/the-cigna-group/jobs/plan-implementation-sr-representative-evernorth-remote) | salary not stated
+- **NielsenIQ: Associate Client Manager - Retail** @ unknown — [We Work Remotely](https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) | salary not stated
+- **AVP Business Analyst - Compliance, Legal, Risk and Finance** @ unknown — [Himalayas](https://himalayas.app/companies/tidal-financial-group/jobs/avp-business-analyst-compliance-legal-risk-and-finance) | salary not stated
+- **Senior Analyst - Underwriting (Remote, TT)** @ unknown — [Himalayas](https://himalayas.app/companies/firstsourc/jobs/senior-analyst-underwriting-remote-tt) | salary not stated
+- **Field Service Technician** @ unknown — [Himalayas](https://himalayas.app/companies/itw/jobs/field-service-technician) | salary not stated
+- **Director Analyst, Audit Planning, Risk Coverage & IT Audit (Remote EU)** @ unknown — [Himalayas](https://himalayas.app/companies/gartner/jobs/director-analyst-audit-planning-risk-coverage-it-audit-remote-eu) | salary not stated
 
 ## Service inbox triage
 
