@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-30T20:15:56+00:00",
+  "generated_at_utc": "2026-12-31T20:33:22+00:00",
   "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json",
-  "source_repository_updated_at": "2026-12-30T12:56:44+00:00",
-  "source_repository_age_hours": 7.32,
-  "count": 274,
+  "source_repository_updated_at": "2026-12-31T13:15:24+00:00",
+  "source_repository_age_hours": 7.3,
+  "count": 280,
   "warnings": [
     "Ignored non-list category: generated_at",
     "Ignored non-list category: count",
@@ -38,7 +38,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -61,7 +61,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -84,7 +84,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -107,7 +107,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -130,7 +130,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -153,7 +153,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -176,7 +176,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -199,7 +199,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -222,7 +222,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -245,7 +245,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -268,7 +268,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -291,7 +291,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -314,7 +314,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -337,7 +337,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -360,7 +360,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -383,7 +383,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -406,7 +406,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -429,7 +429,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -452,7 +452,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -475,7 +475,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -498,7 +498,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -521,7 +521,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -544,7 +544,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -567,7 +567,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -590,7 +590,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -613,7 +613,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -636,7 +636,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -659,7 +659,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -682,7 +682,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -705,7 +705,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -728,7 +728,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -751,7 +751,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -774,7 +774,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -797,7 +797,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -811,7 +811,7 @@
       "source_platforms": [
         "immunefi"
       ],
-      "source_updated_at": "2026-12-11T06:07:36.819Z",
+      "source_updated_at": "2026-12-31T07:05:09.630Z",
       "deadline": null,
       "kyc_required_claim": true,
       "verified_payer_claim": false,
@@ -820,7 +820,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -843,7 +843,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -866,7 +866,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -889,7 +889,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -912,7 +912,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -935,7 +935,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -958,7 +958,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -981,7 +981,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1004,7 +1004,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1027,7 +1027,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1050,7 +1050,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1073,7 +1073,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1096,7 +1096,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1119,7 +1119,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1142,7 +1142,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1165,7 +1165,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1188,7 +1188,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1211,7 +1211,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1234,7 +1234,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1257,7 +1257,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1280,7 +1280,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1303,7 +1303,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1326,7 +1326,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1349,7 +1349,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1372,7 +1372,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1395,7 +1395,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1418,7 +1418,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1441,7 +1441,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1464,7 +1464,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1487,7 +1487,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1510,7 +1510,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1533,7 +1533,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1547,7 +1547,7 @@
       "source_platforms": [
         "immunefi"
       ],
-      "source_updated_at": "2026-11-26T17:52:34.040Z",
+      "source_updated_at": "2026-12-31T07:04:55.129Z",
       "deadline": null,
       "kyc_required_claim": true,
       "verified_payer_claim": false,
@@ -1556,7 +1556,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1579,7 +1579,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1602,7 +1602,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1625,7 +1625,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1648,7 +1648,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1671,7 +1671,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1694,7 +1694,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1717,7 +1717,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1740,7 +1740,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1763,7 +1763,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1786,7 +1786,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1809,7 +1809,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1832,7 +1832,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1855,7 +1855,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1878,7 +1878,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1901,7 +1901,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1924,7 +1924,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1947,7 +1947,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1970,7 +1970,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -1993,7 +1993,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2016,7 +2016,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2039,7 +2039,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2062,7 +2062,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2076,7 +2076,7 @@
       "source_platforms": [
         "immunefi"
       ],
-      "source_updated_at": "2026-09-02T17:45:09.307Z",
+      "source_updated_at": "2026-12-31T07:06:06.084Z",
       "deadline": null,
       "kyc_required_claim": false,
       "verified_payer_claim": false,
@@ -2085,7 +2085,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2108,7 +2108,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2131,7 +2131,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2154,7 +2154,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2177,7 +2177,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2200,7 +2200,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2223,7 +2223,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2237,7 +2237,7 @@
       "source_platforms": [
         "immunefi"
       ],
-      "source_updated_at": "2026-12-20T09:35:39.809Z",
+      "source_updated_at": "2026-12-31T07:04:10.311Z",
       "deadline": null,
       "kyc_required_claim": true,
       "verified_payer_claim": false,
@@ -2246,7 +2246,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2269,7 +2269,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2292,7 +2292,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2315,7 +2315,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2338,7 +2338,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2361,7 +2361,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2384,7 +2384,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2407,7 +2407,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2430,7 +2430,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2453,7 +2453,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2476,7 +2476,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2499,7 +2499,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2522,7 +2522,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2545,7 +2545,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2568,7 +2568,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2591,7 +2591,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2614,7 +2614,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2637,7 +2637,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2660,7 +2660,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2683,7 +2683,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2706,7 +2706,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2729,7 +2729,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2752,7 +2752,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2775,7 +2775,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2798,7 +2798,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2812,7 +2812,7 @@
       "source_platforms": [
         "immunefi"
       ],
-      "source_updated_at": "2026-11-20T11:33:57.479Z",
+      "source_updated_at": "2026-12-31T07:05:33.847Z",
       "deadline": null,
       "kyc_required_claim": false,
       "verified_payer_claim": false,
@@ -2821,7 +2821,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2844,7 +2844,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2867,7 +2867,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2890,7 +2890,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2913,7 +2913,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2936,7 +2936,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2959,7 +2959,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -2982,7 +2982,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3005,7 +3005,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3028,7 +3028,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3051,7 +3051,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3074,7 +3074,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3097,7 +3097,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3120,7 +3120,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3143,7 +3143,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3166,7 +3166,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3189,7 +3189,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3212,7 +3212,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3235,7 +3235,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3258,7 +3258,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3281,7 +3281,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "YouTube Content Creation Pipeline $2,500",
+      "organization": "Spectral-Finance",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Spectral-Finance/lux/issues/71",
+      "listed_amount_usd": 2500.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "labeled"
+      ],
+      "source_updated_at": "2026-12-30T20:59:38Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3304,7 +3327,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3319,7 +3342,7 @@
         "labeled",
         "title"
       ],
-      "source_updated_at": "2026-12-29T15:09:58Z",
+      "source_updated_at": "2026-12-31T11:53:50Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -3328,7 +3351,99 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "Telegram Message Processing ($2,000)",
+      "organization": "Spectral-Finance",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Spectral-Finance/lux/issues/63",
+      "listed_amount_usd": 2000.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "labeled"
+      ],
+      "source_updated_at": "2026-12-30T21:07:43Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "YouTube Analytics and Growth Engine $2,000",
+      "organization": "Spectral-Finance",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "listed_amount_usd": 2000.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "labeled"
+      ],
+      "source_updated_at": "2026-12-30T21:07:40Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "YouTube Community Management and Engagement $2,000",
+      "organization": "Spectral-Finance",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Spectral-Finance/lux/issues/70",
+      "listed_amount_usd": 2000.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "labeled"
+      ],
+      "source_updated_at": "2026-12-30T21:07:37Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "Telegram Group Management ($1,800)",
+      "organization": "Spectral-Finance",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Spectral-Finance/lux/issues/65",
+      "listed_amount_usd": 1800.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "labeled"
+      ],
+      "source_updated_at": "2026-12-30T21:07:46Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3351,7 +3466,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3374,7 +3489,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3388,7 +3503,7 @@
       "source_platforms": [
         "devpool"
       ],
-      "source_updated_at": "2026-12-09T08:04:23Z",
+      "source_updated_at": "2026-12-31T09:57:44Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -3397,7 +3512,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3420,7 +3535,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3443,7 +3558,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3466,7 +3581,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3489,7 +3604,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3512,7 +3627,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3535,7 +3650,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3558,7 +3673,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3581,7 +3696,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3595,7 +3710,7 @@
       "source_platforms": [
         "devpool"
       ],
-      "source_updated_at": "2026-12-27T14:06:59Z",
+      "source_updated_at": "2026-12-30T18:22:30Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -3604,7 +3719,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3627,7 +3742,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3650,7 +3765,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3673,7 +3788,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3696,7 +3811,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3710,7 +3825,7 @@
       "source_platforms": [
         "algora"
       ],
-      "source_updated_at": "2026-12-28T04:16:35Z",
+      "source_updated_at": "2026-12-30T22:20:56Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -3719,7 +3834,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3742,7 +3857,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3765,7 +3880,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3788,7 +3903,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3811,7 +3926,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3834,7 +3949,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3857,7 +3972,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3880,7 +3995,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3903,7 +4018,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3926,7 +4041,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3949,7 +4064,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3972,7 +4087,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -3995,7 +4110,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4018,7 +4133,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4041,7 +4156,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4064,7 +4179,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4087,7 +4202,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4110,7 +4225,53 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal] Afrikaans (af) translation of the README and contributor guide — US$200",
+      "organization": "NoFxAiOS",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1883",
+      "listed_amount_usd": 200.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-30T15:27:20Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Integration request + bounty proposal] Telegram base integration with Send Message action and Message Received trigger — $200",
+      "organization": "superplanehq",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/superplanehq/superplane/issues/10408",
+      "listed_amount_usd": 200.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-30T16:11:29Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4133,7 +4294,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Integration request + bounty proposal] Zulip base integration with Send Message action and Message Received trigger — US$200",
+      "organization": "superplanehq",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/superplanehq/superplane/issues/10442",
+      "listed_amount_usd": 200.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T11:57:12Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4156,7 +4340,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4179,7 +4363,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4202,7 +4386,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4225,7 +4409,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4248,7 +4432,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4271,21 +4455,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal $100] Java SDK: runnable examples for scrape, crawl, map, search, and batch scrape (apps/java-sdk/examples)",
+      "title": "[Bounty Proposal $100] Python example: competitor price tracker with structured extraction, CSV history, and drop alerts",
       "organization": "firecrawl",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/firecrawl/firecrawl/issues/6817",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6757",
       "listed_amount_usd": 100.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T08:50:20Z",
+      "source_updated_at": "2026-12-31T11:35:53Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4294,7 +4478,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4308,7 +4492,7 @@
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T12:31:44Z",
+      "source_updated_at": "2026-12-31T08:22:09Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4317,21 +4501,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal $100] TypeScript example: extract job listings from a careers page into structured JSON",
+      "title": "[Bounty Proposal $100] Python example: extract web tables to tidy CSV/JSON with type inference and offline tests",
       "organization": "firecrawl",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/firecrawl/firecrawl/issues/6791",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6849",
       "listed_amount_usd": 100.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T22:10:04Z",
+      "source_updated_at": "2026-12-31T09:56:22Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4340,21 +4524,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal $100] TypeScript example: turn any blog into an RSS feed with map + scrape",
+      "title": "[Bounty Proposal $100] Python example: idempotent webhook receiver for crawl/batch scrape with terminal-status verification (examples/webhook_receiver_python)",
       "organization": "firecrawl",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/firecrawl/firecrawl/issues/6758",
+      "url": "https://github.com/firecrawl/firecrawl/issues/6840",
       "listed_amount_usd": 100.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T04:06:52Z",
+      "source_updated_at": "2026-12-31T12:00:10Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4363,7 +4547,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4377,7 +4561,7 @@
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T04:41:40Z",
+      "source_updated_at": "2026-12-31T12:21:52Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4386,21 +4570,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal][Docs] Arabic (ar) README (README.ar.md) — US$100",
-      "organization": "webdriverio",
+      "title": "[Bounty Proposal] Node.js hybrid search example (dense + BM25, RRF) — US$100",
+      "organization": "qdrant",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/webdriverio/webdriverio/issues/16720",
+      "url": "https://github.com/qdrant/qdrant-js/issues/195",
       "listed_amount_usd": 100.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T04:38:54Z",
+      "source_updated_at": "2026-12-31T08:33:54Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -4409,7 +4593,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][i18n] Thai (th) translation pack — US$100",
+      "organization": "activepieces",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/activepieces/activepieces/issues/18629",
+      "listed_amount_usd": 100.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-28T19:54:16Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": true,
+      "paid_before_claim": 135,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4432,7 +4639,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4455,7 +4662,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4479,7 +4686,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[BOUNTY][Docs] French (fr) README + FAQ (docs/i18n/fr/README.md, docs/guides/faq.fr.md) — US$100 proposal",
+      "organization": "NoFxAiOS",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1849",
+      "listed_amount_usd": 100.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-28T22:34:49Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4502,21 +4732,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[BOUNTY][Docs] Traditional Chinese (zh-TW) Claw402 + X402 payment guides — $100 proposal",
-      "organization": "NoFxAiOS",
+      "title": "[Docs bounty request $100] Indonesian (id) README (README.id.md)",
+      "organization": "gulpjs",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1881",
+      "url": "https://github.com/gulpjs/gulp/issues/2855",
       "listed_amount_usd": 100.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T10:58:28Z",
+      "source_updated_at": "2026-12-31T11:17:39Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -4525,7 +4755,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4548,7 +4778,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4571,7 +4801,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4594,7 +4824,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4617,7 +4847,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4640,7 +4870,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4663,7 +4893,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4686,7 +4916,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4709,7 +4939,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4732,21 +4962,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "Proposal: Indonesian README translation (README.id.md) — requesting assignment and $90 bounty confirmation",
+      "title": "[Bounty Proposal][Docs] Indonesian (id) CONTRIBUTING guide (CONTRIBUTING.id.md) — US$75",
       "organization": "CapSoftware",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/CapSoftware/Cap/issues/6589",
-      "listed_amount_usd": 90.0,
+      "url": "https://github.com/CapSoftware/Cap/issues/6688",
+      "listed_amount_usd": 75.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T18:52:14Z",
+      "source_updated_at": "2026-12-31T12:05:05Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4755,7 +4985,53 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Indonesian (id) README (README.id.md) — US$75",
+      "organization": "calcom",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/calcom/cal.diy/issues/30845",
+      "listed_amount_usd": 75.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T12:26:35Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": true,
+      "paid_before_claim": 9,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) contributing guide (CONTRIBUTING.zh-CN.md) — US$75",
+      "organization": "typeorm",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/typeorm/typeorm/issues/13263",
+      "listed_amount_usd": 75.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T02:54:58Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4778,7 +5054,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$75",
+      "organization": "scalar",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/scalar/scalar/issues/11682",
+      "listed_amount_usd": 75.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T08:07:27Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4801,7 +5100,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4824,7 +5123,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4847,7 +5146,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4870,7 +5169,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4893,7 +5192,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4916,7 +5215,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4930,7 +5229,7 @@
       "source_platforms": [
         "devpool"
       ],
-      "source_updated_at": "2026-12-16T03:58:03Z",
+      "source_updated_at": "2026-12-30T19:21:33Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -4939,7 +5238,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4962,7 +5261,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4985,7 +5284,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -4999,7 +5298,7 @@
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T21:44:41Z",
+      "source_updated_at": "2026-12-30T19:23:08Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5008,7 +5307,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation (README.zh-CN.md) — $60 USDC",
+      "organization": "browser-use",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/browser-use/browser-use/issues/6854",
+      "listed_amount_usd": 60.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T12:31:11Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": true,
+      "paid_before_claim": 1,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5031,7 +5353,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5054,7 +5376,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5077,7 +5399,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5091,7 +5413,7 @@
       "source_platforms": [
         "issuehunt"
       ],
-      "source_updated_at": "2026-12-22T15:55:09Z",
+      "source_updated_at": "2026-12-31T13:12:09Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5100,7 +5422,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal] Lua API docs-example checker (extract + headless stub run) — US$50",
+      "organization": "Mudlet",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Mudlet/Mudlet/issues/13511",
+      "listed_amount_usd": 50.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T12:25:16Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": true,
+      "paid_before_claim": 8,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5114,7 +5459,7 @@
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T08:58:47Z",
+      "source_updated_at": "2026-12-31T06:56:55Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -5123,21 +5468,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLI README (apps/cli/README.zh-CN.md) — US$50",
+      "title": "[Bounty Proposal][Docs] Persian (fa) CONTRIBUTING guide (CONTRIBUTING.fa.md) — $50 USDC",
       "organization": "CapSoftware",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/CapSoftware/Cap/issues/6570",
+      "url": "https://github.com/CapSoftware/Cap/issues/6665",
       "listed_amount_usd": 50.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T21:43:20Z",
+      "source_updated_at": "2026-12-31T09:56:24Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -5146,7 +5491,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Persian (fa) README translation (README.fa.md) — $50 USDC",
+      "organization": "browser-use",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/browser-use/browser-use/issues/6907",
+      "listed_amount_usd": 50.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T07:06:27Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": true,
+      "paid_before_claim": 1,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5169,21 +5537,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC",
-      "organization": "obsidianmd",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and hello-world example guide — $50 USDC",
+      "organization": "lastmile-ai",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/obsidianmd/obsidian-skills/issues/185",
+      "url": "https://github.com/lastmile-ai/mcp-agent/issues/889",
       "listed_amount_usd": 50.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T13:40:38Z",
+      "source_updated_at": "2026-12-31T12:37:25Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5192,7 +5560,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Spanish (es) language reference: docs/language.es.md — $50 USDC",
+      "organization": "Solizardking",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/Solizardking/Crust/issues/1364",
+      "listed_amount_usd": 50.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T09:15:11Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5215,21 +5606,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[BOUNTY][Docs] Arabic (ar) Architecture guide (docs/architecture/README.ar.md) — US$50 proposal",
+      "title": "[BOUNTY][Docs] Hebrew (he) MIGRATION_GUIDE (docs/MIGRATION_GUIDE.he.md) — US$50 proposal",
       "organization": "NoFxAiOS",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1844",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1895",
       "listed_amount_usd": 50.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T09:45:23Z",
+      "source_updated_at": "2026-12-31T10:12:38Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5238,21 +5629,21 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
-      "title": "[BOUNTY][Docs] Indonesian (id) Aster + Lighter API setup guides - $50 proposal",
+      "title": "[BOUNTY][Docs] Hebrew (he) README (docs/i18n/he/README.md) — US$50 proposal",
       "organization": "NoFxAiOS",
       "category": "bounties",
       "kind": "issue",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1848",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1894",
       "listed_amount_usd": 50.0,
       "payout_type": "maintainer",
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-30T09:38:30Z",
+      "source_updated_at": "2026-12-31T11:06:27Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5261,7 +5652,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5275,7 +5666,7 @@
       "source_platforms": [
         "title"
       ],
-      "source_updated_at": "2026-12-29T07:11:44Z",
+      "source_updated_at": "2026-12-31T12:41:37Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5284,30 +5675,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) translation of docs/community/bounty-hyperliquid.md — US$50 proposal",
-      "organization": "NoFxAiOS",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1835",
-      "listed_amount_usd": 50.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T09:17:13Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5331,7 +5699,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5354,7 +5722,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5377,7 +5745,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5391,7 +5759,7 @@
       "source_platforms": [
         "devpool"
       ],
-      "source_updated_at": "2026-11-26T06:54:04Z",
+      "source_updated_at": "2026-12-30T21:25:18Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": false,
@@ -5400,30 +5768,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $40 USDC fixed",
-      "organization": "mastra-ai",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/mastra-ai/mastra/issues/34698",
-      "listed_amount_usd": 40.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T05:06:45Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5446,7 +5791,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5469,7 +5814,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5492,7 +5837,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5515,7 +5860,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5538,7 +5883,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5561,7 +5906,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5584,7 +5929,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5607,7 +5952,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5630,214 +5975,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "run-llama",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/run-llama/llama_index/issues/25232",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T06:17:54Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "google",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/google/adk-python/issues/9068",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T06:17:46Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "cline",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/cline/cline/issues/16278",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T00:48:00Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "vercel",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/vercel/ai/issues/26921",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T05:01:23Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "langchain-ai",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/langchain-ai/langgraph/issues/10354",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-29T21:43:09Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "hummingbot",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/hummingbot/hummingbot/issues/8693",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-29T21:52:05Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
-      "organization": "agno-agi",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/agno-agi/agno/issues/12725",
-      "listed_amount_usd": 30.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T05:34:59Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed",
-      "organization": "langflow-ai",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/langflow-ai/langflow/issues/17451",
-      "listed_amount_usd": 25.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-30T00:48:04Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": false,
-      "paid_before_claim": 0,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $25 USDC fixed",
-      "organization": "documenso",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/documenso/documenso/issues/3741",
-      "listed_amount_usd": 25.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-29T21:43:11Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": true,
-      "paid_before_claim": 2,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5860,7 +5998,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5883,7 +6021,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5906,7 +6044,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5929,7 +6067,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5952,7 +6090,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -5975,30 +6113,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Spanish (es) README (README.es.md), $25 USDC fixed",
-      "organization": "documenso",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/documenso/documenso/issues/3743",
-      "listed_amount_usd": 25.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-29T19:20:48Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": true,
-      "paid_before_claim": 2,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6021,7 +6136,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Korean README (README.ko.md) — $20 USDC fixed",
+      "organization": "unlock-protocol",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/unlock-protocol/unlock/issues/16670",
+      "listed_amount_usd": 20.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-30T17:21:42Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6044,30 +6182,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
-      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
-    },
-    {
-      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CONTRIBUTING guide (CONTRIBUTING.zh-CN.md) — $20 USDC fixed",
-      "organization": "documenso",
-      "category": "bounties",
-      "kind": "issue",
-      "url": "https://github.com/documenso/documenso/issues/3731",
-      "listed_amount_usd": 20.0,
-      "payout_type": "maintainer",
-      "source_platforms": [
-        "title"
-      ],
-      "source_updated_at": "2026-12-29T07:11:38Z",
-      "deadline": null,
-      "kyc_required_claim": null,
-      "verified_payer_claim": true,
-      "paid_before_claim": 2,
-      "source_claims_verified": false,
-      "payment_verified": false,
-      "eligibility_verified": false,
-      "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6090,7 +6205,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6113,7 +6228,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6136,7 +6251,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6150,7 +6265,7 @@
       "source_platforms": [
         "algora"
       ],
-      "source_updated_at": "2026-12-28T00:41:40Z",
+      "source_updated_at": "2026-12-31T10:09:47Z",
       "deadline": null,
       "kyc_required_claim": null,
       "verified_payer_claim": true,
@@ -6159,7 +6274,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6182,7 +6297,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6205,7 +6320,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6228,7 +6343,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6251,7 +6366,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6274,7 +6389,30 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
+      "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
+    },
+    {
+      "title": "[Bounty Proposal][Docs] Persian (fa) README introduction and setup section — $10 USDC",
+      "organization": "outline",
+      "category": "bounties",
+      "kind": "issue",
+      "url": "https://github.com/outline/outline/issues/15304",
+      "listed_amount_usd": 10.0,
+      "payout_type": "maintainer",
+      "source_platforms": [
+        "title"
+      ],
+      "source_updated_at": "2026-12-31T11:12:15Z",
+      "deadline": null,
+      "kyc_required_claim": null,
+      "verified_payer_claim": false,
+      "paid_before_claim": 0,
+      "source_claims_verified": false,
+      "payment_verified": false,
+      "eligibility_verified": false,
+      "manual_review_required": true,
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6297,7 +6435,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     },
     {
@@ -6320,7 +6458,7 @@
       "payment_verified": false,
       "eligibility_verified": false,
       "manual_review_required": true,
-      "fetched_at_utc": "2026-12-30T20:15:56+00:00",
+      "fetched_at_utc": "2026-12-31T20:33:22+00:00",
       "source_url": "https://raw.githubusercontent.com/krishi-shah/dailybugbounties/main/data/bounties.json"
     }
   ]
