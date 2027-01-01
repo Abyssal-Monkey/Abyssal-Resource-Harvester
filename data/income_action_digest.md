@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2026-12-31T20:33:24+00:00
+Generated: 2027-01-01T20:52:51+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,8 +8,8 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2026-12-31T20:33:24+00:00
-- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 36, 'REJECT_OR_STALE': 216, 'REJECT_OR_REFRESH': 0}
+- Generated: 2027-01-01T20:52:51+00:00
+- Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 38, 'REJECT_OR_STALE': 226, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
 
@@ -107,21 +107,21 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2026-12-31T20:33:24+00:00 | Count: 195
-- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 80}, 'Himalayas': {'status': 'success', 'matching_listings': 15}, 'Jobicy': {'status': 'success', 'matching_listings': 95}, 'Remotive': {'status': 'success', 'matching_listings': 6}}
+- Generated: 2027-01-01T20:52:50+00:00 | Count: 196
+- Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 18}, 'Jobicy': {'status': 'success', 'matching_listings': 90}, 'Remotive': {'status': 'success', 'matching_listings': 6}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
 
-- **Manager - FDE (Forward Deployed Engineering)** @ unknown — [Himalayas](https://himalayas.app/companies/databricks/jobs/manager-fde-forward-deployed-engineering) | salary not stated
-- **Medical Information Client Manager - Team Lead** @ unknown — [Himalayas](https://himalayas.app/companies/eversana/jobs/medical-information-client-manager-team-lead) | salary not stated
-- **Senior Compliance Analyst, Special Investigations Unit** @ unknown — [Himalayas](https://himalayas.app/companies/devoted-health/jobs/senior-compliance-analyst-special-investigations-unit) | salary not stated
-- **Central Monitor II (Senior Data Surveillance Analyst) - Spain / Poland / Serbia** @ unknown — [Himalayas](https://himalayas.app/companies/parexel/jobs/central-monitor-ii-senior-data-surveillance-analyst-spain-poland-serbia) | salary not stated
-- **MEMBER SUCCESS PARTNER, West Coast (Tribal)(3236) [4692866]** @ unknown — [Himalayas](https://himalayas.app/companies/ochin/jobs/member-success-partner-west-coast-tribal-3236-4692866) | salary not stated
-- **Sr Engineer, Software/Information Platform** @ unknown — [Himalayas](https://himalayas.app/companies/cardinal-health/jobs/sr-engineer-software-information-platform) | salary not stated
-- **PhD Research Intern, Generalist Embodied Agents Research - 2027** @ unknown — [Himalayas](https://himalayas.app/companies/nvidia/jobs/phd-research-intern-generalist-embodied-agents-research-2027) | salary not stated
-- **Senior Storage Software Engineer, DGXC Data Services** @ unknown — [Himalayas](https://himalayas.app/companies/nvidia/jobs/senior-storage-software-engineer-dgxc-data-services) | salary not stated
-- **AI Factory CPU focused Solutions Architect** @ unknown — [Himalayas](https://himalayas.app/companies/nvidia/jobs/ai-factory-cpu-focused-solutions-architect) | salary not stated
-- **Information Security Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/mgic/jobs/information-security-engineer) | salary not stated
+- **Manager, Technical Assistance Center (3455)** @ unknown — [Himalayas](https://himalayas.app/companies/ochin/jobs/manager-technical-assistance-center-3455) | salary not stated
+- **Staff Software Engineer** @ unknown — [Himalayas](https://himalayas.app/companies/ge-aerospace/jobs/staff-software-engineer) | salary not stated
+- **Team Coordinator** @ unknown — [Himalayas](https://himalayas.app/companies/tsmg/jobs/team-coordinator-4046034719) | salary not stated
+- **Account Manager II - DB Sales** @ unknown — [Himalayas](https://himalayas.app/companies/lumen-technologies/jobs/account-manager-ii-db-sales) | salary not stated
+- **Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/econ-one-research-inc/jobs/analyst) | salary not stated
+- **Data Analyst** @ unknown — [Himalayas](https://himalayas.app/companies/cco-certification/jobs/data-analyst) | salary not stated
+- **Technical Product Owner, Enterprise Technology Services and Data** @ unknown — [Himalayas](https://himalayas.app/companies/lincoln-investment/jobs/technical-product-owner-enterprise-technology-services-and-data) | salary not stated
+- **Technical Eligibility Analyst - LHB** @ unknown — [Himalayas](https://himalayas.app/companies/workday/jobs/technical-eligibility-analyst-lhb) | salary not stated
+- **Sr. Healthcare Architect and Transformation Leader (Dallas, TX, US)** @ unknown — [Himalayas](https://himalayas.app/companies/nttdata/jobs/sr-healthcare-architect-and-transformation-leader-dallas-tx-us) | salary not stated
+- **Senior Operations Analyst (Remote, US)** @ unknown — [Himalayas](https://himalayas.app/companies/centurylink/jobs/senior-operations-analyst-remote-us) | salary not stated
 
 ## Service inbox triage
 

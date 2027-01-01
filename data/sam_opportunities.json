@@ -1,10 +1,10 @@
 {
   "status": "error",
-  "generated_at_utc": "2026-12-31T20:33:22+00:00",
+  "generated_at_utc": "2027-01-01T20:52:48+00:00",
   "source": "https://api.sam.gov/opportunities/v2/search",
   "search_window": {
-    "posted_from": "12/01/2026",
-    "posted_to": "12/31/2026"
+    "posted_from": "12/02/2026",
+    "posted_to": "01/01/2027"
   },
   "keywords": [
     "market research",
