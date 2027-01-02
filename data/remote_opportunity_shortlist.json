@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2027-01-02T08:59:06+00:00",
-  "count": 279,
+  "generated_at_utc": "2027-01-02T08:59:42+00:00",
+  "count": 291,
   "duplicates_removed": 0,
   "decision_counts": {
     "PRIORITY_REVIEW": 0,
     "VERIFY": 3,
     "LOW_PRIORITY": 39,
-    "REJECT_OR_STALE": 237,
+    "REJECT_OR_STALE": 249,
     "REJECT_OR_REFRESH": 0
   },
   "listings": [
@@ -55,7 +55,7 @@
         "competition: 3/10.",
         "repeat_potential: 8/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Pricing Comparison Researcher Needed for Small Business Growth",
@@ -101,7 +101,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Research Assistant for SaaS",
@@ -146,7 +146,7 @@
         "competition: 5/10.",
         "repeat_potential: 9/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Market Research Specialist Needed",
@@ -192,7 +192,7 @@
         "competition: 0/10.",
         "repeat_potential: 4/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Market Research Consultant for Business Idea Validation and Pricing",
@@ -239,7 +239,7 @@
         "competition: 3/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -287,7 +287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -335,7 +335,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -383,7 +383,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -431,7 +431,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary, UK",
@@ -479,7 +479,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Analyst - FRENCH speaking",
@@ -527,7 +527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Applied Researcher - Ecosystem & Product",
@@ -575,7 +575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Applied Researcher - Quantitative Finance",
@@ -623,7 +623,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Applied Researcher - Robotics",
@@ -671,7 +671,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Applied Researcher - Sovereign AI",
@@ -719,7 +719,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Binance Accelerator Program - Research Data Analyst",
@@ -767,7 +767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Analyst",
@@ -815,7 +815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Intelligence & Analytics Partner - Growth",
@@ -863,7 +863,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Analyst",
@@ -911,7 +911,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Analyst",
@@ -945,7 +945,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 73,
       "canonical_url": "https://himalayas.app/companies/tort-experts/jobs/data-analyst",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 50,
       "decision": "LOW_PRIORITY",
@@ -959,7 +959,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Analyst",
@@ -1007,7 +1007,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Analyst III",
@@ -1055,7 +1055,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Enablement Specialist",
@@ -1103,7 +1103,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Finance Intern - Small Business Services",
@@ -1137,7 +1137,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 65,
       "canonical_url": "https://himalayas.app/companies/lcg-advisors/jobs/finance-intern-small-business-services",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 50,
       "decision": "LOW_PRIORITY",
@@ -1151,7 +1151,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Financial Analyst",
@@ -1199,7 +1199,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Fraud Analyst",
@@ -1247,7 +1247,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Freelance Corporate Facilitator — Leadership & Management",
@@ -1295,7 +1295,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Freelance Senior Environmental & Social (E&S) Specialist",
@@ -1343,7 +1343,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "German Conversation Data Collection Participant",
@@ -1391,7 +1391,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Junior IT-Berater (m/w/d) – Daten & Business Intelligence",
@@ -1439,7 +1439,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Lead Product Analyst",
@@ -1473,7 +1473,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 52,
       "canonical_url": "https://jobicy.com/jobs/171472-lead-product-analyst",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.9,
       "score": 50,
       "decision": "LOW_PRIORITY",
@@ -1487,7 +1487,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Market Research Analyst, Custom Insights & Strategy",
@@ -1535,7 +1535,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Nelson Education LTD: Data Analyst",
@@ -1583,7 +1583,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)",
@@ -1631,7 +1631,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Reports Analyst (Philippines)",
@@ -1679,7 +1679,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Creative Strategist (DTC / eCommerce)",
@@ -1727,7 +1727,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Data Analyst, Marketing Measurement",
@@ -1775,7 +1775,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Data Analyst, RevOps (GTM)",
@@ -1823,7 +1823,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Fullstack Data Analyst (Growth Intelligence)",
@@ -1871,7 +1871,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Superior Choice Credit Union: Commercial Credit Analyst",
@@ -1919,7 +1919,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Team Coordinator",
@@ -1967,7 +1967,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Temporary Market Intelligence Research Assistant",
@@ -2015,7 +2015,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "#22 Forward Deployed Airflow Specialist",
@@ -2063,7 +2063,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "(Canada) Learning Designer",
@@ -2097,7 +2097,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/171141-canada-learning-designer",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -2111,7 +2111,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "(US) Learning Designer",
@@ -2145,7 +2145,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/171148-us-learning-designer",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -2159,7 +2159,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "[Job-32426] Data Architect (Databricks), Brazil",
@@ -2207,7 +2207,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "A2R Stream Lead",
@@ -2255,7 +2255,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Account Development Representative - Canada",
@@ -2303,7 +2303,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Acrisure Mortgage LLC: Non-QM Underwriter",
@@ -2351,7 +2351,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -2399,7 +2399,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -2447,7 +2447,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -2495,7 +2495,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuarial Associate, UK",
@@ -2543,7 +2543,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Actuary - Forecasting & Strategy",
@@ -2577,7 +2577,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://himalayas.app/companies/centene-corporation/jobs/actuary-forecasting-strategy",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -2591,7 +2591,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
@@ -2639,7 +2639,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Ads Quality Rater - Catalan (Spain)",
@@ -2687,7 +2687,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Ads Quality Rater - Lithuanian (Lithuania)",
@@ -2735,7 +2735,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
@@ -2783,7 +2783,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Advisor, Public Health Data Analytics & Visualization",
@@ -2817,7 +2817,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://himalayas.app/companies/bme-strategies/jobs/advisor-public-health-data-analytics-visualization",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -2831,7 +2831,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "AI Architect (AWS & Agentic AI)",
@@ -2865,7 +2865,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/theapplabb/jobs/ai-architect-aws-agentic-ai-5412215399",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -2879,7 +2879,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "AI Data Specialist - Estonian",
@@ -2927,7 +2927,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "AI Deployment Strategist - Mexico",
@@ -2975,7 +2975,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "AI Safety Evaluator – Portuguese (Mexico)",
@@ -3023,7 +3023,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "AI Safety Evaluator – Spanish (Mexico)",
@@ -3071,7 +3071,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz - Finnish (Finland) Translation Quality Rater",
@@ -3119,7 +3119,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz Project - Catalan (Spain) Translation Quality Rater",
@@ -3167,7 +3167,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz Project - Galician (Spain) Translation Quality Rater",
@@ -3215,7 +3215,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz Project - Polish (Poland) Translation Quality Rater",
@@ -3263,7 +3263,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz Project - Swedish (Sweden) Translation Quality Rater",
@@ -3311,7 +3311,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Alpheratz Project - Valencia (Spain) Translation Quality Rater",
@@ -3359,7 +3359,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Analyst",
@@ -3407,7 +3407,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Analyst I",
@@ -3455,7 +3455,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Analyst, Corporate Strategy",
@@ -3503,7 +3503,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Artemis AI Data Rater - Japanese",
@@ -3551,7 +3551,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Assistant Vice President - Technology - Digital Data Platforms",
@@ -3599,7 +3599,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Assistente de Monitoração - Noturno",
@@ -3647,7 +3647,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Associate Education Monitoring Analyst - Shift 2-1030pm",
@@ -3695,7 +3695,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Associate Lead Fincrime Analyst",
@@ -3743,7 +3743,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Assurance Lead",
@@ -3791,7 +3791,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "BCBA - Clinical Assessor",
@@ -3839,7 +3839,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Bellatrix: English > Portuguese (BR) Lyric Translation Reviewer",
@@ -3887,7 +3887,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Bellatrix: Korean > Spanish (MX) Lyric Translation Reviewer",
@@ -3935,7 +3935,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Benefits and Leave Specialist",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174411-benefits-and-leave-specialist",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-01T21:57:09+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Noodle'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Noodle is higher education’s leading strategy, services, and technology partner. We develop infrastructure, provide life-changing learning experiences, and grow the awareness of and the enrollment in some of the best academic institutions in the world. Our vision is “to empower universities to change the world.” We achieve this vision by offering our university partners various products and servic",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: data; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://jobicy.com/jobs/174411-benefits-and-leave-specialist",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.5,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Benefits Consultant - West Region",
@@ -3969,7 +4017,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://jobicy.com/jobs/171082-benefits-consultant-west-region",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 9.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -3983,7 +4031,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Benefits Operations Specialist (EDI/API Analyst)",
@@ -4031,7 +4079,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "BI Lead Analyst - Enterprise",
@@ -4079,7 +4127,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Bilingual Data Entry Specialist",
@@ -4113,7 +4161,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/amerisourcebergen/jobs/bilingual-data-entry-specialist-7994477466",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -4127,7 +4175,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Bilingual Licensed Customer Service Agent (8am - 5pm CST)",
@@ -4175,7 +4223,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Board Certified Assistant Behavior Analyst (BCABA) Sign on Bonus!",
@@ -4223,7 +4271,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Board Certified Behavior Analyst (BCBA) REMOTE",
@@ -4271,7 +4319,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Board Certified Behavior Analyst (BCBA) Tuition Reimbursement Offered!!",
@@ -4319,7 +4367,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Brazilian Subject Matter Expert in Sports",
@@ -4367,7 +4415,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Analyst",
@@ -4415,7 +4463,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Analyst",
@@ -4463,7 +4511,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Analyst - Temporary for 3 months",
@@ -4511,7 +4559,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Analyst, High Value Fundraising",
@@ -4559,7 +4607,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Application Specialist (Customer Success & Support)",
@@ -4607,7 +4655,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Business Systems Analyst",
@@ -4655,7 +4703,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Central Monitor II (Senior Data Surveillance Analyst) - Spain / Poland / Serbia",
@@ -4703,7 +4751,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Certified Medical Assistant (Contract / Part Time)",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174438-certified-medical-assistant-contract-part-time",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-01T22:41:20+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Everlywell'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Everlywell is a digital health company pioneering the next generation of biomarker intelligence—combining AI-powered technology with human insight to deliver personalized, actionable health answers. We transform complex biomarker data into life-changing insights—seamlessly integrating advanced diagnostics, virtual care, and patient engagement to reshape how and where health happens. Over the past ",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 44. Signals: soft terms: data, intelligence, insights; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 44,
+      "canonical_url": "https://jobicy.com/jobs/174438-certified-medical-assistant-contract-part-time",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.4,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Certified Public Accountant (CPA)",
@@ -4751,7 +4847,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Chenega Advanced Solutions and Intelligence Services, LLC: Help Desk Technician (Tier 3)",
@@ -4799,7 +4895,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -4847,7 +4943,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -4895,7 +4991,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -4943,7 +5039,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
@@ -4991,7 +5087,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Client Operations Associate",
@@ -5039,7 +5135,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Client Relationship Associate",
@@ -5087,7 +5183,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Database Programmer",
@@ -5135,7 +5231,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Liaison, Specialty Oncology - MA/PA",
@@ -5183,7 +5279,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Liaison, Specialty Oncology - MN/WI",
@@ -5231,7 +5327,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Operations Lead (Australia)",
@@ -5279,7 +5375,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Operations Lead (Maternity Cover )",
@@ -5327,7 +5423,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Pharmacist",
@@ -5375,7 +5471,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Pharmacist (TX License Required)",
@@ -5423,7 +5519,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Pharmacist - TN License Required",
@@ -5471,7 +5567,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Clinical Research Associate (Pool)",
@@ -5519,7 +5615,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "CLX Car Advocate, Appraiser",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174454-clx-car-advocate-appraiser-3",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-02T00:10:26+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Lemonade'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "What you're applying for We're looking for an experienced CLX Car Advocate, Appraiser to help us settle car physical damage claims quickly, fairly, and in plain English. You'll join the Claims team behind our growing car insurance product. Your work decides how fast customers get back on the road. We believe three things matter for every role at Lemonade : drive to push through challenges, efficie",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 44. Signals: soft terms: data, pricing, insights; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 44,
+      "canonical_url": "https://jobicy.com/jobs/174454-clx-car-advocate-appraiser-3",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.4,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Comfrt: Senior Designer – Denim",
@@ -5567,7 +5711,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Complaints Specialist, UK",
@@ -5615,7 +5759,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Complaints Specialist, UK",
@@ -5663,7 +5807,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Complaints Specialist, UK",
@@ -5711,7 +5855,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Compliance Analyst I",
@@ -5759,7 +5903,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Compliance Lead, Japan",
@@ -5807,7 +5951,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Compliance Operations & Technology Analyst",
@@ -5855,7 +5999,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Content Creator and Podcast Host",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174466-content-creator-and-podcast-host",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-02T00:41:20+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'PeakMetrics'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "PeakMetrics is a narrative intelligence platform that protects enterprises and government agencies from social media manipulation, influence campaigns, and emerging narrative threats. Using advanced machine learning, our platform transforms millions of cross-channel media signals into actionable intelligence — giving customers the context and clarity they need to detect threats early and respond e",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, intelligence; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/174466-content-creator-and-podcast-host",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.3,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Content Marketing Lead, Insights",
@@ -5903,7 +6095,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Core Network Lead, Run Team",
@@ -5951,7 +6143,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Corporate Development Analyst",
@@ -5999,7 +6191,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Credit Analyst, Business Borrowing",
@@ -6047,7 +6239,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Credit Data Commercial Specialist",
@@ -6095,7 +6287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Customer Operations Analyst - Canada",
@@ -6143,7 +6335,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Customer service",
@@ -6191,7 +6383,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Customer Support Operations",
@@ -6239,7 +6431,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Cybersecurity Consultant - USA",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-02T02:41:34+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'CloudSEK'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "WHO ARE WE? We are a bunch of super enthusiastic, passionate, and highly driven people, working to achieve a common goal! We believe that work and the workplace should be joyful and always buzzing with energy! CloudSEK , one of India’s most trusted Cyber security product companies, is on a mission to build the world’s fastest and most reliable AI technology that identifies and resolves digital thr",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: analysis, intelligence; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/174488-cybersecurity-consultant-usa",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.3,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Architect",
@@ -6287,7 +6527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Entry Specialist",
@@ -6335,7 +6575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Entry Typist",
@@ -6383,7 +6623,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data QA Analyst",
@@ -6417,7 +6657,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://himalayas.app/companies/practifi/jobs/data-qa-analyst",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -6431,7 +6671,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Science PhD Intern",
@@ -6479,7 +6719,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Scientist",
@@ -6527,7 +6767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Scientist",
@@ -6575,7 +6815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Data Scientist, Senior [full remote from EU or BR]",
@@ -6609,7 +6849,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/fcamara/jobs/data-scientist-senior-full-remote-from-eu-or-br",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -6623,7 +6863,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Database Admin/Architect (BES)",
@@ -6671,7 +6911,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Demand Gen Associate",
@@ -6719,7 +6959,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Digital Onboarding Specialist I - Lisbon / Madrid",
@@ -6767,7 +7007,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Disabled Veteran Solutions: Customer Service Agent - Fully Remote",
@@ -6815,7 +7055,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Dragos: Associate OT Security Analyst (AUS)",
@@ -6863,7 +7103,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "DTC Growth Strategist",
@@ -6911,7 +7151,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "eCOA Coordinator",
@@ -6959,7 +7199,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "EHRM Clinical Change Management SME",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/ehrm-clinical-change-management-sme",
+      "observed_at_utc": "2027-01-02T08:59:41+00:00",
+      "posted_at": "2027-01-02T08:24:52+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Type of Requisition: Regular Clearance Level Must Currently Possess: None Clearance Level Must Be Able to Obtain: None Public Trust/Other Required: MBI (T2) Job Family: Science and Research Job Qualifications: Skills: Clinical Nursing, Planning, SME Certifications: None Experience: 8 + years of related experience US Citizenship Required: No Job Description: The Clinical Change Management Subject M",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: research; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/ehrm-clinical-change-management-sme",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Engagement Advisor",
@@ -7007,7 +7295,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
@@ -7041,7 +7329,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/171475-english-to-belarusian-review-lead-for-ui-marketing-product-content-2",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -7055,7 +7343,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Bulgarian Medical Devices Linguist",
@@ -7103,7 +7391,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to German Austria Medical Devices Linguist",
@@ -7151,7 +7439,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Korean Linguist & Copy Editor for UI, Product & Marketing Content",
@@ -7199,7 +7487,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Latvian Review Lead for UI, Marketing & Product Content",
@@ -7247,7 +7535,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Romanian Automotive Linguist",
@@ -7281,7 +7569,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/171476-english-to-romanian-automotive-linguist",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -7295,7 +7583,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Serbian (Cyrillic) UI & Marketing Linguist",
@@ -7329,7 +7617,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/171477-english-to-serbian-cyrillic-ui-marketing-linguist",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -7343,7 +7631,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Slovak UI & Marketing Linguist",
@@ -7377,7 +7665,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/171479-english-to-slovak-ui-marketing-linguist",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.9,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -7391,7 +7679,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Swedish Multimedia Content Reviewer (Apps & Games SME)",
@@ -7439,7 +7727,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "English to Ukrainian Linguist & Copy Editor for UI, Product & Marketing Content",
@@ -7487,7 +7775,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Epic ASAP Senior Analyst",
@@ -7535,7 +7823,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Event Data Coordinator (Contract)",
@@ -7583,7 +7871,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "EVERSANA: VP, Product Design – AI Agency",
@@ -7631,7 +7919,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Experienced Clinical Research Associate - Multi-Sponsored Model",
@@ -7679,7 +7967,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "F-35 Senior Systems Analyst | Active Secret clearance",
@@ -7727,7 +8015,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "FBS - Associate Business Analyst",
@@ -7775,7 +8063,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Finance Analyst IV",
@@ -7823,7 +8111,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/mindrift/jobs/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-6607348299",
+      "observed_at_utc": "2027-01-02T08:59:41+00:00",
+      "posted_at": "2027-01-02T04:36:48+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "This is a project-based, freelance opportunity on Mindrift, the AI training platform by Toloka.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: evaluation; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/mindrift/jobs/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-6607348299",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.2,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Financial Data & Systems Analyst",
@@ -7871,7 +8207,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Founding MTS - Data Center Designer (RA or PE required)",
@@ -7919,7 +8255,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Freelance Transcriptionist - Spanish (Colombia)",
@@ -7967,7 +8303,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Freelancer - Senior SAP Master Data & Data Migration Specialist",
@@ -8015,7 +8351,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "French Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
@@ -8063,7 +8399,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Fullstack Senior Data Scientist",
@@ -8111,7 +8447,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Functional Medicine Practitioner (MD/DO or NP) Contractor",
@@ -8159,7 +8495,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Generative AI Analyst | Swedish (Sweden)",
@@ -8207,7 +8543,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Generative AI Analyst | Thai (Thailand)",
@@ -8255,7 +8591,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Genetic Counselors (Contract)",
@@ -8303,7 +8639,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "German to English Linguists for Patent",
@@ -8351,7 +8687,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Greater Oregon Behavioral Health, Inc: Brokerage Intake Specialist (call taker, remote)",
@@ -8385,7 +8721,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 9.0,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -8399,7 +8735,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Head of IT UK Permanent",
@@ -8447,7 +8783,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Health Lab Report Documents - Freelance AI Data Contributor",
@@ -8495,7 +8831,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "HRIS (Dayforce) Analyst- Remote within eastern/central time zone",
@@ -8543,7 +8879,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Incident Response Analyst",
@@ -8591,7 +8927,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Information Security Analyst Principal",
@@ -8639,7 +8975,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Intrusion Analyst",
@@ -8673,7 +9009,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://himalayas.app/companies/mantech/jobs/intrusion-analyst",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -8687,7 +9023,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Investigative Attorney (1 year contract)",
@@ -8735,7 +9071,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Korean to Spanish (Mexico) Lyrics Evaluator/Annotator",
@@ -8783,7 +9119,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Laboratory Data Ontologist",
@@ -8817,7 +9153,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/semaphore-solutions/jobs/laboratory-data-ontologist-3676360144",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -8831,7 +9167,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Lead Business Analyst – Freelance",
@@ -8879,7 +9215,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Lead Financial Crime Analyst, Transaction Monitoring (12-month Fixed Term Contract)",
@@ -8927,7 +9263,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Learning Analytics Researcher",
@@ -8975,7 +9311,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Legal Compliance Senior Analyst - Express Scripts - Remote",
@@ -9023,7 +9359,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Legal Expert - Derivatives",
@@ -9071,7 +9407,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Licensed Customer Service Agent (10am - 7pm CST)",
@@ -9119,7 +9455,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Lyra Health: Data Integration Senior Associate",
@@ -9167,7 +9503,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Medical Coding Reviewer I",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/centene-corporation/jobs/medical-coding-reviewer-i-1965696827",
+      "observed_at_utc": "2027-01-02T08:59:41+00:00",
+      "posted_at": "2027-01-02T08:20:33+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Position Purpose: Perform clinical/coding medical claim review to ensure compliance with coding practices through a comprehensive review and analysis of medical claims, medical records, claims history, state regulations, contractual obligations, corporate policies and procedures and guidelines established by the American Medical Association and the Centers for Medicare and Medicaid Services.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: analysis; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://himalayas.app/companies/centene-corporation/jobs/medical-coding-reviewer-i-1965696827",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Medical Content Specialist (Contract)",
@@ -9215,7 +9599,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Member of Technical Staff - Security Eng.",
@@ -9263,7 +9647,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Monitor Liaison Office - Project Coordinator",
@@ -9311,7 +9695,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "MSR Project - Chinese Culture Expert (V2)",
@@ -9359,7 +9743,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "NECSWS: Senior Service Designer - 12 week contract",
@@ -9393,7 +9777,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 30,
       "canonical_url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract",
-      "observed_age_hours": 513.4,
+      "observed_age_hours": 513.5,
       "posted_age_days": 23.8,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -9407,7 +9791,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Network Operations Center (NOC) Analyst",
@@ -9455,7 +9839,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Noventra Group Europe: Paid Media Specialist",
@@ -9489,7 +9873,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 33,
       "canonical_url": "https://weworkremotely.com/remote-jobs/noventra-group-europe-paid-media-specialist",
-      "observed_age_hours": 513.4,
+      "observed_age_hours": 513.5,
       "posted_age_days": 24.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -9503,7 +9887,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Operations Specialist",
@@ -9551,7 +9935,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Oracle Spatial Database Architect",
@@ -9599,7 +9983,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Partner – Head of Data Protection team – Senior Data Protection Solicitor",
@@ -9633,7 +10017,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/harper-james/jobs/partner-head-of-data-protection-team-senior-data-protection-solicitor",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.6,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -9647,7 +10031,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "People Operations Partner",
@@ -9695,7 +10079,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "People Systems & Payroll Analyst",
@@ -9743,7 +10127,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "PhD Research Intern, Generalist Embodied Agents Research - 2027",
@@ -9791,7 +10175,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Ping Identity: Contract Support Analyst",
@@ -9839,7 +10223,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Pricing Analyst - MAC - Remote",
@@ -9887,7 +10271,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal Applied Scientist, Grounded Model Training (Remote, US)",
@@ -9935,7 +10319,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal Product Designer (AI Experience)",
@@ -9983,7 +10367,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal Research Strategist (San Francisco)",
@@ -10031,7 +10415,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal Solutions Analyst",
@@ -10079,7 +10463,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal Tax Analyst",
@@ -10127,7 +10511,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Principal, Business Borrowing & Underwriting",
@@ -10175,7 +10559,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Product Specialist (UX)",
@@ -10223,7 +10607,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "QA Analyst, Origination",
@@ -10271,7 +10655,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Regulatory Operations Business Analyst",
@@ -10319,7 +10703,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Research Scientist - Machine Learning",
@@ -10367,7 +10751,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "RevOps Analyst",
@@ -10415,7 +10799,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "SAP Systems Analyst, Supply Planning",
@@ -10449,7 +10833,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/semtech/jobs/sap-systems-analyst-supply-planning",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -10463,7 +10847,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Scaled Implementation Consultant, Canada",
+      "source_name": "Himalayas",
+      "source_url": "https://himalayas.app/companies/samsara/jobs/scaled-implementation-consultant-canada",
+      "observed_at_utc": "2027-01-02T08:59:41+00:00",
+      "posted_at": "2027-01-02T08:37:05+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "Unknown; verify country and timezone restrictions",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Himalayas. Company shown as 'unknown'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations.",
+      "buyer_activity": "Promoted from job-board feed. Location text: none.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, insights; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://himalayas.app/companies/samsara/jobs/scaled-implementation-consultant-canada",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.0,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Security Analyst 2nd Lvl (m/w/d)",
@@ -10511,7 +10943,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Analyst - Underwriting (Remote, TT)",
@@ -10559,7 +10991,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Analyst, Platform Managed Services",
@@ -10593,7 +11025,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 46,
       "canonical_url": "https://himalayas.app/companies/novatus-global-ltd/jobs/senior-analyst-platform-managed-services",
-      "observed_age_hours": 181.6,
+      "observed_age_hours": 181.7,
       "posted_age_days": 7.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -10607,7 +11039,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Analytics Consultant",
@@ -10655,7 +11087,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Business Analyst - Freelance",
@@ -10703,7 +11135,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Business Systems Analyst, NetSuite",
@@ -10751,7 +11183,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Clinical Data Programmer",
@@ -10799,7 +11231,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Clinical Research Associate (Pool)",
@@ -10847,7 +11279,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Clinical Trial Finance Specialist",
@@ -10895,7 +11327,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Compliance Analyst, Special Investigations Unit",
@@ -10943,7 +11375,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Consultant Defense & Security Internal Controls & Fraud",
@@ -10991,7 +11423,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Cyber Incident Response Analyst",
@@ -11039,7 +11471,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Financial Analyst - US Remote",
@@ -11073,7 +11505,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 49,
       "canonical_url": "https://jobicy.com/jobs/171205-senior-financial-analyst-us-remote",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -11087,7 +11519,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Financial Control Analyst, 9 Month Fixed Term Contract",
@@ -11135,7 +11567,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Operations Analyst (Remote, US)",
@@ -11183,7 +11615,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Partner Architect, AWS",
@@ -11231,7 +11663,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Privacy Counsel",
@@ -11279,7 +11711,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Product Analyst, Integrations & Onboarding",
@@ -11327,7 +11759,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Quality Assurance Analyst/Automation",
@@ -11375,7 +11807,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Quantitative Modeling Analyst",
@@ -11423,7 +11855,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Research & Insights Consultant",
@@ -11471,7 +11903,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Research Financial Analyst",
@@ -11519,7 +11951,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Revenue Cycle Operations Systems Analyst",
@@ -11567,7 +11999,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Staff Accountant",
@@ -11615,7 +12047,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Staff Research Scientist — Quantum Algorithms & Fault-Tolerant Applications",
@@ -11663,7 +12095,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Strategy & Customer Analyst",
@@ -11711,7 +12143,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Senior Threat Hunting Intelligence Analyst II, CAO Elite (Remote, US EST/CST)",
@@ -11759,7 +12191,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Senior Trader, Programmatic",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174396-senior-trader-programmatic-2",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-01T20:41:16+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Anteriad'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Come Join Our Team At Anteriad and innovate the way B2B marketers make data-driven business decisions. JOB SUMMARY: We are seeking a Senior Programmatic Trader with 5+ years of proven experience in executing and leading full-funnel digital campaigns across top-tier DSPs (The Trade Desk, DV360, StackAdapt), premium media platforms (YouTube), and social channels (Meta, LinkedIn, TikTok). The ideal c",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 41. Signals: soft terms: data, insights; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 41,
+      "canonical_url": "https://jobicy.com/jobs/174396-senior-trader-programmatic-2",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.5,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Service Desk Analyst",
@@ -11807,7 +12287,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Shift Operations Coordinator - US Remote",
@@ -11841,7 +12321,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 41,
       "canonical_url": "https://jobicy.com/jobs/171211-shift-operations-coordinator-us-remote",
-      "observed_age_hours": 205.4,
+      "observed_age_hours": 205.5,
       "posted_age_days": 8.7,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -11855,7 +12335,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "SOC 2 Analyst",
@@ -11903,7 +12383,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "SOLUTIONS ANALYST, CLEARINGHOUSE (3614)",
@@ -11951,7 +12431,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Southeast Asia high-volume data projects",
@@ -11999,7 +12479,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Southeast Asia high-volume data projects",
@@ -12047,7 +12527,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Specialist Seller - Enterprise Select AI Products",
@@ -12095,7 +12575,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Specialist Seller - Tracking Label - Select Enterprise",
@@ -12143,7 +12623,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr Analyst - MS Remote Desktop Services (RDS),Remote Desktop Support (IN)",
@@ -12191,7 +12671,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr Analyst: Information Systems (Remote, Remote, US)",
@@ -12239,7 +12719,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr Data Scientist",
@@ -12287,7 +12767,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr Systems Analyst",
@@ -12335,7 +12815,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr. Clinical Research Associate",
@@ -12383,7 +12863,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr. Clinical Research Associate (Hungary)",
@@ -12431,7 +12911,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr. Clinical Research Associate (Poland)",
@@ -12479,7 +12959,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Sr. Cyber Security Analyst",
@@ -12527,7 +13007,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Staff Data Scientist, Pricing",
@@ -12575,7 +13055,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Strategic Project Lead, Robotics",
@@ -12623,7 +13103,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Stripe: Paid Media Lead, OpenRouter",
@@ -12671,7 +13151,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Supervising Psychotherapist",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174403-supervising-psychotherapist",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-01T20:41:43+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Limbic'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "About Limbic Limbic is the leading clinical AI company for mental healthcare and the largest deployment of patient-facing mental health AI in the world. Our technology has supported over 950,000 patients across the UK and US, helping health systems deliver higher-quality, more accessible, and more efficient care. We regulated the first AI diagnostic model for adult mental health as a Class IIa med",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 38. Signals: soft terms: research; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 38,
+      "canonical_url": "https://jobicy.com/jobs/174403-supervising-psychotherapist",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.5,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Supplemental Health Claim Analyst",
@@ -12719,7 +13247,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "SVP, Product Management – Data Products & Strategy",
@@ -12767,7 +13295,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Technical Eligibility Analyst - LHB",
@@ -12815,7 +13343,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Technical Product Owner, Enterprise Technology Services and Data",
@@ -12863,7 +13391,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Technology Analyst - User Experience",
@@ -12911,7 +13439,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Technology Marketing Professional",
@@ -12945,7 +13473,7 @@
       "promoted_from_job_board": true,
       "promotion_priority": 38,
       "canonical_url": "https://himalayas.app/companies/digital-forge-cyber-assurance-group/jobs/technology-marketing-professional",
-      "observed_age_hours": 513.4,
+      "observed_age_hours": 513.5,
       "posted_age_days": 21.4,
       "score": 43,
       "decision": "REJECT_OR_STALE",
@@ -12959,7 +13487,55 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
+    },
+    {
+      "title": "Telehealth MD with Multi-state Licensure (contract)",
+      "source_name": "Jobicy",
+      "source_url": "https://jobicy.com/jobs/174441-telehealth-md-with-multi-state-licensure-contract",
+      "observed_at_utc": "2027-01-02T08:59:42+00:00",
+      "posted_at": "2027-01-01T22:41:38+00:00",
+      "status": "unknown",
+      "budget_amount": null,
+      "budget_currency": "USD",
+      "remote_status": "Remote board listing; verify job-specific terms",
+      "eligibility": "USA",
+      "payment_terms": "Not stated in feed; verify on original listing",
+      "buyer_evidence": "Public job-board listing from Jobicy. Company shown as 'Everlywell'. Salary text: 'none'. This is not proof of funded payment.",
+      "deliverable": "Everlywell is a digital health company pioneering the next generation of biomarker intelligence—combining AI-powered technology with human insight to deliver personalized, actionable health answers. We transform complex biomarker data into life-changing insights—seamlessly integrating advanced diagnostics, virtual care, and patient engagement to reshape how and where health happens. Over the past ",
+      "buyer_activity": "Promoted from job-board feed. Location text: USA.",
+      "score_dimensions": {
+        "buyer_evidence": 6,
+        "scope_clarity": 7,
+        "budget_quality": 5,
+        "freshness_activity": 8,
+        "remote_eligibility": 8,
+        "competition": 4,
+        "repeat_potential": 5
+      },
+      "onsite_required": false,
+      "physical_work_required": false,
+      "ai_prohibited": false,
+      "credential_sharing_required": false,
+      "evidence_note": "Auto-promoted from public job-board feed. Priority score 44. Signals: soft terms: data, intelligence, insights; very fresh. Human must open the live listing, confirm remote terms, payment method, and scope before any proposal.",
+      "promoted_from_job_board": true,
+      "promotion_priority": 44,
+      "canonical_url": "https://jobicy.com/jobs/174441-telehealth-md-with-multi-state-licensure-contract",
+      "observed_age_hours": 0.0,
+      "posted_age_days": 0.4,
+      "score": 43,
+      "decision": "REJECT_OR_STALE",
+      "hard_stops": [],
+      "reasons": [
+        "buyer_evidence: 6/20.",
+        "scope_clarity: 7/20.",
+        "budget_quality: 5/15.",
+        "freshness_activity: 8/15.",
+        "remote_eligibility: 8/10.",
+        "competition: 4/10.",
+        "repeat_potential: 5/10."
+      ],
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Temporary Reporter-Researcher",
@@ -13007,7 +13583,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Transformation Architect - Northern Europe",
@@ -13055,7 +13631,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Unisys: Assoc Eng Syst Admin - Incident Response Support Team",
@@ -13103,7 +13679,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Valuation Analyst",
@@ -13151,7 +13727,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "VP, Strategic Accounts",
@@ -13199,7 +13775,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "VP, Strategic Alliances - USA",
@@ -13247,7 +13823,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Vultr: Senior Compliance Analyst",
@@ -13295,7 +13871,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Workday Analyst",
@@ -13343,7 +13919,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     },
     {
       "title": "Zscaler: Transformation Architect - Northern Europe",
@@ -13391,7 +13967,7 @@
         "competition: 4/10.",
         "repeat_potential: 5/10."
       ],
-      "triaged_at_utc": "2027-01-02T08:59:06+00:00"
+      "triaged_at_utc": "2027-01-02T08:59:42+00:00"
     }
   ],
   "guardrails": [
