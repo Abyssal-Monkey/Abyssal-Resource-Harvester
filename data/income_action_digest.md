@@ -1,6 +1,6 @@
 # Income action digest
 
-Generated: 2027-01-02T09:00:43+00:00
+Generated: 2027-01-02T09:01:18+00:00
 
 Purpose: one place to see the highest-signal **paid remote research / data** and bounty items so you can decide what to verify and bid on today.
 
@@ -8,7 +8,7 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research / data opportunities (highest income path)
 
-- Generated: 2027-01-02T09:00:43+00:00
+- Generated: 2027-01-02T09:01:18+00:00
 - Decision counts: {'PRIORITY_REVIEW': 0, 'VERIFY': 3, 'LOW_PRIORITY': 39, 'REJECT_OR_STALE': 250, 'REJECT_OR_REFRESH': 0}
 
 ### Act on these first (VERIFY / PRIORITY)
@@ -107,7 +107,7 @@ Purpose: one place to see the highest-signal **paid remote research / data** and
 
 ## Remote research job-board candidates (discovery only)
 
-- Generated: 2027-01-02T09:00:43+00:00 | Count: 196
+- Generated: 2027-01-02T09:01:17+00:00 | Count: 196
 - Source status: {'We Work Remotely': {'status': 'success', 'matching_listings': 83}, 'Himalayas': {'status': 'success', 'matching_listings': 19}, 'Jobicy': {'status': 'success', 'matching_listings': 89}, 'Remotive': {'status': 'success', 'matching_listings': 6}}
 
 These are public feed matches only. They are **not** applications. Promote the best ones into `data/remote_opportunity_inbox.json` with full evidence scores for formal triage.
